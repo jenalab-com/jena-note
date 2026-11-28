@@ -51,7 +51,7 @@ make build          # .build/JenaNote.app 생성
 | 미등록 단어 점수 | `source/src/UnkFormScorer.cpp` | 알 수 없는 형태 후보 평가 |
 | 언어 모델 | `source/src/CoNgramModel.cpp` | 모델을 이용한 분석 점수 계산 |
 
-앱 쪽 출발점은 `Sources/JenaNoteKit/proofreading/KiwiProofreadingEngine.swift`다. 여기서 표기 보완 → Kiwi 분석/결합 → 띄어쓰기 → 공백 보호를 수행한다. 개인 사전은 현재 후보를 숨기는 필터이며 Kiwi 내부 `addWord`와 연결되어 있지는 않다.
+앱 쪽 출발점은 `Sources/JenaNoteKit/proofreading/KiwiProofreadingEngine.swift`다. 여기서 표기 보완 → Kiwi 분석/결합 → 띄어쓰기 → 공백 보호를 수행한다. 엔진은 Kiwi 빌더로 열며 `Sources/JenaNoteKit/Resources/Orthography/*.dict`(맞춤법 규정에서 옮긴 사용자 사전)를 함께 올린다. 오타 규칙도 Kiwi 기본 집합이 아니라 엔진이 구성한 교정용 집합을 쓴다(docs/architecture.md ADR-0027). 개인 사전은 현재 후보를 숨기는 필터이며 Kiwi 내부 `addWord`와 연결되어 있지는 않다.
 
 `리에느` 예문을 더 조사하려면 `Spacing.cpp`의 공백 초기화와 토큰별 조합, C API 옵션, 사용자 단어 등록을 순서대로 비교하는 것이 좋다. 이번 전환은 엔진 코드를 수정하지 않고 빌드 경로만 바꾼다.
 

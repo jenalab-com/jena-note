@@ -1,0 +1,33 @@
+[MISS]	6	FIX	해도지	→ 해도지	(기대: 해돋이)
+		tokens: 해돋이/NNG*
+[MISS]	6	FIX	구지	→ 구지	(기대: 굳이)
+		tokens: 굳이/MAG*
+[CHANGED]	18	KEEP	둥그시다	→ 둥긋이 다
+		tokens: 둥글/VA 시/EP 다/EC
+[MISS]	43	FIX-D	연필 한자루	→ 연필 한자루	(기대: 연필 한 자루)
+		tokens: 연필/NNG 한/MM 자루/NNG
+[MISS]	43	FIX-D	올해 열살이 되었다.	→ 올해 열살이 되었다.	(기대: 올해 열 살이 되었다.)
+		tokens: 올해/NNG 열/NR 살/NNB 이/JKC 되/VV 었/EP 다/EF ./SF
+[MISS]	45	FIX-D	사과, 배등속	→ 사과, 배등속	(기대: 사과, 배 등속)
+		tokens: 사과/NNG ,/SP 배/NNG 등/NNB 속/NNG
+[MISS]	51	FIX-D	각별이 보았다.	→ 각별이 보았다.	(기대: 각별히 보았다.)
+		tokens: 각/MM 별/NNG 이/JKS 보/VV 았/EP 다/EF ./SF
+[MISS]	51	FIX-D	소홀이 보았다.	→ 소홀이 보았다.	(기대: 소홀히 보았다.)
+		tokens: 소홀히/MAG* 보/VV 았/EP 다/EF ./SF
+[MISS]	51	FIX-D	정결이 보았다.	→ 정결이 보았다.	(기대: 정결히 보았다.)
+		tokens: 정결/NNG 이/JKS 보/VV 았/EP 다/EF ./SF
+[MISS]	51	FIX-D	공평이 보았다.	→ 공평이 보았다.	(기대: 공평히 보았다.)
+		tokens: 공평/NNG 이/JKS 보/VV 았/EP 다/EF ./SF
+[MISS]	51	FIX-D	상당이 보았다.	→ 상당이 보았다.	(기대: 상당히 보았다.)
+		tokens: 상당/NNG 이/JKS 보/VV 았/EP 다/EF ./SF
+[MISS]	56	FIX	깊든 물이 얕아졌다.	→ 깊든 물이 얕아졌다.	(기대: 깊던 물이 얕아졌다.)
+		tokens: 깊/VA 든/EC 물/NNG 이/JKS 얕/VA 아/EC 지/VX 었/EP 다/EF ./SF
+[MISS]	56	FIX	그렇게 좋든가?	→ 그렇게 좋든가?	(기대: 그렇게 좋던가?)
+		tokens: 그렇게/MAG 좋/VA 든가/EF ?/SF
+
+FIX MISS: 4
+FIX PASS: 130
+FIX-D MISS: 8
+FIX-D PASS: 80
+KEEP CHANGED: 1
+KEEP OK: 1810

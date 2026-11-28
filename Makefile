@@ -34,6 +34,7 @@ build: prepare-kiwi
 	@mkdir -p $(BUNDLE)/Contents/Resources/Fonts
 	@cp Resources/Fonts/*.ttf $(BUNDLE)/Contents/Resources/Fonts/
 	@cp -R Sources/JenaNoteKit/Resources/KiwiModel $(BUNDLE)/Contents/Resources/
+	@cp -R Sources/JenaNoteKit/Resources/Orthography $(BUNDLE)/Contents/Resources/
 	@cp -R Sources/JenaNoteKit/Resources/ThirdParty $(BUNDLE)/Contents/Resources/
 	@echo "✓ 빌드 완료: $(BUNDLE)"
 

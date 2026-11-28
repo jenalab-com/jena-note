@@ -226,6 +226,15 @@ final class KiwiProofreadingTests: XCTestCase {
             XCTAssertEqual(KoreanOrthographyRules.correct(text), text)
         }
         XCTAssertEqual(KoreanOrthographyRules.correct("눈꼽이 머릿말을 할께요"), "눈곱이 머리말을 할게요")
+        // 제35항 붙임 2(되/돼), 제18항 4(담가), 제39항 해설(잖·찮), 표준어 규정 제26항 해설(아니에요).
+        for (wrong, right) in [("일이 잘 되서 기쁘다", "일이 잘 돼서 기쁘다"), ("지금 가야 되.", "지금 가야 돼."), ("부자가 돼고 싶다", "부자가 되고 싶다"),
+                               ("나중에 뵈요", "나중에 봬요"), ("김치를 담궜다", "김치를 담갔다"), ("그렇쟎아", "그렇잖아"), ("아니예요", "아니에요"),
+                               ("그러면 않된다", "그러면 안 된다")] {
+            XCTAssertEqual(KoreanOrthographyRules.correct(wrong), right)
+        }
+        for text in ["돼지고기", "가도 돼요", "이제 됐다", "되도록 빨리", "의사가 되었다", "담가 두었다"] {
+            XCTAssertEqual(KoreanOrthographyRules.correct(text), text)
+        }
         let source = "https://example.com/오랫만"
         XCTAssertEqual(KoreanOrthographyRules.correct(source, excluding: [NSRange(location: 0, length: source.utf16.count)]), source)
     }

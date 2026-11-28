@@ -1,0 +1,80 @@
+[CHANGED]	5	KEEP	건뜻	→ 건 뜻
+		tokens: 거/NP ᆫ/JX 뜻/NNG
+[CHANGED]	8	KEEP	게제	→ 게재
+		tokens: 게재/NNG*
+[CHANGED]	8	KEEP	게방	→ 개방
+		tokens: 개방/NNG*
+[CHANGED]	8	KEEP	게판	→ 개판
+		tokens: 개판/NNG*
+[CHANGED]	15	KEEP	배라먹다	→ 배라 먹다
+		tokens: 배/NNG 이/VCP 라/EC 먹/VV 다/EF
+[CHANGED]	17	KEEP	날씨는요 더없이 좋아요.	→ 날씨는 요 더없이 좋아요.
+		tokens: 날씨/NNG 는/JX 요/MM 더없이/MAG 좋/VA 아요/EF ./SF
+[CHANGED]	18	KEEP	누레	→ 누래
+		tokens: 누렇/VA-I* 어/EF*
+[CHANGED]	18	KEEP	누레지다	→ 누래지다
+		tokens: 누래지/VV* 다/EF
+[CHANGED]	23	KEEP	쌕쌔기	→ 쌕쌕이
+		tokens: 쌕쌔기/NNG
+[CHANGED]	36	KEEP	져	→ 저
+		tokens: 저/IC*
+[CHANGED]	41	KEEP	맑군그래	→ 맑군 그래
+		tokens: 맑/VA 군/EC 그래/IC
+[MISS]	46	FIX	좀더큰 이새차	→ 좀더큰 이새차	(기대: 좀더 큰 이 새차)
+		tokens: 좀/MAG 더/MAG 크/VA ᆫ/ETM 이/MM 새/MM 차/NNG
+[MISS]	46	FIX	내것네것	→ 내것네것	(기대: 내것 네것)
+		tokens: 내/MM 것/NNB 너/NP 의/JKG 것/NNB
+[MISS]	46	FIX	물한병	→ 물한병	(기대: 물 한병)
+		tokens: 물/NNG 한/MM 병/NNG
+[MISS]	46	FIX	물한 병	→ 물한 병	(기대: 물 한 병)
+		tokens: 물/NNG 한/MM 병/NNG
+[MISS]	46	FIX	더못 가.	→ 더못 가.	(기대: 더 못 가.)
+		tokens: 더/MAG 못/MAG 가/VV 아/EF ./SF
+[MISS]	46	FIX	잘안 와.	→ 잘안 와.	(기대: 잘 안 와.)
+		tokens: 잘/MAG 안/MAG 오/VV 아/EF ./SF
+[MISS]	46	FIX	늘더 자.	→ 늘더 자.	(기대: 늘 더 자.)
+		tokens: 늘/MAG 더/MAG 자/VV 아/EF ./SF
+[MISS]	47	FIX	쫓아내버렸다.	→ 쫓아내버렸다.	(기대: 쫓아내 버렸다.)
+		tokens: 쫓아내/VV 어/EC 버리/VX 었/EP 다/EF ./SF
+[MISS]	47	FIX	매달아놓는다.	→ 매달아놓는다.	(기대: 매달아 놓는다.)
+		tokens: 매달/VV 아/EC 놓/VX 는다/EF ./SF
+[MISS]	47	FIX	집어넣어둔다.	→ 집어넣어둔다.	(기대: 집어넣어 둔다.)
+		tokens: 집/VV-R 어/EC 넣/VV 어/EC 두/VX ᆫ다/EF ./SF
+[MISS]	47	FIX	파고들어본다.	→ 파고들어본다.	(기대: 파고들어 본다.)
+		tokens: 파고들/VV 어/EC 보/VX ᆫ다/EF ./SF
+[CHANGED]	48	KEEP	김군	→ 김 군
+		tokens: 김/NNP 군/NNB
+[CHANGED]	48	KEEP	김옹	→ 김 옹
+		tokens: 김/NNP 옹/NNB
+[CHANGED]	49	KEEP	부부의날	→ 부부의 날
+		tokens: 부부/NNG 의/JKG 날/NNG
+[CHANGED]	50	KEEP	강조의허위	→ 강조의 허위
+		tokens: 강조/NNG 의/JKG 허위/NNG
+[CHANGED]	52	KEEP	댁내	→ 댁네
+		tokens: 댁/NNG 네/XSN*
+[CHANGED]	53	KEEP	내 마음 아실 이 누구일쏜가?	→ 내 마음 아실이 누구일쏜가?
+		tokens: 나/NP 의/JKG 마음/NNG 아실/NNP 이/JKS 누구/NP 이/VCP ᆯ/ETM 쏠/VV ᆫ가/EF ?/SF
+[CHANGED]	54	KEEP	딴기적다	→ 딴 기적다
+		tokens: 딴/MM 기/NNB 적/VA 다/EF
+[CHANGED]	57	KEEP	친구 덕에 배가 터지리만큼 잘 먹었다.	→ 친구 덕에 배가 터지리 만큼 잘 먹었다.
+		tokens: 친구/NNG 덕/NNG 에/JKB 배/NNG 가/JKS 터지/VV 리/EC 만큼/NNB 잘/MAG 먹/VV 었/EP 다/EF ./SF
+[CHANGED]	표5	KEEP	속고삿	→ 속고 삿
+		tokens: 속/VV 고/EC 사/VV 앗/EF
+[CHANGED]	표8	KEEP	강중강중	→ 강중강 중
+		tokens: 강/NNP 중/XR 강/NNG 중/NNB
+[CHANGED]	표14	KEEP	새앙쥐	→ 생쥐
+		tokens: 새앙쥐/NNG
+[CHANGED]	표17	KEEP	앞엣것	→ 앞엣 것
+		tokens: 앞/NNG 엣/JKG 것/NNB
+[CHANGED]	표17	KEEP	뒤엣것	→ 뒤엣 것
+		tokens: 뒤/NNG 엣/JKG 것/NNB
+[CHANGED]	표17	KEEP	썸벅썸벅	→ 씀벅씀벅
+		tokens: 썸벅썸벅/MAG
+[CHANGED]	표26	KEEP	께름직하다	→ 게름직하다
+		tokens: 게르/NNG* ᆷ직/EC 하/VX 다/EF
+
+FIX MISS: 11
+FIX PASS: 43
+FIX-D PASS: 17
+KEEP CHANGED: 26
+KEEP OK: 1967

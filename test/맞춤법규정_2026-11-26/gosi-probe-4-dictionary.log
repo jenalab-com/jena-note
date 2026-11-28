@@ -1,0 +1,119 @@
+[MISS]	6	FIX	끄치	→ 끄치	(기대: 끝이)
+		tokens: 끄치/IC
+[MISS]	9	FIX	히다	→ 히다	(기대: 희다)
+		tokens: 히다/NNG
+[MISS]	11	FIX	선률	→ 선률	(기대: 선율)
+		tokens: 선율/NNP*
+[CHANGED]	16	KEEP	나아도	→ 나도
+		tokens: 나/VV 아도/EC
+[CHANGED]	16	KEEP	나아서	→ 나서
+		tokens: 나/VV 아서/EC
+[CHANGED]	18	KEEP	둥그시다	→ 둥긋이 다
+		tokens: 둥글/VA 시/EP 다/EC
+[CHANGED]	41	KEEP	꽃이다	→ 꽃이 다
+		tokens: 꽃/NNG 이/JKS 다/MAG
+[MISS]	41	FIX-D	꽃 마저 졌다.	→ 꽃 마저 졌다.	(기대: 꽃마저 졌다.)
+		tokens: 꽃/NNG 마저/MAG 지/VV 었/EP 다/EF ./SF
+[MISS]	41	FIX-D	이것은 꽃 입니다.	→ 이것은 꽃 입니다.	(기대: 이것은 꽃입니다.)
+		tokens: 이것/NP 은/JX 꽃/NNG 이/VCP ᆸ니다/EF ./SF
+[MISS]	43	FIX-D	연필 한자루	→ 연필 한자루	(기대: 연필 한 자루)
+		tokens: 연필/NNG 한/MM 자루/NNG
+[MISS]	45	FIX-D	열내지 스물	→ 열내지 스물	(기대: 열 내지 스물)
+		tokens: 열/NR 내지/MAG 스물/NR
+[MISS]	45	FIX-D	청군대 백군	→ 청군대 백군	(기대: 청군 대 백군)
+		tokens: 청/NNP 군대/NNG 백/NNP 군/NNB
+[MISS]	45	FIX-D	이사장및 이사들	→ 이사장및 이사들	(기대: 이사장 및 이사들)
+		tokens: 이사장/NNG 및/MAG 이사/NNG 들/XSN
+[CHANGED]	46	KEEP	좀더 큰것	→ 좀더 큰 것
+		tokens: 좀/MAG 더/MAG 크/VA ᆫ/ETM 것/NNB
+[CHANGED]	47	KEEP	비가 올듯하다.	→ 비가 올 듯하다.
+		tokens: 비/NNG 가/JKS 오/VV ᆯ/ETM 듯/NNB 하/XSA 다/EF ./SF
+[CHANGED]	47	KEEP	그 일은 할만하다.	→ 그 일은 할 만하다.
+		tokens: 그/MM 일/NNG 은/JX 하/VV ᆯ/ETM 만/NNB 하/XSA 다/EF ./SF
+[CHANGED]	47	KEEP	일이 될법하다.	→ 일이 될 법하다.
+		tokens: 일/NNG 이/JKC 되/VV ᆯ/ETM 법/NNB 하/XSA 다/EF ./SF
+[CHANGED]	47	KEEP	비가 올성싶다.	→ 비가 올 성 싶다.
+		tokens: 비/NNG 가/JKS 오/VV ᆯ/ETM 성/NNB 싶/VX 다/EF ./SF
+[CHANGED]	47	KEEP	잘 아는척한다.	→ 잘 아는 척한다.
+		tokens: 잘/MAG 알/VV 는/ETM 척/NNB 하/XSV ᆫ다/EF ./SF
+[MISS]	47	FIX-D	그가 올 듯도하다.	→ 그가 올 듯도하다.	(기대: 그가 올 듯도 하다.)
+		tokens: 그/NP 가/JKS 오/VV ᆯ/ETM 듯/NNB 도/JX 하/VX 다/EF ./SF
+[MISS]	48	FIX-D	최치원선생	→ 최치원선생	(기대: 최치원 선생)
+		tokens: 최치원/NNP 선생/NNG
+[MISS]	48	FIX-D	박동식박사	→ 박동식박사	(기대: 박동식 박사)
+		tokens: 박동식/NNP 박사/NNG
+[MISS]	51	FIX-D	가붓히 했다.	→ 가붓히 했다.	(기대: 가붓이 했다.)
+		tokens: 가/XPN 붓/NNG 히/XSM 하/VV 였/EP 다/EF ./SF
+[MISS]	51	FIX-D	나붓히 했다.	→ 나붓히 했다.	(기대: 나붓이 했다.)
+		tokens: 나/NP 붓/NNG 히/XSM 하/VV 였/EP 다/EF ./SF
+[MISS]	51	FIX-D	둥긋히 했다.	→ 둥긋히 했다.	(기대: 둥긋이 했다.)
+		tokens: 둥/MAG 긋/VV-I 히/XSM 하/VV 였/EP 다/EF ./SF
+[WRONG]	51	FIX-D	반듯히 했다.	→ 반듯이했다.	(기대: 반듯이 했다.)
+		tokens: 반듯/XR 히/XSM 하/VV 였/EP 다/EF ./SF
+[WRONG]	51	FIX-D	산뜻히 했다.	→ 산뜻이했다.	(기대: 산뜻이 했다.)
+		tokens: 산뜻/XR 히/XSM 하/VV 였/EP 다/EF ./SF
+[WRONG]	51	FIX-D	의젓히 했다.	→ 의젓이했다.	(기대: 의젓이 했다.)
+		tokens: 의젓/XR 히/XSM 하/VV 였/EP 다/EF ./SF
+[WRONG]	51	FIX-D	가까히 했다.	→ 가까히했다.	(기대: 가까이 했다.)
+		tokens: 가까히/NNG 하/XSV 였/EP 다/EF ./SF
+[MISS]	51	FIX-D	날카로히 했다.	→ 날카로히 했다.	(기대: 날카로이 했다.)
+		tokens: 날카로/NNG 히/XSM 하/VV 였/EP 다/EF ./SF
+[MISS]	51	FIX-D	대수로히 했다.	→ 대수로히 했다.	(기대: 대수로이 했다.)
+		tokens: 대/XPN 수로/NNG 히/XSM 하/VV 였/EP 다/EF ./SF
+[MISS]	51	FIX-D	번거로히 했다.	→ 번거로히 했다.	(기대: 번거로이 했다.)
+		tokens: 번거로/NNG 히/XSM 하/VV 였/EP 다/EF ./SF
+[WRONG]	51	FIX-D	겹겹히 했다.	→ 겹겹이했다.	(기대: 겹겹이 했다.)
+		tokens: 겹겹/NNG 히/XSM 하/VV 였/EP 다/EF ./SF
+[WRONG]	51	FIX-D	집집히 했다.	→ 집집이했다.	(기대: 집집이 했다.)
+		tokens: 집/NNG 집/NNG 히/XSM 하/VV 였/EP 다/EF ./SF
+[MISS]	51	FIX-D	가만이 했다.	→ 가만이 했다.	(기대: 가만히 했다.)
+		tokens: 가만/MAG 이/JKS 하/VV 였/EP 다/EF ./SF
+[MISS]	51	FIX-D	각별이 했다.	→ 각별이 했다.	(기대: 각별히 했다.)
+		tokens: 각/MM 별/NNG 이/JKS 하/VV 였/EP 다/EF ./SF
+[MISS]	51	FIX-D	소홀이 했다.	→ 소홀이 했다.	(기대: 소홀히 했다.)
+		tokens: 소홀히/MAG* 하/VV 였/EP 다/EF ./SF
+[MISS]	51	FIX-D	쓸쓸이 했다.	→ 쓸쓸이 했다.	(기대: 쓸쓸히 했다.)
+		tokens: 쓸쓸히/MAG* 하/XSV 였/EP 다/EF ./SF
+[MISS]	51	FIX-D	정결이 했다.	→ 정결이 했다.	(기대: 정결히 했다.)
+		tokens: 정결/NNG 이/JKS 하/VV 였/EP 다/EF ./SF
+[MISS]	51	FIX-D	과감이 했다.	→ 과감이 했다.	(기대: 과감히 했다.)
+		tokens: 과감/XR 이/JKS 하/VV 였/EP 다/EF ./SF
+[MISS]	51	FIX-D	공평이 했다.	→ 공평이 했다.	(기대: 공평히 했다.)
+		tokens: 공평/NNG 이/JKS 하/VV 였/EP 다/EF ./SF
+[MISS]	51	FIX-D	당당이 했다.	→ 당당이 했다.	(기대: 당당히 했다.)
+		tokens: 당/NNG 당/NNG 이/JKS 하/VV 였/EP 다/EF ./SF
+[MISS]	51	FIX-D	상당이 했다.	→ 상당이 했다.	(기대: 상당히 했다.)
+		tokens: 상당/NNG 이/JKS 하/VV 였/EP 다/EF ./SF
+[WRONG]	51	FIX-D	조용이 했다.	→ 조용이했다.	(기대: 조용히 했다.)
+		tokens: 조/MM 용이/NNG 하/XSA 였/EP 다/EF ./SF
+[WRONG]	51	FIX-D	고요이 했다.	→ 고요히했다.	(기대: 고요히 했다.)
+		tokens: 고요/NNG 이/XSM 하/VV 였/EP 다/EF ./SF
+[MISS]	52	FIX-D	목과	→ 목과	(기대: 모과)
+		tokens: 목/NNG 과/JC
+[WRONG]	53	FIX	어디로 갈꺼나.	→ 어디로 갈 꺼나.	(기대: 어디로 갈거나.)
+		tokens: 어디/NP 로/JKB 가/VV ᆯ/ETM 꺼/NNB 이/VCP 나/EF ./SF
+[WRONG]	53	FIX	자네 말이 옳을쎄.	→ 자네 말이 옳을 쎄.	(기대: 자네 말이 옳을세.)
+		tokens: 자네/NP 말/NNG 이/JKS 옳/VA 을/ETM 쎄/VA ./SF
+[MISS]	53	FIX	누가 볼쎄라 숨었다.	→ 누가 볼쎄라 숨었다.	(기대: 누가 볼세라 숨었다.)
+		tokens: 누구/NP 가/JKS 볼쎄/NNG 이/VCP 라/EC 숨/VV 었/EP 다/EF ./SF
+[WRONG]	53	FIX	그것은 아니올씨다.	→ 그것은 아니올 씨다.	(기대: 그것은 아니올시다.)
+		tokens: 그것/NP 은/JX 아니/IC 오/VV ᆯ/ETM 씨/NNB 이/VCP 다/EF ./SF
+[MISS]	56	FIX	깊든 물이 얕아졌다.	→ 깊든 물이 얕아졌다.	(기대: 깊던 물이 얕아졌다.)
+		tokens: 깊/VA 든/EC 물/NNG 이/JKS 얕/VA 아/EC 지/VX 었/EP 다/EF ./SF
+[MISS]	56	FIX	그렇게 좋든가?	→ 그렇게 좋든가?	(기대: 그렇게 좋던가?)
+		tokens: 그렇게/MAG 좋/VA 든가/EF ?/SF
+[CHANGED]	부호	KEEP	“어디 나하고 한번…….” 하고 민수가 나섰다.	→ “어디 나하고 한 번…….” 하고 민수가 나섰다.
+		tokens: “/SSO 어디/IC 나/NP 하고/JKB 한/MM 번/NNB ……/SE ./SF ”/SSC 하/VV 고/EC 민수/NNP 가/JKS 나서/VV 었/EP 다/EF ./SF
+[CHANGED]	부호	KEEP	“어디 나하고 한번.......” 하고 민수가 나섰다.	→ “어디 나하고 한 번.......” 하고 민수가 나섰다.
+		tokens: “/SSO 어디/IC 나/NP 하고/JKB 한/MM 번/NNB ......./SF ”/SSC 하/VV 고/EC 민수/NNP 가/JKS 나서/VV 었/EP 다/EF ./SF
+[CHANGED]	부호	KEEP	“어디 나하고 한번….” 하고 민수가 나섰다.	→ “어디 나하고 한 번….” 하고 민수가 나섰다.
+		tokens: “/SSO 어디/IC 나/NP 하고/JKB 한/MM 번/NNB …/SE ./SF ”/SSC 하/VV 고/EC 민수/NNP 가/JKS 나서/VV 었/EP 다/EF ./SF
+
+FIX MISS: 6
+FIX PASS: 127
+FIX WRONG: 3
+FIX-D MISS: 25
+FIX-D PASS: 59
+FIX-D WRONG: 8
+KEEP CHANGED: 13
+KEEP OK: 1795

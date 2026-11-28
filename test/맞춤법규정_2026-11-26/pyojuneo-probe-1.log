@@ -1,0 +1,42 @@
+[CHANGED]	22	KEEP	심돋우개	→ 심 돋우게
+		tokens: 심/XR 돋우/VV 게/EC*
+[CHANGED]	25	KEEP	짓고땡	→ 짓고 땡
+		tokens: 짓/VV-I 고/EC 땡/MAG
+[CHANGED]	16	KEEP	시뉘	→ 신위
+		tokens: 신위/NNG*
+[CHANGED]	26	KEEP	다기지다	→ 다 귀지다
+		tokens: 다/MAG 귀지/NNG* 이/VCP 다/EF
+[CHANGED]	26	KEEP	닭의장	→ 닭의 장
+		tokens: 닭/NNG 의/JKG 장/NNG
+[CHANGED]	26	KEEP	땔거리	→ 땔 거리
+		tokens: 때/VV ᆯ/ETM 거리/NNB
+[CHANGED]	26	KEEP	뜬것	→ 뜬 것
+		tokens: 뜨/VV ᆫ/ETM 것/NNB
+[CHANGED]	26	KEEP	만장중	→ 만장 중
+		tokens: 만장/NNG 중/NNB
+[CHANGED]	26	KEEP	면화씨	→ 면화 씨
+		tokens: 면화/NNG 씨/NNB
+[CHANGED]	26	KEEP	성기다	→ 성구다
+		tokens: 성귀/NNG* 이/VCP 다/EF
+[CHANGED]	26	KEEP	앉음새	→ 앉음 새
+		tokens: 앉/VV 음/EC 새/NNG
+[CHANGED]	26	KEEP	앉음앉음	→ 앉음 앉음
+		tokens: 앉/VV 음/EC 앉/VV 음/EF
+[CHANGED]	26	KEEP	양념거리	→ 양념 거리
+		tokens: 양념/NNG 거리/NNB
+[CHANGED]	26	KEEP	어금버금하다	→ 어 금버금하다
+		tokens: 어/IC 금/MAJ 버금/NNG 하/XSV 다/EF
+[CHANGED]	26	KEEP	어금지금하다	→ 어 금지금하다
+		tokens: 어/IC 금/MAJ 지금/MAG 하/VV 다/EF
+[CHANGED]	26	KEEP	책거리	→ 책 거리
+		tokens: 책/NNG 거리/NNB
+[CHANGED]	5	KEEP	수지	→ 숫쥐
+		tokens: 수쥐/NNG*
+[MISS]	25	FIX	먼발치기	→ 먼발치기	(기대: 먼발치)
+		tokens: 먼발치/NNG 기/XSN
+
+FIX MISS: 1
+FIX PASS: 217
+FIX-D PASS: 16
+KEEP CHANGED: 17
+KEEP OK: 888

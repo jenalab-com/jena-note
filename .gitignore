@@ -27,3 +27,7 @@ Sources/JenaNoteKit/Resources/KiwiModel/
 
 # Generated locally from the tracked Kiwi source snapshot
 Vendor/Kiwi/Kiwi.xcframework/
+
+# 국립국어원 규정·해설 원문(저작권이 국립국어원에 있어 저장소에 올리지 않는다)과 해설 본문이 담긴 측정 기록
+docs/*.pdf
+test/맞춤법규정_2026-11-26/prose-*.log

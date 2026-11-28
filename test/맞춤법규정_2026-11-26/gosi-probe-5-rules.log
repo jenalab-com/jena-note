@@ -1,0 +1,37 @@
+[CHANGED]	18	KEEP	둥그시다	→ 둥긋이 다
+		tokens: 둥글/VA 시/EP 다/EC
+[MISS]	43	FIX-D	차 한대	→ 차 한대	(기대: 차 한 대)
+		tokens: 차/NNG 한/MM 대/NNB
+[MISS]	43	FIX-D	옷 한벌	→ 옷 한벌	(기대: 옷 한 벌)
+		tokens: 옷/NNG 한/MM 벌/NNB
+[MISS]	43	FIX-D	연필 한자루	→ 연필 한자루	(기대: 연필 한 자루)
+		tokens: 연필/NNG 한/MM 자루/NNG
+[MISS]	43	FIX-D	집 한채	→ 집 한채	(기대: 집 한 채)
+		tokens: 집/NNG 한/MM 채/NNB
+[MISS]	45	FIX-D	열내지 스물	→ 열내지 스물	(기대: 열 내지 스물)
+		tokens: 열/NR 내지/MAG 스물/NR
+[MISS]	45	FIX-D	사과, 배등속	→ 사과, 배등속	(기대: 사과, 배 등속)
+		tokens: 사과/NNG ,/SP 배/NNG 등/NNB 속/NNG
+[MISS]	51	FIX-D	각별이 보았다.	→ 각별이 보았다.	(기대: 각별히 보았다.)
+		tokens: 각/MM 별/NNG 이/JKS 보/VV 았/EP 다/EF ./SF
+[MISS]	51	FIX-D	소홀이 보았다.	→ 소홀이 보았다.	(기대: 소홀히 보았다.)
+		tokens: 소홀히/MAG* 보/VV 았/EP 다/EF ./SF
+[MISS]	51	FIX-D	정결이 보았다.	→ 정결이 보았다.	(기대: 정결히 보았다.)
+		tokens: 정결/NNG 이/JKS 보/VV 았/EP 다/EF ./SF
+[MISS]	51	FIX-D	공평이 보았다.	→ 공평이 보았다.	(기대: 공평히 보았다.)
+		tokens: 공평/NNG 이/JKS 보/VV 았/EP 다/EF ./SF
+[MISS]	51	FIX-D	상당이 보았다.	→ 상당이 보았다.	(기대: 상당히 보았다.)
+		tokens: 상당/NNG 이/JKS 보/VV 았/EP 다/EF ./SF
+[MISS]	51	FIX-D	조용이 보았다.	→ 조용이 보았다.	(기대: 조용히 보았다.)
+		tokens: 조용/XR 이/XSN 보/VV 았/EP 다/EF ./SF
+[MISS]	56	FIX	깊든 물이 얕아졌다.	→ 깊든 물이 얕아졌다.	(기대: 깊던 물이 얕아졌다.)
+		tokens: 깊/VA 든/EC 물/NNG 이/JKS 얕/VA 아/EC 지/VX 었/EP 다/EF ./SF
+[MISS]	56	FIX	그렇게 좋든가?	→ 그렇게 좋든가?	(기대: 그렇게 좋던가?)
+		tokens: 그렇게/MAG 좋/VA 든가/EF ?/SF
+
+FIX MISS: 2
+FIX PASS: 132
+FIX-D MISS: 12
+FIX-D PASS: 77
+KEEP CHANGED: 1
+KEEP OK: 1807

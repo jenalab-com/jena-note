@@ -7,7 +7,7 @@ let package = Package(
     targets: [
         .binaryTarget(name: "Kiwi", path: "Vendor/Kiwi/Kiwi.xcframework"),
         .target(name: "JenaNoteKit", dependencies: ["Kiwi"], path: "Sources/JenaNoteKit",
-                resources: [.copy("Resources/KiwiModel"), .copy("Resources/ThirdParty")],
+                resources: [.copy("Resources/KiwiModel"), .copy("Resources/Orthography"), .copy("Resources/ThirdParty")],
                 linkerSettings: [.linkedLibrary("c++")]),
         .executableTarget(
             name: "JenaNote",
@@ -17,7 +17,8 @@ let package = Package(
         .testTarget(
             name: "JenaNoteKitTests",
             dependencies: ["JenaNoteKit"],
-            path: "Tests/JenaNoteKitTests"
+            path: "Tests/JenaNoteKitTests",
+            resources: [.copy("Orthography")]
         ),
     ]
 )

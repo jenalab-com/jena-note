@@ -25,7 +25,9 @@ final class LiveProofreadingController {
     private(set) var markedRanges: [NSRange] = []
     private static let logger = Logger(subsystem: "com.jenalab.jenanote", category: "proofreading")
 
-    init(textView: NSTextView, delay: TimeInterval = 2, dictionary: PersonalDictionaryStore = .shared,
+    /// The check runs once typing has paused for `delay`: long enough not to flag a word still being
+    /// typed, short enough that the marks do not feel late.
+    init(textView: NSTextView, delay: TimeInterval = 1, dictionary: PersonalDictionaryStore = .shared,
          check: @escaping Check = { try await KiwiProofreadingEngine.shared.check($0) }) {
         self.textView = textView
         self.dictionary = dictionary
@@ -118,7 +120,9 @@ final class LiveProofreadingController {
                     else {
                         corrected = try await self.check(input)
                         try Task.checkCancellation()
-                        if self.cache.count >= 64 { self.cache.removeAll(keepingCapacity: true) }
+                        // 화면 한 장(앞뒤 문맥 포함 6,000자)은 문장 150개쯤이다. 64개에서 비우면 글자 하나를 고칠 때마다
+                        // 보이는 문장을 전부 다시 검사하게 된다.
+                        if self.cache.count >= 1024 { self.cache.removeAll(keepingCapacity: true) }
                         self.cache[input] = corrected
                     }
                     let context = DictionaryWorkContext.locate(documentURL: (view?.window?.windowController?.document as? MarkdownDocument)?.fileURL)

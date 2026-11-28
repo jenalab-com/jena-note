@@ -1,0 +1,39 @@
+[MISS]	42 지(어미)	FIX-D	어떻게 할 지 모르겠다.	→ 어떻게 할 지 모르겠다.	(기대: 어떻게 할지 모르겠다.)
+		tokens: 어떻/VA-I 게/EC 하/VV ᆯ/ETM 지/NNB 모르/VV 겠/EP 다/EF ./SF
+[MISS]	45 등	FIX-D	사과, 배등이 있다.	→ 사과, 배등이 있다.	(기대: 사과, 배 등이 있다.)
+		tokens: 사과/NNG ,/SP 배/NNG 등/NNB 이/JKS 있/VV 다/EF ./SF
+[MISS]	54 -꾼	FIX-D	그는 일군이다.	→ 그는 일군이다.	(기대: 그는 일꾼이다.)
+		tokens: 그/NP 는/JX 일군/NNG 이/VCP 다/EF ./SF
+[MISS]	57 맞히다	FIX-D	정답을 맞췄다.	→ 정답을 맞췄다.	(기대: 정답을 맞혔다.)
+		tokens: 정답/NNG 을/JKO 맞추/VV 었/EP 다/EF ./SF
+[MISS]	57 늘리다	FIX-D	수출량을 늘인다.	→ 수출량을 늘인다.	(기대: 수출량을 늘린다.)
+		tokens: 수출/NNG 량/NNG 을/JKO 늘이/VV ᆫ다/EF ./SF
+[MISS]	57 로써	FIX-D	대화로서 해결했다.	→ 대화로서 해결했다.	(기대: 대화로써 해결했다.)
+		tokens: 대화/NNG 로서/JKB 해결/NNG 하/XSV 였/EP 다/EF ./SF
+[MISS]	오타	FIX-D	어의없는 일이다.	→ 어의없는 일이다.	(기대: 어이없는 일이다.)
+		tokens: 어의/NNG 없/VA 는/ETM 일/NNG 이/VCP 다/EF ./SF
+[MISS]	오타	FIX-D	이 자리를 빌어 감사드립니다.	→ 이 자리를 빌어 감사드립니다.	(기대: 이 자리를 빌려 감사드립니다.)
+		tokens: 이/MM 자리/NNG 를/JKO 빌/VV 어/EC 감사/NNG 드리/VV ᆸ니다/EF ./SF
+[MISS]	오타	FIX-D	금새 어두워졌다.	→ 금새 어두워졌다.	(기대: 금세 어두워졌다.)
+		tokens: 금새/MAG 어둡/VA-I 어/EC 지/VX 었/EP 다/EF ./SF
+[MISS]	오타	FIX-D	친구와 사겼다.	→ 친구와 사겼다.	(기대: 친구와 사귀었다.)
+		tokens: 친구/NNG 와/JKB 사귀/VV 었/EP 다/EF ./SF
+[MISS]	오타	FIX-D	결제 서류를 올렸다.	→ 결제 서류를 올렸다.	(기대: 결재 서류를 올렸다.)
+		tokens: 결제/NNG 서류/NNG 를/JKO 올리/VV 었/EP 다/EF ./SF
+[MISS]	오타	FIX-D	감기가 다 낳았다.	→ 감기가 다 낳았다.	(기대: 감기가 다 나았다.)
+		tokens: 감기/NNG 가/JKS 다/MAG 낳/VV 았/EP 다/EF ./SF
+[WRONG]	오타	FIX-D	어떻해 해야 할지 모르겠다.	→ 어떻해해야 할지 모르겠다.	(기대: 어떡해 해야 할지 모르겠다.)
+		tokens: 어떻/VA-I 하/XSA 여/EC 하/VX 여야/EC 하/VX ᆯ지/EC 모르/VV 겠/EP 다/EF ./SF
+[MISS]	오타	FIX-D	문안한 선택이다.	→ 문안한 선택이다.	(기대: 무난한 선택이다.)
+		tokens: 문안/NNG 하/XSV ᆫ/ETM 선택/NNG 이/VCP 다/EF ./SF
+[MISS]	오타	FIX-D	역활을 맡았다.	→ 역활을 맡았다.	(기대: 역할을 맡았다.)
+		tokens: 역활/NNG 을/JKO 맡/VV 았/EP 다/EF ./SF
+[MISS]	오타	FIX-D	희안한 일이다.	→ 희안한 일이다.	(기대: 희한한 일이다.)
+		tokens: 희/NNG 안/MAG 하/VV ᆫ/ETM 일/NNG 이/VCP 다/EF ./SF
+[MISS]	오타	FIX-D	설레임을 느꼈다.	→ 설레임을 느꼈다.	(기대: 설렘을 느꼈다.)
+		tokens: 설레이/VV ᆷ/ETN 을/JKO 느끼/VV 었/EP 다/EF ./SF
+
+FIX-D MISS: 16
+FIX-D PASS: 62
+FIX-D WRONG: 1
+KEEP OK: 11

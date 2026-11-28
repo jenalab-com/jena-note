@@ -1,0 +1,21 @@
+{
+  "name": "표준국어대사전 (Standard Korean Language Dictionary)",
+  "publisher": "국립국어원 (National Institute of Korean Language)",
+  "homepage": "https://stdict.korean.go.kr",
+  "repository": "https://github.com/spellcheck-ko/korean-dict-nikl-stdict",
+  "commit": "3bac283568a6a2ef5e2645a752fd011de56893a2",
+  "data_date": "2019-06-25",
+  "entries": 434240,
+  "license": "CC BY-SA 2.0 KR",
+  "license_url": "https://creativecommons.org/licenses/by-sa/2.0/kr/",
+  "derived_files": [
+    "Sources/JenaNoteKit/Resources/Orthography/stdict-words.txt",
+    "Sources/JenaNoteKit/Resources/Orthography/stdict-phrases.txt",
+    "Sources/JenaNoteKit/Resources/Orthography/stdict-loanwords.txt",
+    "Sources/JenaNoteKit/Resources/Orthography/stdict-adverbs.txt",
+    "Sources/JenaNoteKit/Resources/Orthography/stdict-redirects.dict",
+    "Vendor/Stdict/redirects.tsv",
+    "Tests/JenaNoteKitTests/Orthography/stdict-redirects.tsv",
+    "Tests/JenaNoteKitTests/Orthography/stdict-examples.tsv"
+  ]
+}
