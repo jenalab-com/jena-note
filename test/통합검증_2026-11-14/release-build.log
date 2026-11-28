@@ -1,0 +1,71 @@
+Another instance of SwiftPM (PID: 40830) is already running using '/Volumes/Backup/Project/jena/source/jena-note/.build', waiting until that process has finished execution...Building for production...
+[Constructing description]
+[Planning deferred tasks]
+[Finalizing plan]
+[1 / 13] JenaNoteKit
+[1 / 14]
+[1 / 13]
+[1 / 14] JenaNoteKit
+[1 / 16] JenaNoteKit
+[5 / 13]
+[5 / 12] JenaNote_JenaNoteKit
+[6 / 13] JenaNoteKit
+[6 / 13] JenaNote_JenaNoteKit
+[7 / 14]
+[7 / 14] JenaNoteKit
+[7 / 15] JenaNoteKit
+[8 / 16]
+[17 / 80]
+[18 / 80]
+[19 / 80]
+[21 / 80]
+[25 / 80]
+[30 / 80]
+[33 / 80]
+[34 / 80]
+[38 / 80]
+[39 / 80]
+[41 / 80]
+[42 / 80]
+[44 / 80]
+[49 / 80]
+[51 / 80]
+[54 / 80]
+[55 / 80]
+[56 / 80]
+[64 / 80]
+[67 / 80]
+[68 / 80]
+[69 / 80]
+[70 / 80]
+[71 / 80]
+[73 / 80]
+/Volumes/Backup/Project/jena/source/jena-note/Sources/JenaNoteKit/ai/AIChatViewController.swift:666:25: warning: 'where' only applies to the second pattern match in this 'case'
+ 664 |         case 125: skillSuggestions.move(by: 1); return true            // ↓
+ 665 |         case 126: skillSuggestions.move(by: -1); return true           // ↑
+ 666 |         case 36, 76, 48 where plain:                                     // Return, Enter, Tab
+     |                  |   |  `- warning: 'where' only applies to the second pattern match in this 'case'
+     |                  |   `- note: disambiguate by adding a line break between them if this is desired
+     |                  `- note: duplicate the 'where' on both patterns to check both patterns
+ 667 |             if let skill = skillSuggestions.selected { completeSkill(skill) }
+ 668 |             return true
+[74 / 80] JenaNoteKit
+[75 / 80] JenaNoteKit
+[75 / 79] JenaNoteKit
+[75 / 78]
+[78 / 78] JenaNoteKit
+[78 / 79] JenaNote-product
+[78 / 80] JenaNote-product
+[78 / 81] JenaNote-product
+[78 / 82] JenaNote-product
+[78 / 81] JenaNote-product
+[79 / 81] JenaNoteKit
+[79 / 82] JenaNote-product
+[79 / 83] JenaNote-product
+[80 / 83] JenaNote-product
+[82 / 83] JenaNote-product
+[83 / 83] JenaNote-product
+[83 / 84] JenaNote-product
+[83 / 85] JenaNote-product
+[85 / 85] JenaNote-product
+Build complete! (347.73초)
