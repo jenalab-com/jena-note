@@ -1,0 +1,1569 @@
+Building for debugging...
+[Using on-disk description]
+[1 / 3]
+[1 / 3] JenaNoteKit
+[1 / 4] JenaNote_JenaNoteKit
+[1 / 3] JenaNote-product
+[1 / 2] JenaNoteKitTests-product
+[1 / 3] JenaNoteKitTests-product
+[2 / 4] JenaNoteKitTests-product
+[3 / 5] JenaNoteKitTests-product
+Build complete! (7.14초)
+Test Suite 'All tests' started at 2026-11-28 20:04:54.484.
+Test Suite 'JenaNoteKitTests.xctest' started at 2026-11-28 20:04:54.485.
+Test Suite 'AIChatComposerTests' started at 2026-11-28 20:04:54.485.
+Test Case '-[JenaNoteKitTests.AIChatComposerTests testComposerContainsAllControlsAndFitsNarrowAndWidePanels]' started.
+Test Case '-[JenaNoteKitTests.AIChatComposerTests testComposerContainsAllControlsAndFitsNarrowAndWidePanels]' passed (0.359 seconds).
+Test Case '-[JenaNoteKitTests.AIChatComposerTests testKoreanCompositionConfirmationNeverSubmits]' started.
+Test Case '-[JenaNoteKitTests.AIChatComposerTests testKoreanCompositionConfirmationNeverSubmits]' passed (0.023 seconds).
+Test Case '-[JenaNoteKitTests.AIChatComposerTests testReturnSubmitsOnceAndShiftReturnInsertsNewline]' started.
+Test Case '-[JenaNoteKitTests.AIChatComposerTests testReturnSubmitsOnceAndShiftReturnInsertsNewline]' passed (0.002 seconds).
+Test Suite 'AIChatComposerTests' passed at 2026-11-28 20:04:54.870.
+	 Executed 3 tests, with 0 failures (0 unexpected) in 0.384 (0.385) seconds
+Test Suite 'AIChatLayoutTests' started at 2026-11-28 20:04:54.870.
+Test Case '-[JenaNoteKitTests.AIChatLayoutTests testLongMessagesReflowWhenPanelWidthChangesWithoutLosingText]' started.
+Test Case '-[JenaNoteKitTests.AIChatLayoutTests testLongMessagesReflowWhenPanelWidthChangesWithoutLosingText]' passed (0.018 seconds).
+Test Case '-[JenaNoteKitTests.AIChatLayoutTests testSplitDividerAllowsResizeUpToDoubleInitialWidthAndRestoresWidth]' started.
+Test Case '-[JenaNoteKitTests.AIChatLayoutTests testSplitDividerAllowsResizeUpToDoubleInitialWidthAndRestoresWidth]' passed (0.230 seconds).
+Test Case '-[JenaNoteKitTests.AIChatLayoutTests testUserBubbleIsOnRightAndAIHasNoBoxOnLeft]' started.
+Test Case '-[JenaNoteKitTests.AIChatLayoutTests testUserBubbleIsOnRightAndAIHasNoBoxOnLeft]' passed (0.004 seconds).
+Test Suite 'AIChatLayoutTests' passed at 2026-11-28 20:04:55.122.
+	 Executed 3 tests, with 0 failures (0 unexpected) in 0.252 (0.252) seconds
+Test Suite 'AIChatMarkdownTests' started at 2026-11-28 20:04:55.123.
+Test Case '-[JenaNoteKitTests.AIChatMarkdownTests testAssistantRendersMarkdownAndPreservesRawConversation]' started.
+Test Case '-[JenaNoteKitTests.AIChatMarkdownTests testAssistantRendersMarkdownAndPreservesRawConversation]' passed (0.013 seconds).
+Test Case '-[JenaNoteKitTests.AIChatMarkdownTests testCodeAndTableLayoutReflowsInsideSidebar]' started.
+Test Case '-[JenaNoteKitTests.AIChatMarkdownTests testCodeAndTableLayoutReflowsInsideSidebar]' passed (0.006 seconds).
+Test Case '-[JenaNoteKitTests.AIChatMarkdownTests testImagesRetainDescriptionWithoutLoadingAndNonWebLinksRemainText]' started.
+Test Case '-[JenaNoteKitTests.AIChatMarkdownTests testImagesRetainDescriptionWithoutLoadingAndNonWebLinksRemainText]' passed (0.001 seconds).
+Test Suite 'AIChatMarkdownTests' passed at 2026-11-28 20:04:55.142.
+	 Executed 3 tests, with 0 failures (0 unexpected) in 0.020 (0.020) seconds
+Test Suite 'AIChatPanelTests' started at 2026-11-28 20:04:55.142.
+Test Case '-[JenaNoteKitTests.AIChatPanelTests testBackgroundTabFinishesItsAnswerAndShowsProgress]' started.
+Test Case '-[JenaNoteKitTests.AIChatPanelTests testBackgroundTabFinishesItsAnswerAndShowsProgress]' passed (0.905 seconds).
+Test Case '-[JenaNoteKitTests.AIChatPanelTests testCapturePanel]' started.
+/Volumes/Backup/Project/jena/source/jena-note/Tests/JenaNoteKitTests/AIChatPanelTests.swift:197: -[JenaNoteKitTests.AIChatPanelTests testCapturePanel] : Test skipped - capture only
+Test Case '-[JenaNoteKitTests.AIChatPanelTests testCapturePanel]' skipped (0.001 seconds).
+Test Case '-[JenaNoteKitTests.AIChatPanelTests testClosingABusyTabStopsItsRequest]' started.
+Test Case '-[JenaNoteKitTests.AIChatPanelTests testClosingABusyTabStopsItsRequest]' passed (0.071 seconds).
+Test Case '-[JenaNoteKitTests.AIChatPanelTests testEachTabKeepsItsOwnModel]' started.
+Test Case '-[JenaNoteKitTests.AIChatPanelTests testEachTabKeepsItsOwnModel]' passed (0.071 seconds).
+Test Case '-[JenaNoteKitTests.AIChatPanelTests testStartsByAskingWhichAIAndOpensTabsPerChoice]' started.
+Test Case '-[JenaNoteKitTests.AIChatPanelTests testStartsByAskingWhichAIAndOpensTabsPerChoice]' passed (0.076 seconds).
+Test Case '-[JenaNoteKitTests.AIChatPanelTests testTabsFollowTheWorkAcrossDocuments]' started.
+Test Case '-[JenaNoteKitTests.AIChatPanelTests testTabsFollowTheWorkAcrossDocuments]' passed (0.065 seconds).
+Test Case '-[JenaNoteKitTests.AIChatPanelTests testTabsLineUpFromTheLeftWithCloseInsideEachTab]' started.
+Test Case '-[JenaNoteKitTests.AIChatPanelTests testTabsLineUpFromTheLeftWithCloseInsideEachTab]' passed (0.099 seconds).
+Test Case '-[JenaNoteKitTests.AIChatPanelTests testUninstalledAIOpensSettingsInsteadOfATab]' started.
+Test Case '-[JenaNoteKitTests.AIChatPanelTests testUninstalledAIOpensSettingsInsteadOfATab]' passed (0.015 seconds).
+Test Suite 'AIChatPanelTests' passed at 2026-11-28 20:04:56.447.
+	 Executed 8 tests, with 1 test skipped and 0 failures (0 unexpected) in 1.303 (1.304) seconds
+Test Suite 'AIClientTimeoutTests' started at 2026-11-28 20:04:56.447.
+Test Case '-[JenaNoteKitTests.AIClientTimeoutTests testArgumentsUnchangedByTimeout]' started.
+Test Case '-[JenaNoteKitTests.AIClientTimeoutTests testArgumentsUnchangedByTimeout]' passed (0.000 seconds).
+Test Case '-[JenaNoteKitTests.AIClientTimeoutTests testTimeoutConstants]' started.
+Test Case '-[JenaNoteKitTests.AIClientTimeoutTests testTimeoutConstants]' passed (0.000 seconds).
+Test Suite 'AIClientTimeoutTests' passed at 2026-11-28 20:04:56.447.
+	 Executed 2 tests, with 0 failures (0 unexpected) in 0.000 (0.001) seconds
+Test Suite 'AIEpisodeSummaryStoreTests' started at 2026-11-28 20:04:56.447.
+Test Case '-[JenaNoteKitTests.AIEpisodeSummaryStoreTests testCancellingOneCallerDoesNotCancelOther]' started.
+Test Case '-[JenaNoteKitTests.AIEpisodeSummaryStoreTests testCancellingOneCallerDoesNotCancelOther]' passed (0.009 seconds).
+Test Case '-[JenaNoteKitTests.AIEpisodeSummaryStoreTests testCancelStopsQueue]' started.
+Test Case '-[JenaNoteKitTests.AIEpisodeSummaryStoreTests testCancelStopsQueue]' passed (0.010 seconds).
+Test Case '-[JenaNoteKitTests.AIEpisodeSummaryStoreTests testChangedSourceBecomesStaleAndRegenerates]' started.
+Test Case '-[JenaNoteKitTests.AIEpisodeSummaryStoreTests testChangedSourceBecomesStaleAndRegenerates]' passed (0.017 seconds).
+Test Case '-[JenaNoteKitTests.AIEpisodeSummaryStoreTests testFailureStopsAndKeepsEarlierSummaries]' started.
+Test Case '-[JenaNoteKitTests.AIEpisodeSummaryStoreTests testFailureStopsAndKeepsEarlierSummaries]' passed (0.009 seconds).
+Test Case '-[JenaNoteKitTests.AIEpisodeSummaryStoreTests testGenerationObserverFiresOnStartStoreAndFinish]' started.
+Test Case '-[JenaNoteKitTests.AIEpisodeSummaryStoreTests testGenerationObserverFiresOnStartStoreAndFinish]' passed (0.010 seconds).
+Test Case '-[JenaNoteKitTests.AIEpisodeSummaryStoreTests testInterruptedRewriteReadsAsMissingNotManual]' started.
+Test Case '-[JenaNoteKitTests.AIEpisodeSummaryStoreTests testInterruptedRewriteReadsAsMissingNotManual]' passed (0.009 seconds).
+Test Case '-[JenaNoteKitTests.AIEpisodeSummaryStoreTests testManualEditFreezesSummary]' started.
+Test Case '-[JenaNoteKitTests.AIEpisodeSummaryStoreTests testManualEditFreezesSummary]' passed (0.011 seconds).
+Test Case '-[JenaNoteKitTests.AIEpisodeSummaryStoreTests testMissingThenReadyAfterPrepare]' started.
+Test Case '-[JenaNoteKitTests.AIEpisodeSummaryStoreTests testMissingThenReadyAfterPrepare]' passed (0.007 seconds).
+Test Case '-[JenaNoteKitTests.AIEpisodeSummaryStoreTests testNoPendingFilesMakesNoCalls]' started.
+Test Case '-[JenaNoteKitTests.AIEpisodeSummaryStoreTests testNoPendingFilesMakesNoCalls]' passed (0.002 seconds).
+Test Case '-[JenaNoteKitTests.AIEpisodeSummaryStoreTests testRegenerateForceOverwritesManual]' started.
+Test Case '-[JenaNoteKitTests.AIEpisodeSummaryStoreTests testRegenerateForceOverwritesManual]' passed (0.014 seconds).
+Test Case '-[JenaNoteKitTests.AIEpisodeSummaryStoreTests testRegenerateRefusesDirtyOpenSummary]' started.
+Test Case '-[JenaNoteKitTests.AIEpisodeSummaryStoreTests testRegenerateRefusesDirtyOpenSummary]' passed (0.010 seconds).
+Test Case '-[JenaNoteKitTests.AIEpisodeSummaryStoreTests testRenamedEpisodeIsMissingAndOrphanKept]' started.
+Test Case '-[JenaNoteKitTests.AIEpisodeSummaryStoreTests testRenamedEpisodeIsMissingAndOrphanKept]' passed (0.007 seconds).
+Test Case '-[JenaNoteKitTests.AIEpisodeSummaryStoreTests testRetryResumesFromFailedFile]' started.
+Test Case '-[JenaNoteKitTests.AIEpisodeSummaryStoreTests testRetryResumesFromFailedFile]' passed (0.016 seconds).
+Test Case '-[JenaNoteKitTests.AIEpisodeSummaryStoreTests testRoundTripThroughPlainTextDoesNotFlagManual]' started.
+Test Case '-[JenaNoteKitTests.AIEpisodeSummaryStoreTests testRoundTripThroughPlainTextDoesNotFlagManual]' passed (0.007 seconds).
+Test Case '-[JenaNoteKitTests.AIEpisodeSummaryStoreTests testSecondPrepareQueuesBehindAndSameEpisodeSummarizedOnce]' started.
+Test Case '-[JenaNoteKitTests.AIEpisodeSummaryStoreTests testSecondPrepareQueuesBehindAndSameEpisodeSummarizedOnce]' passed (0.019 seconds).
+Test Case '-[JenaNoteKitTests.AIEpisodeSummaryStoreTests testSettingsSummaryUsesSettingsSubfolder]' started.
+Test Case '-[JenaNoteKitTests.AIEpisodeSummaryStoreTests testSettingsSummaryUsesSettingsSubfolder]' passed (0.009 seconds).
+Test Case '-[JenaNoteKitTests.AIEpisodeSummaryStoreTests testSharedRegistryReturnsSameInstancePerRoot]' started.
+Test Case '-[JenaNoteKitTests.AIEpisodeSummaryStoreTests testSharedRegistryReturnsSameInstancePerRoot]' passed (0.003 seconds).
+Test Case '-[JenaNoteKitTests.AIEpisodeSummaryStoreTests testStateSweepLoadsIndexOnce]' started.
+Test Case '-[JenaNoteKitTests.AIEpisodeSummaryStoreTests testStateSweepLoadsIndexOnce]' passed (0.017 seconds).
+Test Case '-[JenaNoteKitTests.AIEpisodeSummaryStoreTests testSymlinkedJenanoteFolderBlocksSummaryReadAndWrite]' started.
+Test Case '-[JenaNoteKitTests.AIEpisodeSummaryStoreTests testSymlinkedJenanoteFolderBlocksSummaryReadAndWrite]' passed (0.004 seconds).
+Test Case '-[JenaNoteKitTests.AIEpisodeSummaryStoreTests testSymlinkedSummaryIsNotRead]' started.
+Test Case '-[JenaNoteKitTests.AIEpisodeSummaryStoreTests testSymlinkedSummaryIsNotRead]' passed (0.005 seconds).
+Test Case '-[JenaNoteKitTests.AIEpisodeSummaryStoreTests testTokensUsedAccumulatesOnHandleEvenAfterFailure]' started.
+Test Case '-[JenaNoteKitTests.AIEpisodeSummaryStoreTests testTokensUsedAccumulatesOnHandleEvenAfterFailure]' passed (0.006 seconds).
+Test Case '-[JenaNoteKitTests.AIEpisodeSummaryStoreTests testUnchangedSourceSkipsGeneration]' started.
+Test Case '-[JenaNoteKitTests.AIEpisodeSummaryStoreTests testUnchangedSourceSkipsGeneration]' passed (0.006 seconds).
+Test Suite 'AIEpisodeSummaryStoreTests' passed at 2026-11-28 20:04:56.656.
+	 Executed 22 tests, with 0 failures (0 unexpected) in 0.207 (0.209) seconds
+Test Suite 'AILocalServerTests' started at 2026-11-28 20:04:56.656.
+Test Case '-[JenaNoteKitTests.AILocalServerTests testEarlyExitReportsTheServersOwnMessage]' started.
+Test Case '-[JenaNoteKitTests.AILocalServerTests testEarlyExitReportsTheServersOwnMessage]' passed (0.088 seconds).
+Test Case '-[JenaNoteKitTests.AILocalServerTests testExistingServerIsUsedButNotOwned]' started.
+Test Case '-[JenaNoteKitTests.AILocalServerTests testExistingServerIsUsedButNotOwned]' passed (0.001 seconds).
+Test Case '-[JenaNoteKitTests.AILocalServerTests testFinderLaunchedAppStillFindsHomebrewAndPassesTheConfiguredPort]' started.
+Test Case '-[JenaNoteKitTests.AILocalServerTests testFinderLaunchedAppStillFindsHomebrewAndPassesTheConfiguredPort]' passed (0.370 seconds).
+Test Case '-[JenaNoteKitTests.AILocalServerTests testLocalProviderHasNoSearchableExecutableUntilTheUserChoosesOne]' started.
+Test Case '-[JenaNoteKitTests.AILocalServerTests testLocalProviderHasNoSearchableExecutableUntilTheUserChoosesOne]' passed (0.000 seconds).
+Test Case '-[JenaNoteKitTests.AILocalServerTests testLocalRowShowsRunControlsAndHidesCLIOnes]' started.
+Test Case '-[JenaNoteKitTests.AILocalServerTests testLocalRowShowsRunControlsAndHidesCLIOnes]' passed (0.016 seconds).
+Test Case '-[JenaNoteKitTests.AILocalServerTests testMissingLaunchLocationIsReported]' started.
+Test Case '-[JenaNoteKitTests.AILocalServerTests testMissingLaunchLocationIsReported]' passed (0.001 seconds).
+Test Case '-[JenaNoteKitTests.AILocalServerTests testReasoningOnlyReplyIsAnErrorRatherThanAnEmptyAnswer]' started.
+Test Case '-[JenaNoteKitTests.AILocalServerTests testReasoningOnlyReplyIsAnErrorRatherThanAnEmptyAnswer]' passed (0.001 seconds).
+Test Case '-[JenaNoteKitTests.AILocalServerTests testReplyShowsTheAnswerNotTheModelsReasoning]' started.
+Test Case '-[JenaNoteKitTests.AILocalServerTests testReplyShowsTheAnswerNotTheModelsReasoning]' passed (0.000 seconds).
+Test Case '-[JenaNoteKitTests.AILocalServerTests testRequestCarriesThePromptAndOmitsAnUnchosenModel]' started.
+Test Case '-[JenaNoteKitTests.AILocalServerTests testRequestCarriesThePromptAndOmitsAnUnchosenModel]' passed (0.001 seconds).
+Test Case '-[JenaNoteKitTests.AILocalServerTests testRunWaitsForHealthThenStopEndsTheWholeProcessGroup]' started.
+Test Case '-[JenaNoteKitTests.AILocalServerTests testRunWaitsForHealthThenStopEndsTheWholeProcessGroup]' passed (0.284 seconds).
+Test Case '-[JenaNoteKitTests.AILocalServerTests testServerErrorMessageReachesTheWriter]' started.
+Test Case '-[JenaNoteKitTests.AILocalServerTests testServerErrorMessageReachesTheWriter]' passed (0.000 seconds).
+Test Case '-[JenaNoteKitTests.AILocalServerTests testServerThatNeverBecomesHealthyIsStoppedAtTheLimit]' started.
+Test Case '-[JenaNoteKitTests.AILocalServerTests testServerThatNeverBecomesHealthyIsStoppedAtTheLimit]' passed (0.112 seconds).
+Test Suite 'AILocalServerTests' passed at 2026-11-28 20:04:57.532.
+	 Executed 12 tests, with 0 failures (0 unexpected) in 0.875 (0.876) seconds
+Test Suite 'AIMemoryTests' started at 2026-11-28 20:04:57.532.
+Test Case '-[JenaNoteKitTests.AIMemoryTests testADamagedPositionInTheStateFileDoesNotCrash]' started.
+Test Case '-[JenaNoteKitTests.AIMemoryTests testADamagedPositionInTheStateFileDoesNotCrash]' passed (0.002 seconds).
+Test Case '-[JenaNoteKitTests.AIMemoryTests testAHalfWrittenLastLineWaitsForTheNextRead]' started.
+Test Case '-[JenaNoteKitTests.AIMemoryTests testAHalfWrittenLastLineWaitsForTheNextRead]' passed (0.001 seconds).
+Test Case '-[JenaNoteKitTests.AIMemoryTests testAnotherAITabContinuesFromTheConversation]' started.
+Test Case '-[JenaNoteKitTests.AIMemoryTests testAnotherAITabContinuesFromTheConversation]' passed (0.463 seconds).
+Test Case '-[JenaNoteKitTests.AIMemoryTests testBelowTheThresholdNothingIsSent]' started.
+Test Case '-[JenaNoteKitTests.AIMemoryTests testBelowTheThresholdNothingIsSent]' passed (0.001 seconds).
+Test Case '-[JenaNoteKitTests.AIMemoryTests testContextLeavesOutTheCurrentTabAndBoundsRecentLines]' started.
+Test Case '-[JenaNoteKitTests.AIMemoryTests testContextLeavesOutTheCurrentTabAndBoundsRecentLines]' passed (0.004 seconds).
+Test Case '-[JenaNoteKitTests.AIMemoryTests testFolderLivesInsideTheWorkOrAppSupportForOutside]' started.
+Test Case '-[JenaNoteKitTests.AIMemoryTests testFolderLivesInsideTheWorkOrAppSupportForOutside]' passed (0.000 seconds).
+Test Case '-[JenaNoteKitTests.AIMemoryTests testLogsAreKeptPerTabAndScopesReadWhatTheyShould]' started.
+Test Case '-[JenaNoteKitTests.AIMemoryTests testLogsAreKeptPerTabAndScopesReadWhatTheyShould]' passed (0.003 seconds).
+Test Case '-[JenaNoteKitTests.AIMemoryTests testPromptCarriesMemoryForTheAI]' started.
+Test Case '-[JenaNoteKitTests.AIMemoryTests testPromptCarriesMemoryForTheAI]' passed (0.000 seconds).
+Test Case '-[JenaNoteKitTests.AIMemoryTests testSharingIsOnByDefaultAndStoredInTheWork]' started.
+Test Case '-[JenaNoteKitTests.AIMemoryTests testSharingIsOnByDefaultAndStoredInTheWork]' passed (0.001 seconds).
+Test Case '-[JenaNoteKitTests.AIMemoryTests testSummarizerCatchesUpInChunksAndAdvances]' started.
+Test Case '-[JenaNoteKitTests.AIMemoryTests testSummarizerCatchesUpInChunksAndAdvances]' passed (0.028 seconds).
+Test Case '-[JenaNoteKitTests.AIMemoryTests testTurningSharingOnLaterIncludesTheOtherAIsLogs]' started.
+Test Case '-[JenaNoteKitTests.AIMemoryTests testTurningSharingOnLaterIncludesTheOtherAIsLogs]' passed (0.047 seconds).
+Test Suite 'AIMemoryTests' passed at 2026-11-28 20:04:58.084.
+	 Executed 11 tests, with 0 failures (0 unexpected) in 0.551 (0.552) seconds
+Test Suite 'AIMetadataTests' started at 2026-11-28 20:04:58.084.
+Test Case '-[JenaNoteKitTests.AIMetadataTests testClaudeControlExchangeKeepsModelListWhenUsageIsUnsupported]' started.
+Test Case '-[JenaNoteKitTests.AIMetadataTests testClaudeControlExchangeKeepsModelListWhenUsageIsUnsupported]' passed (0.000 seconds).
+Test Case '-[JenaNoteKitTests.AIMetadataTests testClaudeUsesActualPeriodsAndDoesNotInventDisabledMonthlyUsage]' started.
+Test Case '-[JenaNoteKitTests.AIMetadataTests testClaudeUsesActualPeriodsAndDoesNotInventDisabledMonthlyUsage]' passed (0.002 seconds).
+Test Case '-[JenaNoteKitTests.AIMetadataTests testClientSendsSelectedModelAndReportsTokens]' started.
+Test Case '-[JenaNoteKitTests.AIMetadataTests testClientSendsSelectedModelAndReportsTokens]' passed (0.343 seconds).
+Test Case '-[JenaNoteKitTests.AIMetadataTests testCodexPrimaryCanBeWeeklyAndMultipleBucketsAreNotLost]' started.
+Test Case '-[JenaNoteKitTests.AIMetadataTests testCodexPrimaryCanBeWeeklyAndMultipleBucketsAreNotLost]' passed (0.000 seconds).
+Test Case '-[JenaNoteKitTests.AIMetadataTests testCompactUsageMatchesSingleLineWithModelScope]' started.
+Test Case '-[JenaNoteKitTests.AIMetadataTests testCompactUsageMatchesSingleLineWithModelScope]' passed (0.000 seconds).
+Test Case '-[JenaNoteKitTests.AIMetadataTests testInteractiveMetadataHandshakeWaitsForResponsesWithoutInference]' started.
+Test Case '-[JenaNoteKitTests.AIMetadataTests testInteractiveMetadataHandshakeWaitsForResponsesWithoutInference]' passed (0.105 seconds).
+Test Case '-[JenaNoteKitTests.AIMetadataTests testLoaderIsInsideScrollableConversationAfterLastMessage]' started.
+Test Case '-[JenaNoteKitTests.AIMetadataTests testLoaderIsInsideScrollableConversationAfterLastMessage]' passed (0.007 seconds).
+Test Case '-[JenaNoteKitTests.AIMetadataTests testModelIsPassedAsSingleArgumentAndProviderPreferenceIsSeparate]' started.
+Test Case '-[JenaNoteKitTests.AIMetadataTests testModelIsPassedAsSingleArgumentAndProviderPreferenceIsSeparate]' passed (0.003 seconds).
+Test Case '-[JenaNoteKitTests.AIMetadataTests testResetCountdownFormatsDaysHoursAndMinutes]' started.
+Test Case '-[JenaNoteKitTests.AIMetadataTests testResetCountdownFormatsDaysHoursAndMinutes]' passed (0.000 seconds).
+Test Case '-[JenaNoteKitTests.AIMetadataTests testTokenAccountingDoesNotDoubleCountCachedOrReasoningTokens]' started.
+Test Case '-[JenaNoteKitTests.AIMetadataTests testTokenAccountingDoesNotDoubleCountCachedOrReasoningTokens]' passed (0.001 seconds).
+Test Suite 'AIMetadataTests' passed at 2026-11-28 20:04:58.548.
+	 Executed 10 tests, with 0 failures (0 unexpected) in 0.462 (0.463) seconds
+Test Suite 'AIModeTests' started at 2026-11-28 20:04:58.548.
+Test Case '-[JenaNoteKitTests.AIModeTests testAIForcesScrollAndRestoresPagedPreferenceWithoutChangingDocument]' started.
+Test Case '-[JenaNoteKitTests.AIModeTests testAIForcesScrollAndRestoresPagedPreferenceWithoutChangingDocument]' passed (0.129 seconds).
+Test Case '-[JenaNoteKitTests.AIModeTests testAttachmentCannotBeReplacedByPlainText]' started.
+Test Case '-[JenaNoteKitTests.AIModeTests testAttachmentCannotBeReplacedByPlainText]' passed (0.000 seconds).
+Test Case '-[JenaNoteKitTests.AIModeTests testCancellationFinishesWhenAChildRetainsPipes]' started.
+Test Case '-[JenaNoteKitTests.AIModeTests testCancellationFinishesWhenAChildRetainsPipes]' passed (1.179 seconds).
+Test Case '-[JenaNoteKitTests.AIModeTests testChatDirectEditUsesCLIResponseAndDocumentUndo]' started.
+Test Case '-[JenaNoteKitTests.AIModeTests testChatDirectEditUsesCLIResponseAndDocumentUndo]' passed (0.746 seconds).
+Test Case '-[JenaNoteKitTests.AIModeTests testGrokOnlyAcceptsCompletedJSONResponse]' started.
+Test Case '-[JenaNoteKitTests.AIModeTests testGrokOnlyAcceptsCompletedJSONResponse]' passed (0.000 seconds).
+Test Case '-[JenaNoteKitTests.AIModeTests testGrokProfileIsPassedToChildWithoutReplacingUserHome]' started.
+Test Case '-[JenaNoteKitTests.AIModeTests testGrokProfileIsPassedToChildWithoutReplacingUserHome]' passed (0.024 seconds).
+Test Case '-[JenaNoteKitTests.AIModeTests testLargeRewriteStopsBeforeExpensiveDiff]' started.
+Test Case '-[JenaNoteKitTests.AIModeTests testLargeRewriteStopsBeforeExpensiveDiff]' passed (0.002 seconds).
+Test Case '-[JenaNoteKitTests.AIModeTests testLoginStatusParsing]' started.
+Test Case '-[JenaNoteKitTests.AIModeTests testLoginStatusParsing]' passed (0.000 seconds).
+Test Case '-[JenaNoteKitTests.AIModeTests testMalformedEditsAndProviderErrorsCannotBecomeDocumentText]' started.
+Test Case '-[JenaNoteKitTests.AIModeTests testMalformedEditsAndProviderErrorsCannotBecomeDocumentText]' passed (0.000 seconds).
+Test Case '-[JenaNoteKitTests.AIModeTests testProcessDrainsBothPipesAndPassesPromptLiterally]' started.
+Test Case '-[JenaNoteKitTests.AIModeTests testProcessDrainsBothPipesAndPassesPromptLiterally]' passed (0.025 seconds).
+Test Case '-[JenaNoteKitTests.AIModeTests testProcessTimeoutAndPrelaunchCancellationFinish]' started.
+Test Case '-[JenaNoteKitTests.AIModeTests testProcessTimeoutAndPrelaunchCancellationFinish]' passed (1.161 seconds).
+Test Case '-[JenaNoteKitTests.AIModeTests testPromptContainsCurrentDocumentSelectionAndOnlyItsHistory]' started.
+Test Case '-[JenaNoteKitTests.AIModeTests testPromptContainsCurrentDocumentSelectionAndOnlyItsHistory]' passed (0.021 seconds).
+Test Case '-[JenaNoteKitTests.AIModeTests testSelectedUnicodeEditPreservesOutsideFormattingAndUndo]' started.
+Test Case '-[JenaNoteKitTests.AIModeTests testSelectedUnicodeEditPreservesOutsideFormattingAndUndo]' passed (0.002 seconds).
+Test Case '-[JenaNoteKitTests.AIModeTests testSeparatedEditsKeepBoldTextBetweenThem]' started.
+Test Case '-[JenaNoteKitTests.AIModeTests testSeparatedEditsKeepBoldTextBetweenThem]' passed (0.002 seconds).
+Test Case '-[JenaNoteKitTests.AIModeTests testSettingsRecheckRequiresAnActualSuccessfulResponse]' started.
+Test Case '-[JenaNoteKitTests.AIModeTests testSettingsRecheckRequiresAnActualSuccessfulResponse]' passed (0.174 seconds).
+Test Case '-[JenaNoteKitTests.AIModeTests testSettingsShowClaudeLoginFromItsStatusCommand]' started.
+Test Case '-[JenaNoteKitTests.AIModeTests testSettingsShowClaudeLoginFromItsStatusCommand]' passed (0.167 seconds).
+Test Case '-[JenaNoteKitTests.AIModeTests testShellQuoteDoesNotInterpolatePath]' started.
+Test Case '-[JenaNoteKitTests.AIModeTests testShellQuoteDoesNotInterpolatePath]' passed (0.000 seconds).
+Test Case '-[JenaNoteKitTests.AIModeTests testSnapshotRejectsAnotherDocumentAndTextOrStyleChanges]' started.
+Test Case '-[JenaNoteKitTests.AIModeTests testSnapshotRejectsAnotherDocumentAndTextOrStyleChanges]' passed (0.000 seconds).
+Test Case '-[JenaNoteKitTests.AIModeTests testTabsBelongToTheWorkFolderAndSurviveDocumentChanges]' started.
+Test Case '-[JenaNoteKitTests.AIModeTests testTabsBelongToTheWorkFolderAndSurviveDocumentChanges]' passed (0.001 seconds).
+Test Case '-[JenaNoteKitTests.AIModeTests testTabsNumberRepeatsAndKeepTheirOwnModelAndPermission]' started.
+Test Case '-[JenaNoteKitTests.AIModeTests testTabsNumberRepeatsAndKeepTheirOwnModelAndPermission]' passed (0.000 seconds).
+Test Suite 'AIModeTests' passed at 2026-11-28 20:05:02.185.
+	 Executed 20 tests, with 0 failures (0 unexpected) in 3.633 (3.637) seconds
+Test Suite 'AIProofreadingEditorTests' started at 2026-11-28 20:05:02.185.
+Test Case '-[JenaNoteKitTests.AIProofreadingEditorTests testComparisonDoesNotEditUntilApplyAndOneUndoRestoresOriginalWithFormatting]' started.
+Test Case '-[JenaNoteKitTests.AIProofreadingEditorTests testComparisonDoesNotEditUntilApplyAndOneUndoRestoresOriginalWithFormatting]' passed (0.787 seconds).
+Test Case '-[JenaNoteKitTests.AIProofreadingEditorTests testNoSelectionDisablesInspectionAndCancelLeavesSourceUnchanged]' started.
+Test Case '-[JenaNoteKitTests.AIProofreadingEditorTests testNoSelectionDisablesInspectionAndCancelLeavesSourceUnchanged]' passed (0.771 seconds).
+Test Case '-[JenaNoteKitTests.AIProofreadingEditorTests testPagedSelectionUsesDocumentRangeAndChangedDocumentRejectsApplication]' started.
+Test Case '-[JenaNoteKitTests.AIProofreadingEditorTests testPagedSelectionUsesDocumentRangeAndChangedDocumentRejectsApplication]' passed (0.095 seconds).
+Test Case '-[JenaNoteKitTests.AIProofreadingEditorTests testUnchangedResultDoesNotEnableApply]' started.
+Test Case '-[JenaNoteKitTests.AIProofreadingEditorTests testUnchangedResultDoesNotEnableApply]' passed (0.765 seconds).
+Test Suite 'AIProofreadingEditorTests' passed at 2026-11-28 20:05:04.603.
+	 Executed 4 tests, with 0 failures (0 unexpected) in 2.418 (2.419) seconds
+Test Suite 'AIProofreadingTests' started at 2026-11-28 20:05:04.603.
+Test Case '-[JenaNoteKitTests.AIProofreadingTests testEmptyCorrectionIsAFailureNotADeletionSuggestion]' started.
+Test Case '-[JenaNoteKitTests.AIProofreadingTests testEmptyCorrectionIsAFailureNotADeletionSuggestion]' passed (0.005 seconds).
+Test Case '-[JenaNoteKitTests.AIProofreadingTests testInteractiveRequestPassesQueuedSummariesWithoutInterruptingCurrentJob]' started.
+Test Case '-[JenaNoteKitTests.AIProofreadingTests testInteractiveRequestPassesQueuedSummariesWithoutInterruptingCurrentJob]' passed (0.000 seconds).
+Test Case '-[JenaNoteKitTests.AIProofreadingTests testProofreadingQueueWaitCountsTowardTimeoutAndNeverCallsModelAfterExpiry]' started.
+Test Case '-[JenaNoteKitTests.AIProofreadingTests testProofreadingQueueWaitCountsTowardTimeoutAndNeverCallsModelAfterExpiry]' passed (0.025 seconds).
+Test Case '-[JenaNoteKitTests.AIProofreadingTests testSelectionLimitsAndUnavailableModelDoNotInvokeInference]' started.
+Test Case '-[JenaNoteKitTests.AIProofreadingTests testSelectionLimitsAndUnavailableModelDoNotInvokeInference]' passed (0.000 seconds).
+Test Case '-[JenaNoteKitTests.AIProofreadingTests testTimeoutReportsImmediatelyButDoesNotOverlapUncooperativeInference]' started.
+Test Case '-[JenaNoteKitTests.AIProofreadingTests testTimeoutReportsImmediatelyButDoesNotOverlapUncooperativeInference]' passed (0.033 seconds).
+Test Suite 'AIProofreadingTests' passed at 2026-11-28 20:05:04.667.
+	 Executed 5 tests, with 0 failures (0 unexpected) in 0.063 (0.064) seconds
+Test Suite 'AISkillsTests' started at 2026-11-28 20:05:04.667.
+Test Case '-[JenaNoteKitTests.AISkillsTests testCatalogReadsSkillFoldersAndDescriptions]' started.
+Test Case '-[JenaNoteKitTests.AISkillsTests testCatalogReadsSkillFoldersAndDescriptions]' passed (0.006 seconds).
+Test Case '-[JenaNoteKitTests.AISkillsTests testChatAlwaysOpensSkillsWhereTheCLISupportsThem]' started.
+Test Case '-[JenaNoteKitTests.AISkillsTests testChatAlwaysOpensSkillsWhereTheCLISupportsThem]' passed (0.004 seconds).
+Test Case '-[JenaNoteKitTests.AISkillsTests testChosenSkillInstructionNamesTheSkillTheWayEachCLIExpects]' started.
+Test Case '-[JenaNoteKitTests.AISkillsTests testChosenSkillInstructionNamesTheSkillTheWayEachCLIExpects]' passed (0.004 seconds).
+Test Case '-[JenaNoteKitTests.AISkillsTests testClaudeApprovalAllowsOnlyReadsUntilApprovedAndResumesTheSession]' started.
+Test Case '-[JenaNoteKitTests.AISkillsTests testClaudeApprovalAllowsOnlyReadsUntilApprovedAndResumesTheSession]' passed (0.003 seconds).
+Test Case '-[JenaNoteKitTests.AISkillsTests testClaudeContextUsesTheFullestCallAndTheModelWindow]' started.
+Test Case '-[JenaNoteKitTests.AISkillsTests testClaudeContextUsesTheFullestCallAndTheModelWindow]' passed (0.003 seconds).
+Test Case '-[JenaNoteKitTests.AISkillsTests testClaudeFullAccessRunsWithoutAsking]' started.
+Test Case '-[JenaNoteKitTests.AISkillsTests testClaudeFullAccessRunsWithoutAsking]' passed (0.003 seconds).
+Test Case '-[JenaNoteKitTests.AISkillsTests testClaudePluginLinksEachUserSkill]' started.
+Test Case '-[JenaNoteKitTests.AISkillsTests testClaudePluginLinksEachUserSkill]' passed (0.005 seconds).
+Test Case '-[JenaNoteKitTests.AISkillsTests testClaudeSkillsLoadOnlyThePluginWithoutPersonalSettings]' started.
+Test Case '-[JenaNoteKitTests.AISkillsTests testClaudeSkillsLoadOnlyThePluginWithoutPersonalSettings]' passed (0.003 seconds).
+Test Case '-[JenaNoteKitTests.AISkillsTests testCodexAnswerIsTheFinalMessageNotTheProgressNotes]' started.
+Test Case '-[JenaNoteKitTests.AISkillsTests testCodexAnswerIsTheFinalMessageNotTheProgressNotes]' passed (0.003 seconds).
+Test Case '-[JenaNoteKitTests.AISkillsTests testCodexContextReadsTheWindowFromTheModelCache]' started.
+Test Case '-[JenaNoteKitTests.AISkillsTests testCodexContextReadsTheWindowFromTheModelCache]' passed (0.003 seconds).
+Test Case '-[JenaNoteKitTests.AISkillsTests testCodexSkillsUnderApprovalStayReadOnlyWithoutScripts]' started.
+Test Case '-[JenaNoteKitTests.AISkillsTests testCodexSkillsUnderApprovalStayReadOnlyWithoutScripts]' passed (0.002 seconds).
+Test Case '-[JenaNoteKitTests.AISkillsTests testContextFormattingAndPie]' started.
+Test Case '-[JenaNoteKitTests.AISkillsTests testContextFormattingAndPie]' passed (0.002 seconds).
+Test Case '-[JenaNoteKitTests.AISkillsTests testDeniedToolsAndSessionAreReadFromClaudeResult]' started.
+Test Case '-[JenaNoteKitTests.AISkillsTests testDeniedToolsAndSessionAreReadFromClaudeResult]' passed (0.002 seconds).
+Test Case '-[JenaNoteKitTests.AISkillsTests testEditsAreAllowedWithoutAskingButScriptsOnlyWithFullAccess]' started.
+Test Case '-[JenaNoteKitTests.AISkillsTests testEditsAreAllowedWithoutAskingButScriptsOnlyWithFullAccess]' passed (0.002 seconds).
+Test Case '-[JenaNoteKitTests.AISkillsTests testFilterPutsPrefixMatchesFirst]' started.
+Test Case '-[JenaNoteKitTests.AISkillsTests testFilterPutsPrefixMatchesFirst]' passed (0.002 seconds).
+Test Case '-[JenaNoteKitTests.AISkillsTests testFoldedYAMLDescriptionsAreJoined]' started.
+Test Case '-[JenaNoteKitTests.AISkillsTests testFoldedYAMLDescriptionsAreJoined]' passed (0.003 seconds).
+Test Case '-[JenaNoteKitTests.AISkillsTests testGeminiContextUsesThePromptTokens]' started.
+Test Case '-[JenaNoteKitTests.AISkillsTests testGeminiContextUsesThePromptTokens]' passed (0.003 seconds).
+Test Case '-[JenaNoteKitTests.AISkillsTests testGeminiPolicyAllowsOnlySkillTools]' started.
+Test Case '-[JenaNoteKitTests.AISkillsTests testGeminiPolicyAllowsOnlySkillTools]' passed (0.002 seconds).
+Test Case '-[JenaNoteKitTests.AISkillsTests testOffKeepsTheFullyIsolatedArguments]' started.
+Test Case '-[JenaNoteKitTests.AISkillsTests testOffKeepsTheFullyIsolatedArguments]' passed (0.002 seconds).
+Test Case '-[JenaNoteKitTests.AISkillsTests testOnlyExistingSkillsInTheMessageAreUsed]' started.
+Test Case '-[JenaNoteKitTests.AISkillsTests testOnlyExistingSkillsInTheMessageAreUsed]' passed (0.002 seconds).
+Test Case '-[JenaNoteKitTests.AISkillsTests testPermissionDecidesHowTheDocumentIsChanged]' started.
+Test Case '-[JenaNoteKitTests.AISkillsTests testPermissionDecidesHowTheDocumentIsChanged]' passed (0.002 seconds).
+Test Case '-[JenaNoteKitTests.AISkillsTests testProvidersWithoutSkillsNeverOpenTools]' started.
+Test Case '-[JenaNoteKitTests.AISkillsTests testProvidersWithoutSkillsNeverOpenTools]' passed (0.002 seconds).
+Test Case '-[JenaNoteKitTests.AISkillsTests testQuotaBarClampsAndReportsItsValue]' started.
+Test Case '-[JenaNoteKitTests.AISkillsTests testQuotaBarClampsAndReportsItsValue]' passed (0.003 seconds).
+Test Case '-[JenaNoteKitTests.AISkillsTests testSlashQueryStartsAtAWordBoundary]' started.
+Test Case '-[JenaNoteKitTests.AISkillsTests testSlashQueryStartsAtAWordBoundary]' passed (0.002 seconds).
+Test Suite 'AISkillsTests' passed at 2026-11-28 20:05:04.739.
+	 Executed 24 tests, with 0 failures (0 unexpected) in 0.070 (0.072) seconds
+Test Suite 'AIWorkContextAssemblerTests' started at 2026-11-28 20:05:04.739.
+Test Case '-[JenaNoteKitTests.AIWorkContextAssemblerTests testDisabledStatus]' started.
+Test Case '-[JenaNoteKitTests.AIWorkContextAssemblerTests testDisabledStatus]' passed (0.004 seconds).
+Test Case '-[JenaNoteKitTests.AIWorkContextAssemblerTests testLocateResultSurfacesCorruptConfig]' started.
+Test Case '-[JenaNoteKitTests.AIWorkContextAssemblerTests testLocateResultSurfacesCorruptConfig]' passed (0.005 seconds).
+Test Case '-[JenaNoteKitTests.AIWorkContextAssemblerTests testOutsideWritingFolderStatus]' started.
+Test Case '-[JenaNoteKitTests.AIWorkContextAssemblerTests testOutsideWritingFolderStatus]' passed (0.005 seconds).
+Test Case '-[JenaNoteKitTests.AIWorkContextAssemblerTests testPayloadIncludesSettingsSummariesAndPreviousEpisode]' started.
+Test Case '-[JenaNoteKitTests.AIWorkContextAssemblerTests testPayloadIncludesSettingsSummariesAndPreviousEpisode]' passed (0.015 seconds).
+Test Case '-[JenaNoteKitTests.AIWorkContextAssemblerTests testStatusCountsReadySummaries]' started.
+Test Case '-[JenaNoteKitTests.AIWorkContextAssemblerTests testStatusCountsReadySummaries]' passed (0.015 seconds).
+Test Case '-[JenaNoteKitTests.AIWorkContextAssemblerTests testSummarizedSettingUsesSummaryText]' started.
+Test Case '-[JenaNoteKitTests.AIWorkContextAssemblerTests testSummarizedSettingUsesSummaryText]' passed (0.008 seconds).
+Test Suite 'AIWorkContextAssemblerTests' passed at 2026-11-28 20:05:04.792.
+	 Executed 6 tests, with 0 failures (0 unexpected) in 0.052 (0.053) seconds
+Test Suite 'AIWorkContextBarTests' started at 2026-11-28 20:05:04.792.
+Test Case '-[JenaNoteKitTests.AIWorkContextBarTests testAppearanceForEachStatusMatchesTable]' started.
+Test Case '-[JenaNoteKitTests.AIWorkContextBarTests testAppearanceForEachStatusMatchesTable]' passed (0.000 seconds).
+Test Case '-[JenaNoteKitTests.AIWorkContextBarTests testAutomaticPreparationTabIsDefaultAndCancellingChatLeavesSharedIndexAlive]' started.
+Test Case '-[JenaNoteKitTests.AIWorkContextBarTests testAutomaticPreparationTabIsDefaultAndCancellingChatLeavesSharedIndexAlive]' passed (0.083 seconds).
+Test Case '-[JenaNoteKitTests.AIWorkContextBarTests testCorruptBackupFailureDoesNotOpenFirstSetup]' started.
+Test Case '-[JenaNoteKitTests.AIWorkContextBarTests testCorruptBackupFailureDoesNotOpenFirstSetup]' passed (0.024 seconds).
+Test Case '-[JenaNoteKitTests.AIWorkContextBarTests testDetailCarriesNumbersNotSentence]' started.
+Test Case '-[JenaNoteKitTests.AIWorkContextBarTests testDetailCarriesNumbersNotSentence]' passed (0.000 seconds).
+Test Case '-[JenaNoteKitTests.AIWorkContextBarTests testFormatBytes]' started.
+Test Case '-[JenaNoteKitTests.AIWorkContextBarTests testFormatBytes]' passed (0.000 seconds).
+Test Case '-[JenaNoteKitTests.AIWorkContextBarTests testIndexingRowOpensSettingsWithoutCancellingSharedPreparation]' started.
+Test Case '-[JenaNoteKitTests.AIWorkContextBarTests testIndexingRowOpensSettingsWithoutCancellingSharedPreparation]' passed (0.089 seconds).
+Test Case '-[JenaNoteKitTests.AIWorkContextBarTests testOpenWorkWindowRoutesByStatus]' started.
+Test Case '-[JenaNoteKitTests.AIWorkContextBarTests testOpenWorkWindowRoutesByStatus]' passed (0.715 seconds).
+Test Case '-[JenaNoteKitTests.AIWorkContextBarTests testOverLimitDistinguishesSettingsOverFromTrimmable]' started.
+Test Case '-[JenaNoteKitTests.AIWorkContextBarTests testOverLimitDistinguishesSettingsOverFromTrimmable]' passed (0.055 seconds).
+Test Case '-[JenaNoteKitTests.AIWorkContextBarTests testPanelDeinitClearsWindowProgress]' started.
+Test Case '-[JenaNoteKitTests.AIWorkContextBarTests testPanelDeinitClearsWindowProgress]' passed (0.396 seconds).
+Test Case '-[JenaNoteKitTests.AIWorkContextBarTests testPanelProgressReachesWindowWhileAlive]' started.
+Test Case '-[JenaNoteKitTests.AIWorkContextBarTests testPanelProgressReachesWindowWhileAlive]' passed (0.388 seconds).
+Test Case '-[JenaNoteKitTests.AIWorkContextBarTests testRowClickAndButtonClickFireSameAction]' started.
+Test Case '-[JenaNoteKitTests.AIWorkContextBarTests testRowClickAndButtonClickFireSameAction]' passed (0.002 seconds).
+Test Case '-[JenaNoteKitTests.AIWorkContextBarTests testSavingUntitledDocumentIntoWorkRefreshesRow]' started.
+Test Case '-[JenaNoteKitTests.AIWorkContextBarTests testSavingUntitledDocumentIntoWorkRefreshesRow]' passed (0.074 seconds).
+Test Case '-[JenaNoteKitTests.AIWorkContextBarTests testUnsavedDocumentDisablesSetupButton]' started.
+Test Case '-[JenaNoteKitTests.AIWorkContextBarTests testUnsavedDocumentDisablesSetupButton]' passed (0.002 seconds).
+Test Case '-[JenaNoteKitTests.AIWorkContextBarTests testUpdateShowsTextAndKeepsStatus]' started.
+Test Case '-[JenaNoteKitTests.AIWorkContextBarTests testUpdateShowsTextAndKeepsStatus]' passed (0.002 seconds).
+Test Case '-[JenaNoteKitTests.AIWorkContextBarTests testWindowRegenerateUsesWindowStoreAfterDocumentSwitch]' started.
+Test Case '-[JenaNoteKitTests.AIWorkContextBarTests testWindowRegenerateUsesWindowStoreAfterDocumentSwitch]' passed (0.227 seconds).
+Test Case '-[JenaNoteKitTests.AIWorkContextBarTests testWorkContextSitsInsideComposerAboveInput]' started.
+Test Case '-[JenaNoteKitTests.AIWorkContextBarTests testWorkContextSitsInsideComposerAboveInput]' passed (0.043 seconds).
+Test Suite 'AIWorkContextBarTests' passed at 2026-11-28 20:05:06.895.
+	 Executed 16 tests, with 0 failures (0 unexpected) in 2.101 (2.103) seconds
+Test Suite 'AIWorkContextEpisodesViewTests' started at 2026-11-28 20:05:06.895.
+Test Case '-[JenaNoteKitTests.AIWorkContextEpisodesViewTests testHintWithoutPreviousEpisodeAndOpenErrorClearedByNextAction]' started.
+Test Case '-[JenaNoteKitTests.AIWorkContextEpisodesViewTests testHintWithoutPreviousEpisodeAndOpenErrorClearedByNextAction]' passed (0.129 seconds).
+Test Case '-[JenaNoteKitTests.AIWorkContextEpisodesViewTests testOpenDisabledWhenSummaryMissing]' started.
+Test Case '-[JenaNoteKitTests.AIWorkContextEpisodesViewTests testOpenDisabledWhenSummaryMissing]' passed (0.128 seconds).
+Test Case '-[JenaNoteKitTests.AIWorkContextEpisodesViewTests testOpenSummaryRefusesSymlinkedLeaf]' started.
+Test Case '-[JenaNoteKitTests.AIWorkContextEpisodesViewTests testOpenSummaryRefusesSymlinkedLeaf]' passed (0.114 seconds).
+Test Case '-[JenaNoteKitTests.AIWorkContextEpisodesViewTests testRefreshButtonTogglesToCancelWhileGenerating]' started.
+Test Case '-[JenaNoteKitTests.AIWorkContextEpisodesViewTests testRefreshButtonTogglesToCancelWhileGenerating]' passed (0.140 seconds).
+Test Case '-[JenaNoteKitTests.AIWorkContextEpisodesViewTests testRemakeManualAsksThenRegenerates]' started.
+Test Case '-[JenaNoteKitTests.AIWorkContextEpisodesViewTests testRemakeManualAsksThenRegenerates]' passed (0.123 seconds).
+Test Case '-[JenaNoteKitTests.AIWorkContextEpisodesViewTests testRemakeManualCancelledDoesNothing]' started.
+Test Case '-[JenaNoteKitTests.AIWorkContextEpisodesViewTests testRemakeManualCancelledDoesNothing]' passed (0.091 seconds).
+Test Case '-[JenaNoteKitTests.AIWorkContextEpisodesViewTests testRemakeStaleRegeneratesWithoutConfirm]' started.
+Test Case '-[JenaNoteKitTests.AIWorkContextEpisodesViewTests testRemakeStaleRegeneratesWithoutConfirm]' passed (0.075 seconds).
+Test Case '-[JenaNoteKitTests.AIWorkContextEpisodesViewTests testRowsShowStateTextAndTags]' started.
+Test Case '-[JenaNoteKitTests.AIWorkContextEpisodesViewTests testRowsShowStateTextAndTags]' passed (0.107 seconds).
+Test Case '-[JenaNoteKitTests.AIWorkContextEpisodesViewTests testWindowRerendersWhenStoreGenerates]' started.
+Test Case '-[JenaNoteKitTests.AIWorkContextEpisodesViewTests testWindowRerendersWhenStoreGenerates]' passed (0.096 seconds).
+Test Suite 'AIWorkContextEpisodesViewTests' passed at 2026-11-28 20:05:07.899.
+	 Executed 9 tests, with 0 failures (0 unexpected) in 1.002 (1.004) seconds
+Test Suite 'AIWorkContextModelTests' started at 2026-11-28 20:05:07.899.
+Test Case '-[JenaNoteKitTests.AIWorkContextModelTests testAddingFirstSourceEnablesContext]' started.
+Test Case '-[JenaNoteKitTests.AIWorkContextModelTests testAddingFirstSourceEnablesContext]' passed (0.004 seconds).
+Test Case '-[JenaNoteKitTests.AIWorkContextModelTests testAddingSourceRejectsOutsideRootAndRoot]' started.
+Test Case '-[JenaNoteKitTests.AIWorkContextModelTests testAddingSourceRejectsOutsideRootAndRoot]' passed (0.004 seconds).
+Test Case '-[JenaNoteKitTests.AIWorkContextModelTests testBudgetFactLineIncludesPreviousEpisodeWhenPresent]' started.
+Test Case '-[JenaNoteKitTests.AIWorkContextModelTests testBudgetFactLineIncludesPreviousEpisodeWhenPresent]' passed (0.012 seconds).
+Test Case '-[JenaNoteKitTests.AIWorkContextModelTests testBudgetFactLineUnderAndOverLimit]' started.
+Test Case '-[JenaNoteKitTests.AIWorkContextModelTests testBudgetFactLineUnderAndOverLimit]' passed (0.012 seconds).
+Test Case '-[JenaNoteKitTests.AIWorkContextModelTests testBudgetFactLineWhenTrimmingDropsPreviousEpisode]' started.
+Test Case '-[JenaNoteKitTests.AIWorkContextModelTests testBudgetFactLineWhenTrimmingDropsPreviousEpisode]' passed (0.012 seconds).
+Test Case '-[JenaNoteKitTests.AIWorkContextModelTests testBudgetSegmentsSumToContextByteCount]' started.
+Test Case '-[JenaNoteKitTests.AIWorkContextModelTests testBudgetSegmentsSumToContextByteCount]' passed (0.027 seconds).
+Test Case '-[JenaNoteKitTests.AIWorkContextModelTests testConfigWithoutDisabledByUserKeyStillDecodes]' started.
+Test Case '-[JenaNoteKitTests.AIWorkContextModelTests testConfigWithoutDisabledByUserKeyStillDecodes]' passed (0.003 seconds).
+Test Case '-[JenaNoteKitTests.AIWorkContextModelTests testEpisodeRowsCarryStoreState]' started.
+Test Case '-[JenaNoteKitTests.AIWorkContextModelTests testEpisodeRowsCarryStoreState]' passed (0.011 seconds).
+Test Case '-[JenaNoteKitTests.AIWorkContextModelTests testEpisodeStateLabelWording]' started.
+Test Case '-[JenaNoteKitTests.AIWorkContextModelTests testEpisodeStateLabelWording]' passed (0.003 seconds).
+Test Case '-[JenaNoteKitTests.AIWorkContextModelTests testFolderPreviewSkipsHiddenAndLimits]' started.
+Test Case '-[JenaNoteKitTests.AIWorkContextModelTests testFolderPreviewSkipsHiddenAndLimits]' passed (0.005 seconds).
+Test Case '-[JenaNoteKitTests.AIWorkContextModelTests testFoldersDraftFromSuggestionAndApply]' started.
+Test Case '-[JenaNoteKitTests.AIWorkContextModelTests testFoldersDraftFromSuggestionAndApply]' passed (0.004 seconds).
+Test Case '-[JenaNoteKitTests.AIWorkContextModelTests testLargeFileThresholdAndInvalidPathsLine]' started.
+Test Case '-[JenaNoteKitTests.AIWorkContextModelTests testLargeFileThresholdAndInvalidPathsLine]' passed (0.003 seconds).
+Test Case '-[JenaNoteKitTests.AIWorkContextModelTests testOverlappingSourcesDedupeFilesOnly]' started.
+Test Case '-[JenaNoteKitTests.AIWorkContextModelTests testOverlappingSourcesDedupeFilesOnly]' passed (0.006 seconds).
+Test Case '-[JenaNoteKitTests.AIWorkContextModelTests testRemovingLastSourceDisablesButKeepsChoices]' started.
+Test Case '-[JenaNoteKitTests.AIWorkContextModelTests testRemovingLastSourceDisablesButKeepsChoices]' passed (0.003 seconds).
+Test Case '-[JenaNoteKitTests.AIWorkContextModelTests testSettingRowsReflectExclusionsAndSummarized]' started.
+Test Case '-[JenaNoteKitTests.AIWorkContextModelTests testSettingRowsReflectExclusionsAndSummarized]' passed (0.005 seconds).
+Test Case '-[JenaNoteKitTests.AIWorkContextModelTests testSortedBySizeThenName]' started.
+Test Case '-[JenaNoteKitTests.AIWorkContextModelTests testSortedBySizeThenName]' passed (0.005 seconds).
+Test Case '-[JenaNoteKitTests.AIWorkContextModelTests testSourceRowsCountFilesAndBytes]' started.
+Test Case '-[JenaNoteKitTests.AIWorkContextModelTests testSourceRowsCountFilesAndBytes]' passed (0.006 seconds).
+Test Case '-[JenaNoteKitTests.AIWorkContextModelTests testToggleIncludedMovesPathInExcludedSettings]' started.
+Test Case '-[JenaNoteKitTests.AIWorkContextModelTests testToggleIncludedMovesPathInExcludedSettings]' passed (0.003 seconds).
+Test Case '-[JenaNoteKitTests.AIWorkContextModelTests testToggleSummarizedMovesPathInSummarizedSettings]' started.
+Test Case '-[JenaNoteKitTests.AIWorkContextModelTests testToggleSummarizedMovesPathInSummarizedSettings]' passed (0.003 seconds).
+Test Suite 'AIWorkContextModelTests' passed at 2026-11-28 20:05:08.030.
+	 Executed 19 tests, with 0 failures (0 unexpected) in 0.130 (0.131) seconds
+Test Suite 'AIWorkContextResolverTests' started at 2026-11-28 20:05:08.030.
+Test Case '-[JenaNoteKitTests.AIWorkContextResolverTests testCurrentFileOutsideWritingFolder]' started.
+Test Case '-[JenaNoteKitTests.AIWorkContextResolverTests testCurrentFileOutsideWritingFolder]' passed (0.006 seconds).
+Test Case '-[JenaNoteKitTests.AIWorkContextResolverTests testEpisodesExcludeFilesUnderSettingsSources]' started.
+Test Case '-[JenaNoteKitTests.AIWorkContextResolverTests testEpisodesExcludeFilesUnderSettingsSources]' passed (0.007 seconds).
+Test Case '-[JenaNoteKitTests.AIWorkContextResolverTests testEpisodesSortedByRelativePathNaturally]' started.
+Test Case '-[JenaNoteKitTests.AIWorkContextResolverTests testEpisodesSortedByRelativePathNaturally]' passed (0.005 seconds).
+Test Case '-[JenaNoteKitTests.AIWorkContextResolverTests testExcludedSettingsSplitOut]' started.
+Test Case '-[JenaNoteKitTests.AIWorkContextResolverTests testExcludedSettingsSplitOut]' passed (0.005 seconds).
+Test Case '-[JenaNoteKitTests.AIWorkContextResolverTests testFirstEpisodeHasNoPrevious]' started.
+Test Case '-[JenaNoteKitTests.AIWorkContextResolverTests testFirstEpisodeHasNoPrevious]' passed (0.006 seconds).
+Test Case '-[JenaNoteKitTests.AIWorkContextResolverTests testIncludePreviousEpisodeFalseDropsFullText]' started.
+Test Case '-[JenaNoteKitTests.AIWorkContextResolverTests testIncludePreviousEpisodeFalseDropsFullText]' passed (0.005 seconds).
+Test Case '-[JenaNoteKitTests.AIWorkContextResolverTests testInvalidWritingFolderYieldsSettingsOnly]' started.
+Test Case '-[JenaNoteKitTests.AIWorkContextResolverTests testInvalidWritingFolderYieldsSettingsOnly]' passed (0.006 seconds).
+Test Case '-[JenaNoteKitTests.AIWorkContextResolverTests testPreviousEpisodesStopBeforeCurrent]' started.
+Test Case '-[JenaNoteKitTests.AIWorkContextResolverTests testPreviousEpisodesStopBeforeCurrent]' passed (0.005 seconds).
+Test Case '-[JenaNoteKitTests.AIWorkContextResolverTests testReadSettingTextPrefersOpenDocument]' started.
+Test Case '-[JenaNoteKitTests.AIWorkContextResolverTests testReadSettingTextPrefersOpenDocument]' passed (0.004 seconds).
+Test Case '-[JenaNoteKitTests.AIWorkContextResolverTests testReadTextNormalizesCRLF]' started.
+Test Case '-[JenaNoteKitTests.AIWorkContextResolverTests testReadTextNormalizesCRLF]' passed (0.004 seconds).
+Test Case '-[JenaNoteKitTests.AIWorkContextResolverTests testSettingsFileSourceIsSingleFile]' started.
+Test Case '-[JenaNoteKitTests.AIWorkContextResolverTests testSettingsFileSourceIsSingleFile]' passed (0.005 seconds).
+Test Case '-[JenaNoteKitTests.AIWorkContextResolverTests testSettingsRecursiveSkipHiddenAndNonText]' started.
+Test Case '-[JenaNoteKitTests.AIWorkContextResolverTests testSettingsRecursiveSkipHiddenAndNonText]' passed (0.005 seconds).
+Test Case '-[JenaNoteKitTests.AIWorkContextResolverTests testSymlinkInWritingFolderIgnored]' started.
+Test Case '-[JenaNoteKitTests.AIWorkContextResolverTests testSymlinkInWritingFolderIgnored]' passed (0.006 seconds).
+Test Case '-[JenaNoteKitTests.AIWorkContextResolverTests testUnreadableFileIsSkipped]' started.
+Test Case '-[JenaNoteKitTests.AIWorkContextResolverTests testUnreadableFileIsSkipped]' passed (0.006 seconds).
+Test Suite 'AIWorkContextResolverTests' passed at 2026-11-28 20:05:08.106.
+	 Executed 14 tests, with 0 failures (0 unexpected) in 0.076 (0.077) seconds
+Test Suite 'AIWorkContextSourcesViewTests' started at 2026-11-28 20:05:08.106.
+Test Case '-[JenaNoteKitTests.AIWorkContextSourcesViewTests testAddFolderOutsideRootShowsErrorAndDoesNotSave]' started.
+Test Case '-[JenaNoteKitTests.AIWorkContextSourcesViewTests testAddFolderOutsideRootShowsErrorAndDoesNotSave]' passed (0.072 seconds).
+Test Case '-[JenaNoteKitTests.AIWorkContextSourcesViewTests testEmptySourcesShowsPlaceholderAndDisablesList]' started.
+Test Case '-[JenaNoteKitTests.AIWorkContextSourcesViewTests testEmptySourcesShowsPlaceholderAndDisablesList]' passed (0.036 seconds).
+Test Case '-[JenaNoteKitTests.AIWorkContextSourcesViewTests testRenderListsSourcesAndFilesSortedBySize]' started.
+Test Case '-[JenaNoteKitTests.AIWorkContextSourcesViewTests testRenderListsSourcesAndFilesSortedBySize]' passed (0.039 seconds).
+Test Case '-[JenaNoteKitTests.AIWorkContextSourcesViewTests testSummarySegmentUpdatesSummarizedSettings]' started.
+Test Case '-[JenaNoteKitTests.AIWorkContextSourcesViewTests testSummarySegmentUpdatesSummarizedSettings]' passed (0.060 seconds).
+Test Case '-[JenaNoteKitTests.AIWorkContextSourcesViewTests testToggleIncludeUpdatesBarAndFactImmediately]' started.
+Test Case '-[JenaNoteKitTests.AIWorkContextSourcesViewTests testToggleIncludeUpdatesBarAndFactImmediately]' passed (0.060 seconds).
+Test Suite 'AIWorkContextSourcesViewTests' passed at 2026-11-28 20:05:08.373.
+	 Executed 5 tests, with 0 failures (0 unexpected) in 0.266 (0.267) seconds
+Test Suite 'AIWorkContextTests' started at 2026-11-28 20:05:08.373.
+Test Case '-[JenaNoteKitTests.AIWorkContextTests testContainsRejectsDotDotThroughSymlink]' started.
+Test Case '-[JenaNoteKitTests.AIWorkContextTests testContainsRejectsDotDotThroughSymlink]' passed (0.002 seconds).
+Test Case '-[JenaNoteKitTests.AIWorkContextTests testContainsRejectsSymlinkEscape]' started.
+Test Case '-[JenaNoteKitTests.AIWorkContextTests testContainsRejectsSymlinkEscape]' passed (0.002 seconds).
+Test Case '-[JenaNoteKitTests.AIWorkContextTests testCorruptFileThrowsCorrupt]' started.
+Test Case '-[JenaNoteKitTests.AIWorkContextTests testCorruptFileThrowsCorrupt]' passed (0.002 seconds).
+Test Case '-[JenaNoteKitTests.AIWorkContextTests testInvalidWritingFolderIsIgnoredNotWidened]' started.
+Test Case '-[JenaNoteKitTests.AIWorkContextTests testInvalidWritingFolderIsIgnoredNotWidened]' passed (0.003 seconds).
+Test Case '-[JenaNoteKitTests.AIWorkContextTests testLoadAndSaveRoundTrip]' started.
+Test Case '-[JenaNoteKitTests.AIWorkContextTests testLoadAndSaveRoundTrip]' passed (0.003 seconds).
+Test Case '-[JenaNoteKitTests.AIWorkContextTests testLoadTreatsEmptyWritingFolderAsRoot]' started.
+Test Case '-[JenaNoteKitTests.AIWorkContextTests testLoadTreatsEmptyWritingFolderAsRoot]' passed (0.004 seconds).
+Test Case '-[JenaNoteKitTests.AIWorkContextTests testLocateFindsNearestContextWithinSixLevels]' started.
+Test Case '-[JenaNoteKitTests.AIWorkContextTests testLocateFindsNearestContextWithinSixLevels]' passed (0.006 seconds).
+Test Case '-[JenaNoteKitTests.AIWorkContextTests testLocateSkipsFilesInsideJenanoteFolder]' started.
+Test Case '-[JenaNoteKitTests.AIWorkContextTests testLocateSkipsFilesInsideJenanoteFolder]' passed (0.003 seconds).
+Test Case '-[JenaNoteKitTests.AIWorkContextTests testRejectsEscapingPaths]' started.
+Test Case '-[JenaNoteKitTests.AIWorkContextTests testRejectsEscapingPaths]' passed (0.003 seconds).
+Test Case '-[JenaNoteKitTests.AIWorkContextTests testSuggestionFindsSettingsSiblingCaseInsensitive]' started.
+Test Case '-[JenaNoteKitTests.AIWorkContextTests testSuggestionFindsSettingsSiblingCaseInsensitive]' passed (0.002 seconds).
+Test Case '-[JenaNoteKitTests.AIWorkContextTests testSuggestionResolvesSymlinkedParentForNewFile]' started.
+Test Case '-[JenaNoteKitTests.AIWorkContextTests testSuggestionResolvesSymlinkedParentForNewFile]' passed (0.001 seconds).
+Test Case '-[JenaNoteKitTests.AIWorkContextTests testSuggestionWithoutSettingsFolderUsesParent]' started.
+Test Case '-[JenaNoteKitTests.AIWorkContextTests testSuggestionWithoutSettingsFolderUsesParent]' passed (0.008 seconds).
+Test Case '-[JenaNoteKitTests.AIWorkContextTests testSymlinkedContextFileIsRejected]' started.
+Test Case '-[JenaNoteKitTests.AIWorkContextTests testSymlinkedContextFileIsRejected]' passed (0.003 seconds).
+Test Case '-[JenaNoteKitTests.AIWorkContextTests testSymlinkedJenanoteFolderIsRejected]' started.
+Test Case '-[JenaNoteKitTests.AIWorkContextTests testSymlinkedJenanoteFolderIsRejected]' passed (0.003 seconds).
+Test Case '-[JenaNoteKitTests.AIWorkContextTests testValidateRejectsRootAsSettingsSource]' started.
+Test Case '-[JenaNoteKitTests.AIWorkContextTests testValidateRejectsRootAsSettingsSource]' passed (0.002 seconds).
+Test Case '-[JenaNoteKitTests.AIWorkContextTests testValidateRequiresSourcesInsideRoot]' started.
+Test Case '-[JenaNoteKitTests.AIWorkContextTests testValidateRequiresSourcesInsideRoot]' passed (0.002 seconds).
+Test Suite 'AIWorkContextTests' passed at 2026-11-28 20:05:08.424.
+	 Executed 16 tests, with 0 failures (0 unexpected) in 0.050 (0.051) seconds
+Test Suite 'AIWorkContextWindowTests' started at 2026-11-28 20:05:08.424.
+Test Case '-[JenaNoteKitTests.AIWorkContextWindowTests testChangeRootRefusesWhenTargetHasContext]' started.
+Test Case '-[JenaNoteKitTests.AIWorkContextWindowTests testChangeRootRefusesWhenTargetHasContext]' passed (0.028 seconds).
+Test Case '-[JenaNoteKitTests.AIWorkContextWindowTests testChangeRootReloadsDiskBeforeMoving]' started.
+Test Case '-[JenaNoteKitTests.AIWorkContextWindowTests testChangeRootReloadsDiskBeforeMoving]' passed (0.039 seconds).
+Test Case '-[JenaNoteKitTests.AIWorkContextWindowTests testClosingCommitsPendingTitleEdit]' started.
+Test Case '-[JenaNoteKitTests.AIWorkContextWindowTests testClosingCommitsPendingTitleEdit]' passed (0.040 seconds).
+Test Case '-[JenaNoteKitTests.AIWorkContextWindowTests testClosingFirstSetupWithoutSourcesSavesNothing]' started.
+Test Case '-[JenaNoteKitTests.AIWorkContextWindowTests testClosingFirstSetupWithoutSourcesSavesNothing]' passed (0.036 seconds).
+Test Case '-[JenaNoteKitTests.AIWorkContextWindowTests testClosingFirstSetupWithValidSuggestionSaves]' started.
+Test Case '-[JenaNoteKitTests.AIWorkContextWindowTests testClosingFirstSetupWithValidSuggestionSaves]' passed (0.041 seconds).
+Test Case '-[JenaNoteKitTests.AIWorkContextWindowTests testEnableSwitchCannotEnableWithoutSources]' started.
+Test Case '-[JenaNoteKitTests.AIWorkContextWindowTests testEnableSwitchCannotEnableWithoutSources]' passed (0.025 seconds).
+Test Case '-[JenaNoteKitTests.AIWorkContextWindowTests testEpisodesActionsDisabledWhileProvisional]' started.
+Test Case '-[JenaNoteKitTests.AIWorkContextWindowTests testEpisodesActionsDisabledWhileProvisional]' passed (0.056 seconds).
+Test Case '-[JenaNoteKitTests.AIWorkContextWindowTests testFirstSetupDoesNotWriteUntilValidChange]' started.
+Test Case '-[JenaNoteKitTests.AIWorkContextWindowTests testFirstSetupDoesNotWriteUntilValidChange]' passed (0.053 seconds).
+Test Case '-[JenaNoteKitTests.AIWorkContextWindowTests testFirstSetupUsesExistingContextAtSuggestedRoot]' started.
+Test Case '-[JenaNoteKitTests.AIWorkContextWindowTests testFirstSetupUsesExistingContextAtSuggestedRoot]' passed (0.032 seconds).
+Test Case '-[JenaNoteKitTests.AIWorkContextWindowTests testFoldersTabRejectsWritingFolderOutsideRoot]' started.
+Test Case '-[JenaNoteKitTests.AIWorkContextWindowTests testFoldersTabRejectsWritingFolderOutsideRoot]' passed (0.027 seconds).
+Test Case '-[JenaNoteKitTests.AIWorkContextWindowTests testMutateSavesImmediatelyAndNotifies]' started.
+Test Case '-[JenaNoteKitTests.AIWorkContextWindowTests testMutateSavesImmediatelyAndNotifies]' passed (0.036 seconds).
+Test Case '-[JenaNoteKitTests.AIWorkContextWindowTests testSharedReturnsSameControllerPerRoot]' started.
+Test Case '-[JenaNoteKitTests.AIWorkContextWindowTests testSharedReturnsSameControllerPerRoot]' passed (0.045 seconds).
+Test Case '-[JenaNoteKitTests.AIWorkContextWindowTests testWindowReloadsConfigBeforeMutating]' started.
+Test Case '-[JenaNoteKitTests.AIWorkContextWindowTests testWindowReloadsConfigBeforeMutating]' passed (0.039 seconds).
+Test Suite 'AIWorkContextWindowTests' passed at 2026-11-28 20:05:08.924.
+	 Executed 13 tests, with 0 failures (0 unexpected) in 0.498 (0.500) seconds
+Test Suite 'AIWorkIndexIntegrationTests' started at 2026-11-28 20:05:08.924.
+Test Case '-[JenaNoteKitTests.AIWorkIndexIntegrationTests testChatAnswersWhileBackgroundSummaryNeverCompletes]' started.
+Test Case '-[JenaNoteKitTests.AIWorkIndexIntegrationTests testChatAnswersWhileBackgroundSummaryNeverCompletes]' passed (1.077 seconds).
+Test Case '-[JenaNoteKitTests.AIWorkIndexIntegrationTests testChatUsesLocalIndexThenRetrievesEvidenceAndAnswersThroughCLIAdapter]' started.
+Test Case '-[JenaNoteKitTests.AIWorkIndexIntegrationTests testChatUsesLocalIndexThenRetrievesEvidenceAndAnswersThroughCLIAdapter]' passed (1.184 seconds).
+Test Suite 'AIWorkIndexIntegrationTests' passed at 2026-11-28 20:05:11.185.
+	 Executed 2 tests, with 0 failures (0 unexpected) in 2.260 (2.260) seconds
+Test Suite 'AIWorkIndexTests' started at 2026-11-28 20:05:11.185.
+Test Case '-[JenaNoteKitTests.AIWorkIndexTests testAutomaticEvidenceFitsWithoutRequiringAuthorToExcludeFiles]' started.
+Test Case '-[JenaNoteKitTests.AIWorkIndexTests testAutomaticEvidenceFitsWithoutRequiringAuthorToExcludeFiles]' passed (0.044 seconds).
+Test Case '-[JenaNoteKitTests.AIWorkIndexTests testCancellationRejectsLateResultAndPreservesQuestionIndependentIndex]' started.
+Test Case '-[JenaNoteKitTests.AIWorkIndexTests testCancellationRejectsLateResultAndPreservesQuestionIndependentIndex]' passed (0.009 seconds).
+Test Case '-[JenaNoteKitTests.AIWorkIndexTests testCancellingDuringLocalSearchDoesNotStartAProviderOrDeliverLateEvidence]' started.
+Test Case '-[JenaNoteKitTests.AIWorkIndexTests testCancellingDuringLocalSearchDoesNotStartAProviderOrDeliverLateEvidence]' passed (0.208 seconds).
+Test Case '-[JenaNoteKitTests.AIWorkIndexTests testConcurrentPrepareDoesNotDuplicateModelCalls]' started.
+Test Case '-[JenaNoteKitTests.AIWorkIndexTests testConcurrentPrepareDoesNotDuplicateModelCalls]' passed (0.013 seconds).
+Test Case '-[JenaNoteKitTests.AIWorkIndexTests testFailedPassageIsCachedUntilExplicitRetryAndSuccessfulPassagesAreKept]' started.
+Test Case '-[JenaNoteKitTests.AIWorkIndexTests testFailedPassageIsCachedUntilExplicitRetryAndSuccessfulPassagesAreKept]' passed (0.020 seconds).
+Test Case '-[JenaNoteKitTests.AIWorkIndexTests testFailurePreservesCompletedChunksAndRetryResumes]' started.
+Test Case '-[JenaNoteKitTests.AIWorkIndexTests testFailurePreservesCompletedChunksAndRetryResumes]' passed (0.014 seconds).
+Test Case '-[JenaNoteKitTests.AIWorkIndexTests testFastSummariesBatchWholeIndexWritesAndFlushAtCompletion]' started.
+Test Case '-[JenaNoteKitTests.AIWorkIndexTests testFastSummariesBatchWholeIndexWritesAndFlushAtCompletion]' passed (0.033 seconds).
+Test Case '-[JenaNoteKitTests.AIWorkIndexTests testFutureFilesAreIndexedButNeverEnterCatalogSearchOrEvidence]' started.
+Test Case '-[JenaNoteKitTests.AIWorkIndexTests testFutureFilesAreIndexedButNeverEnterCatalogSearchOrEvidence]' passed (0.008 seconds).
+Test Case '-[JenaNoteKitTests.AIWorkIndexTests testLargeCorpusPrimesFirstRetrievalWithRelevantOriginalBeyondFirstCatalogPage]' started.
+Test Case '-[JenaNoteKitTests.AIWorkIndexTests testLargeCorpusPrimesFirstRetrievalWithRelevantOriginalBeyondFirstCatalogPage]' passed (0.009 seconds).
+Test Case '-[JenaNoteKitTests.AIWorkIndexTests testLargeKoreanFileIsLosslesslyChunkedWithBoundedUnicodeAndLines]' started.
+Test Case '-[JenaNoteKitTests.AIWorkIndexTests testLargeKoreanFileIsLosslesslyChunkedWithBoundedUnicodeAndLines]' passed (0.062 seconds).
+Test Case '-[JenaNoteKitTests.AIWorkIndexTests testLegacyIndexIsRebuiltWithoutTouchingManualSummaries]' started.
+Test Case '-[JenaNoteKitTests.AIWorkIndexTests testLegacyIndexIsRebuiltWithoutTouchingManualSummaries]' passed (0.013 seconds).
+Test Case '-[JenaNoteKitTests.AIWorkIndexTests testLocalSearchFindsLateSourceIn4312UnsummarizedPassages]' started.
+Test Case '-[JenaNoteKitTests.AIWorkIndexTests testLocalSearchFindsLateSourceIn4312UnsummarizedPassages]' passed (0.488 seconds).
+Test Case '-[JenaNoteKitTests.AIWorkIndexTests testMalformedRetrievalCommandDoesNotExecuteAnything]' started.
+Test Case '-[JenaNoteKitTests.AIWorkIndexTests testMalformedRetrievalCommandDoesNotExecuteAnything]' passed (0.003 seconds).
+Test Case '-[JenaNoteKitTests.AIWorkIndexTests testOpenDocumentAndPreviousChapterAreSummarizedBeforeOtherFiles]' started.
+Test Case '-[JenaNoteKitTests.AIWorkIndexTests testOpenDocumentAndPreviousChapterAreSummarizedBeforeOtherFiles]' passed (0.008 seconds).
+Test Case '-[JenaNoteKitTests.AIWorkIndexTests testPersistentCacheReusesUnchangedContentAndRefreshesOnlyChangedFile]' started.
+Test Case '-[JenaNoteKitTests.AIWorkIndexTests testPersistentCacheReusesUnchangedContentAndRefreshesOnlyChangedFile]' passed (0.019 seconds).
+Test Case '-[JenaNoteKitTests.AIWorkIndexTests testQuestionPriorityAppliesAfterCurrentInferenceWithoutCancellingIt]' started.
+Test Case '-[JenaNoteKitTests.AIWorkIndexTests testQuestionPriorityAppliesAfterCurrentInferenceWithoutCancellingIt]' passed (0.007 seconds).
+Test Case '-[JenaNoteKitTests.AIWorkIndexTests testSearchSnapshotDoesNotWaitForOrCancelBackgroundInference]' started.
+Test Case '-[JenaNoteKitTests.AIWorkIndexTests testSearchSnapshotDoesNotWaitForOrCancelBackgroundInference]' passed (0.010 seconds).
+Test Case '-[JenaNoteKitTests.AIWorkIndexTests testSearchSnapshotReusesOnlyUnchangedCacheAndHonorsCurrentExclusions]' started.
+Test Case '-[JenaNoteKitTests.AIWorkIndexTests testSearchSnapshotReusesOnlyUnchangedCacheAndHonorsCurrentExclusions]' passed (0.010 seconds).
+Test Case '-[JenaNoteKitTests.AIWorkIndexTests testSearchThenReadReturnsOriginalEvidenceAndCannotReadUnknownIDs]' started.
+Test Case '-[JenaNoteKitTests.AIWorkIndexTests testSearchThenReadReturnsOriginalEvidenceAndCannotReadUnknownIDs]' passed (0.010 seconds).
+Test Case '-[JenaNoteKitTests.AIWorkIndexTests testSmallCorpusUsesOriginalsWithoutAnyRetrievalModelCalls]' started.
+Test Case '-[JenaNoteKitTests.AIWorkIndexTests testSmallCorpusUsesOriginalsWithoutAnyRetrievalModelCalls]' passed (0.006 seconds).
+Test Case '-[JenaNoteKitTests.AIWorkIndexTests testSymlinkAndExcludedSourcesNeverIndexed]' started.
+Test Case '-[JenaNoteKitTests.AIWorkIndexTests testSymlinkAndExcludedSourcesNeverIndexed]' passed (0.005 seconds).
+Test Case '-[JenaNoteKitTests.AIWorkIndexTests testUnavailableModelUsesPersistedExcerptsAndUpgradesWhenReady]' started.
+Test Case '-[JenaNoteKitTests.AIWorkIndexTests testUnavailableModelUsesPersistedExcerptsAndUpgradesWhenReady]' passed (0.019 seconds).
+Test Case '-[JenaNoteKitTests.AIWorkIndexTests testUnfinishedCatalogUsesOriginalPreviewWithoutPretendingSummaryIsComplete]' started.
+Test Case '-[JenaNoteKitTests.AIWorkIndexTests testUnfinishedCatalogUsesOriginalPreviewWithoutPretendingSummaryIsComplete]' passed (0.005 seconds).
+Test Case '-[JenaNoteKitTests.AIWorkIndexTests testWhitespacePassageNeverBlocksPreparationOrCallsTheModel]' started.
+Test Case '-[JenaNoteKitTests.AIWorkIndexTests testWhitespacePassageNeverBlocksPreparationOrCallsTheModel]' passed (0.008 seconds).
+Test Suite 'AIWorkIndexTests' passed at 2026-11-28 20:05:12.218.
+	 Executed 24 tests, with 0 failures (0 unexpected) in 1.031 (1.033) seconds
+Test Suite 'AIWorkLocalSummarizerTests' started at 2026-11-28 20:05:12.218.
+Test Case '-[JenaNoteKitTests.AIWorkLocalSummarizerTests testCancellingRunningInferencePropagatesToTheModel]' started.
+Test Case '-[JenaNoteKitTests.AIWorkLocalSummarizerTests testCancellingRunningInferencePropagatesToTheModel]' passed (0.000 seconds).
+Test Case '-[JenaNoteKitTests.AIWorkLocalSummarizerTests testEmptyResponseIsAnExcerptNotAFalseSuccessfulSummary]' started.
+Test Case '-[JenaNoteKitTests.AIWorkLocalSummarizerTests testEmptyResponseIsAnExcerptNotAFalseSuccessfulSummary]' passed (0.000 seconds).
+Test Case '-[JenaNoteKitTests.AIWorkLocalSummarizerTests testLocalSuccessAndFailurePreserveProvenanceAndOriginal]' started.
+Test Case '-[JenaNoteKitTests.AIWorkLocalSummarizerTests testLocalSuccessAndFailurePreserveProvenanceAndOriginal]' passed (0.000 seconds).
+Test Case '-[JenaNoteKitTests.AIWorkLocalSummarizerTests testMultipleWorksShareSequentialInferenceAndCancelledQueueEntryIsSkipped]' started.
+Test Case '-[JenaNoteKitTests.AIWorkLocalSummarizerTests testMultipleWorksShareSequentialInferenceAndCancelledQueueEntryIsSkipped]' passed (0.051 seconds).
+Test Case '-[JenaNoteKitTests.AIWorkLocalSummarizerTests testTimeoutFallsBackButExplicitCancellationDoesNotPublishSummary]' started.
+Test Case '-[JenaNoteKitTests.AIWorkLocalSummarizerTests testTimeoutFallsBackButExplicitCancellationDoesNotPublishSummary]' passed (0.022 seconds).
+Test Suite 'AIWorkLocalSummarizerTests' passed at 2026-11-28 20:05:12.292.
+	 Executed 5 tests, with 0 failures (0 unexpected) in 0.074 (0.075) seconds
+Test Suite 'AIWorkPromptTests' started at 2026-11-28 20:05:12.292.
+Test Case '-[JenaNoteKitTests.AIWorkPromptTests testBudgetThresholds]' started.
+Test Case '-[JenaNoteKitTests.AIWorkPromptTests testBudgetThresholds]' passed (0.000 seconds).
+Test Case '-[JenaNoteKitTests.AIWorkPromptTests testFitDropsOldestSummariesFirst]' started.
+Test Case '-[JenaNoteKitTests.AIWorkPromptTests testFitDropsOldestSummariesFirst]' passed (0.016 seconds).
+Test Case '-[JenaNoteKitTests.AIWorkPromptTests testFitDropsPreviousEpisodeAfterSummaries]' started.
+Test Case '-[JenaNoteKitTests.AIWorkPromptTests testFitDropsPreviousEpisodeAfterSummaries]' passed (0.011 seconds).
+Test Case '-[JenaNoteKitTests.AIWorkPromptTests testFitNeverDropsSettings]' started.
+Test Case '-[JenaNoteKitTests.AIWorkPromptTests testFitNeverDropsSettings]' passed (0.010 seconds).
+Test Case '-[JenaNoteKitTests.AIWorkPromptTests testPayloadWithNoPreviousEpisodes]' started.
+Test Case '-[JenaNoteKitTests.AIWorkPromptTests testPayloadWithNoPreviousEpisodes]' passed (0.000 seconds).
+Test Case '-[JenaNoteKitTests.AIWorkPromptTests testPromptWithoutWorkIsByteIdenticalToLegacy]' started.
+Test Case '-[JenaNoteKitTests.AIWorkPromptTests testPromptWithoutWorkIsByteIdenticalToLegacy]' passed (0.000 seconds).
+Test Case '-[JenaNoteKitTests.AIWorkPromptTests testPromptWithWorkContainsKeysAndInstruction]' started.
+Test Case '-[JenaNoteKitTests.AIWorkPromptTests testPromptWithWorkContainsKeysAndInstruction]' passed (0.000 seconds).
+Test Case '-[JenaNoteKitTests.AIWorkPromptTests testSummaryPromptShape]' started.
+Test Case '-[JenaNoteKitTests.AIWorkPromptTests testSummaryPromptShape]' passed (0.006 seconds).
+Test Suite 'AIWorkPromptTests' passed at 2026-11-28 20:05:12.338.
+	 Executed 8 tests, with 0 failures (0 unexpected) in 0.045 (0.045) seconds
+Test Suite 'AboutPanelLicenseLinkTests' started at 2026-11-28 20:05:12.338.
+Test Case '-[JenaNoteKitTests.AboutPanelLicenseLinkTests testAboutPanelLinkIsInterceptedToOpenNotices]' started.
+Test Case '-[JenaNoteKitTests.AboutPanelLicenseLinkTests testAboutPanelLinkIsInterceptedToOpenNotices]' passed (0.034 seconds).
+Test Suite 'AboutPanelLicenseLinkTests' passed at 2026-11-28 20:05:12.371.
+	 Executed 1 test, with 0 failures (0 unexpected) in 0.034 (0.034) seconds
+Test Suite 'AcknowledgementsTests' started at 2026-11-28 20:05:12.371.
+Test Case '-[JenaNoteKitTests.AcknowledgementsTests testBundledNoticesAreFoundAndShownInFull]' started.
+Test Case '-[JenaNoteKitTests.AcknowledgementsTests testBundledNoticesAreFoundAndShownInFull]' passed (0.050 seconds).
+Test Case '-[JenaNoteKitTests.AcknowledgementsTests testMissingNoticesFolderStillShowsHeading]' started.
+Test Case '-[JenaNoteKitTests.AcknowledgementsTests testMissingNoticesFolderStillShowsHeading]' passed (0.000 seconds).
+Test Suite 'AcknowledgementsTests' passed at 2026-11-28 20:05:12.421.
+	 Executed 2 tests, with 0 failures (0 unexpected) in 0.050 (0.050) seconds
+Test Suite 'BookmarkLocalizationTests' started at 2026-11-28 20:05:12.421.
+Test Case '-[JenaNoteKitTests.BookmarkLocalizationTests testAllBookmarkKeysTranslatedInEveryLanguage]' started.
+Test Case '-[JenaNoteKitTests.BookmarkLocalizationTests testAllBookmarkKeysTranslatedInEveryLanguage]' passed (0.015 seconds).
+Test Suite 'BookmarkLocalizationTests' passed at 2026-11-28 20:05:12.437.
+	 Executed 1 test, with 0 failures (0 unexpected) in 0.015 (0.015) seconds
+Test Suite 'BookmarkStoreTests' started at 2026-11-28 20:05:12.437.
+Test Case '-[JenaNoteKitTests.BookmarkStoreTests testAddsAndReadsBack]' started.
+Test Case '-[JenaNoteKitTests.BookmarkStoreTests testAddsAndReadsBack]' passed (0.002 seconds).
+Test Case '-[JenaNoteKitTests.BookmarkStoreTests testBookmarksAreKeyedPerDocument]' started.
+Test Case '-[JenaNoteKitTests.BookmarkStoreTests testBookmarksAreKeyedPerDocument]' passed (0.001 seconds).
+Test Case '-[JenaNoteKitTests.BookmarkStoreTests testDropsOldestBeyondPerDocumentLimit]' started.
+Test Case '-[JenaNoteKitTests.BookmarkStoreTests testDropsOldestBeyondPerDocumentLimit]' passed (0.021 seconds).
+Test Case '-[JenaNoteKitTests.BookmarkStoreTests testIgnoresDuplicateOffset]' started.
+Test Case '-[JenaNoteKitTests.BookmarkStoreTests testIgnoresDuplicateOffset]' passed (0.001 seconds).
+Test Case '-[JenaNoteKitTests.BookmarkStoreTests testKeepsDocumentOrderRegardlessOfInsertionOrder]' started.
+Test Case '-[JenaNoteKitTests.BookmarkStoreTests testKeepsDocumentOrderRegardlessOfInsertionOrder]' passed (0.001 seconds).
+Test Case '-[JenaNoteKitTests.BookmarkStoreTests testPathIsStandardizedBeforeKeying]' started.
+Test Case '-[JenaNoteKitTests.BookmarkStoreTests testPathIsStandardizedBeforeKeying]' passed (0.001 seconds).
+Test Case '-[JenaNoteKitTests.BookmarkStoreTests testRemoveAllClearsDocument]' started.
+Test Case '-[JenaNoteKitTests.BookmarkStoreTests testRemoveAllClearsDocument]' passed (0.001 seconds).
+Test Case '-[JenaNoteKitTests.BookmarkStoreTests testRemoveInRangeOnEmptyDocumentIsFalse]' started.
+Test Case '-[JenaNoteKitTests.BookmarkStoreTests testRemoveInRangeOnEmptyDocumentIsFalse]' passed (0.000 seconds).
+Test Case '-[JenaNoteKitTests.BookmarkStoreTests testRemoveInRangeReportsFalseWhenNothingHit]' started.
+Test Case '-[JenaNoteKitTests.BookmarkStoreTests testRemoveInRangeReportsFalseWhenNothingHit]' passed (0.001 seconds).
+Test Case '-[JenaNoteKitTests.BookmarkStoreTests testRemovesBookmarksInsideVisibleRange]' started.
+Test Case '-[JenaNoteKitTests.BookmarkStoreTests testRemovesBookmarksInsideVisibleRange]' passed (0.001 seconds).
+Test Case '-[JenaNoteKitTests.BookmarkStoreTests testRemovesSingleBookmarkByOffset]' started.
+Test Case '-[JenaNoteKitTests.BookmarkStoreTests testRemovesSingleBookmarkByOffset]' passed (0.001 seconds).
+Test Case '-[JenaNoteKitTests.BookmarkStoreTests testSurvivesNewStoreInstance]' started.
+Test Case '-[JenaNoteKitTests.BookmarkStoreTests testSurvivesNewStoreInstance]' passed (0.001 seconds).
+Test Case '-[JenaNoteKitTests.BookmarkStoreTests testUnknownDocumentIsEmpty]' started.
+Test Case '-[JenaNoteKitTests.BookmarkStoreTests testUnknownDocumentIsEmpty]' passed (0.000 seconds).
+Test Suite 'BookmarkStoreTests' passed at 2026-11-28 20:05:12.473.
+	 Executed 13 tests, with 0 failures (0 unexpected) in 0.035 (0.036) seconds
+Test Suite 'DocumentHistoryTests' started at 2026-11-28 20:05:12.473.
+Test Case '-[JenaNoteKitTests.DocumentHistoryTests testAlignedComparisonPreservesLineNumbersAndClassifiesChanges]' started.
+Test Case '-[JenaNoteKitTests.DocumentHistoryTests testAlignedComparisonPreservesLineNumbersAndClassifiesChanges]' passed (0.000 seconds).
+Test Case '-[JenaNoteKitTests.DocumentHistoryTests testChangeMapShowsWholeDocumentAndSelectsNearestChange]' started.
+Test Case '-[JenaNoteKitTests.DocumentHistoryTests testChangeMapShowsWholeDocumentAndSelectsNearestChange]' passed (0.000 seconds).
+Test Case '-[JenaNoteKitTests.DocumentHistoryTests testComparisonDirectionAndBounds]' started.
+Test Case '-[JenaNoteKitTests.DocumentHistoryTests testComparisonDirectionAndBounds]' passed (0.000 seconds).
+Test Case '-[JenaNoteKitTests.DocumentHistoryTests testComparisonReconstructsBothInputsWithRepeatedAndEmptyLines]' started.
+Test Case '-[JenaNoteKitTests.DocumentHistoryTests testComparisonReconstructsBothInputsWithRepeatedAndEmptyLines]' passed (0.000 seconds).
+Test Case '-[JenaNoteKitTests.DocumentHistoryTests testComparisonViewLaysOutBothColumnsAndHighlightsChanges]' started.
+Test Case '-[JenaNoteKitTests.DocumentHistoryTests testComparisonViewLaysOutBothColumnsAndHighlightsChanges]' passed (0.014 seconds).
+Test Case '-[JenaNoteKitTests.DocumentHistoryTests testHistoryFollowsRenamedFile]' started.
+Test Case '-[JenaNoteKitTests.DocumentHistoryTests testHistoryFollowsRenamedFile]' passed (0.007 seconds).
+Test Case '-[JenaNoteKitTests.DocumentHistoryTests testLegacyBackupMigrationAndCorruptObjectDetection]' started.
+Test Case '-[JenaNoteKitTests.DocumentHistoryTests testLegacyBackupMigrationAndCorruptObjectDetection]' passed (0.005 seconds).
+Test Case '-[JenaNoteKitTests.DocumentHistoryTests testNamedVersionsShareObjectsAndSurvivePruning]' started.
+Test Case '-[JenaNoteKitTests.DocumentHistoryTests testNamedVersionsShareObjectsAndSurvivePruning]' passed (0.013 seconds).
+Test Suite 'DocumentHistoryTests' passed at 2026-11-28 20:05:12.513.
+	 Executed 8 tests, with 0 failures (0 unexpected) in 0.039 (0.040) seconds
+Test Suite 'DocumentLoadingTests' started at 2026-11-28 20:05:12.513.
+Test Case '-[JenaNoteKitTests.DocumentLoadingTests testLargeDocumentInANewWindowIsShownBeforeRenderingAndCleansUp]' started.
+Test Case '-[JenaNoteKitTests.DocumentLoadingTests testLargeDocumentInANewWindowIsShownBeforeRenderingAndCleansUp]' passed (1.145 seconds).
+Test Case '-[JenaNoteKitTests.DocumentLoadingTests testLargeFileShowsTheSkeletonBeforeReadingAndRemovesItAfterwards]' started.
+Test Case '-[JenaNoteKitTests.DocumentLoadingTests testLargeFileShowsTheSkeletonBeforeReadingAndRemovesItAfterwards]' passed (4.641 seconds).
+Test Case '-[JenaNoteKitTests.DocumentLoadingTests testSkeletonLeavesTheStatusBarVisible]' started.
+Test Case '-[JenaNoteKitTests.DocumentLoadingTests testSkeletonLeavesTheStatusBarVisible]' passed (0.461 seconds).
+Test Case '-[JenaNoteKitTests.DocumentLoadingTests testSlowSmallFileShowsTheSkeletonAndFailureRemovesIt]' started.
+Test Case '-[JenaNoteKitTests.DocumentLoadingTests testSlowSmallFileShowsTheSkeletonAndFailureRemovesIt]' passed (0.860 seconds).
+Test Case '-[JenaNoteKitTests.DocumentLoadingTests testSmallFileThatOpensQuicklyNeverFlashesTheSkeleton]' started.
+Test Case '-[JenaNoteKitTests.DocumentLoadingTests testSmallFileThatOpensQuicklyNeverFlashesTheSkeleton]' passed (0.475 seconds).
+Test Suite 'DocumentLoadingTests' passed at 2026-11-28 20:05:20.094.
+	 Executed 5 tests, with 0 failures (0 unexpected) in 7.581 (7.582) seconds
+Test Suite 'DocumentModelBuilderTests' started at 2026-11-28 20:05:20.095.
+Test Case '-[JenaNoteKitTests.DocumentModelBuilderTests testBlankLinesAtTheEndAreDropped]' started.
+Test Case '-[JenaNoteKitTests.DocumentModelBuilderTests testBlankLinesAtTheEndAreDropped]' passed (0.001 seconds).
+Test Case '-[JenaNoteKitTests.DocumentModelBuilderTests testBlankLinesBetweenParagraphsAreKept]' started.
+Test Case '-[JenaNoteKitTests.DocumentModelBuilderTests testBlankLinesBetweenParagraphsAreKept]' passed (0.001 seconds).
+Test Case '-[JenaNoteKitTests.DocumentModelBuilderTests testBlockquote]' started.
+Test Case '-[JenaNoteKitTests.DocumentModelBuilderTests testBlockquote]' passed (0.000 seconds).
+Test Case '-[JenaNoteKitTests.DocumentModelBuilderTests testCodeBlockMerged]' started.
+Test Case '-[JenaNoteKitTests.DocumentModelBuilderTests testCodeBlockMerged]' passed (0.001 seconds).
+Test Case '-[JenaNoteKitTests.DocumentModelBuilderTests testHeadingLevels]' started.
+Test Case '-[JenaNoteKitTests.DocumentModelBuilderTests testHeadingLevels]' passed (0.001 seconds).
+Test Case '-[JenaNoteKitTests.DocumentModelBuilderTests testHorizontalRule]' started.
+Test Case '-[JenaNoteKitTests.DocumentModelBuilderTests testHorizontalRule]' passed (0.000 seconds).
+Test Case '-[JenaNoteKitTests.DocumentModelBuilderTests testImageFailsGracefullyWithoutBaseURL]' started.
+Test Case '-[JenaNoteKitTests.DocumentModelBuilderTests testImageFailsGracefullyWithoutBaseURL]' passed (0.000 seconds).
+Test Case '-[JenaNoteKitTests.DocumentModelBuilderTests testImageLoadsBinaryWhenBaseURLPresent]' started.
+Test Case '-[JenaNoteKitTests.DocumentModelBuilderTests testImageLoadsBinaryWhenBaseURLPresent]' passed (0.008 seconds).
+Test Case '-[JenaNoteKitTests.DocumentModelBuilderTests testInlineColorAndLink]' started.
+Test Case '-[JenaNoteKitTests.DocumentModelBuilderTests testInlineColorAndLink]' passed (0.001 seconds).
+Test Case '-[JenaNoteKitTests.DocumentModelBuilderTests testOrderedList]' started.
+Test Case '-[JenaNoteKitTests.DocumentModelBuilderTests testOrderedList]' passed (0.000 seconds).
+Test Case '-[JenaNoteKitTests.DocumentModelBuilderTests testParagraphInlineFormatting]' started.
+Test Case '-[JenaNoteKitTests.DocumentModelBuilderTests testParagraphInlineFormatting]' passed (0.001 seconds).
+Test Case '-[JenaNoteKitTests.DocumentModelBuilderTests testRuleIsNotMistakenForABlankLine]' started.
+Test Case '-[JenaNoteKitTests.DocumentModelBuilderTests testRuleIsNotMistakenForABlankLine]' passed (0.000 seconds).
+Test Case '-[JenaNoteKitTests.DocumentModelBuilderTests testTableGrid]' started.
+Test Case '-[JenaNoteKitTests.DocumentModelBuilderTests testTableGrid]' passed (0.001 seconds).
+Test Case '-[JenaNoteKitTests.DocumentModelBuilderTests testUnorderedList]' started.
+Test Case '-[JenaNoteKitTests.DocumentModelBuilderTests testUnorderedList]' passed (0.000 seconds).
+Test Suite 'DocumentModelBuilderTests' passed at 2026-11-28 20:05:20.111.
+	 Executed 14 tests, with 0 failures (0 unexpected) in 0.015 (0.017) seconds
+Test Suite 'DocumentSwapTests' started at 2026-11-28 20:05:20.111.
+Test Case '-[JenaNoteKitTests.DocumentSwapTests testFailedOpenKeepsCurrentDocumentAndReportsIt]' started.
+Test Case '-[JenaNoteKitTests.DocumentSwapTests testFailedOpenKeepsCurrentDocumentAndReportsIt]' passed (0.729 seconds).
+Test Case '-[JenaNoteKitTests.DocumentSwapTests testLaterClickWinsWhenEarlierFileArrivesLast]' started.
+Test Case '-[JenaNoteKitTests.DocumentSwapTests testLaterClickWinsWhenEarlierFileArrivesLast]' passed (0.131 seconds).
+Test Case '-[JenaNoteKitTests.DocumentSwapTests testStaleResultArrivingFirstIsDropped]' started.
+Test Case '-[JenaNoteKitTests.DocumentSwapTests testStaleResultArrivingFirstIsDropped]' passed (0.117 seconds).
+Test Case '-[JenaNoteKitTests.DocumentSwapTests testUndecodableFileFailsInsteadOfOpeningEmpty]' started.
+Test Case '-[JenaNoteKitTests.DocumentSwapTests testUndecodableFileFailsInsteadOfOpeningEmpty]' passed (0.000 seconds).
+Test Suite 'DocumentSwapTests' passed at 2026-11-28 20:05:21.089.
+	 Executed 4 tests, with 0 failures (0 unexpected) in 0.977 (0.978) seconds
+Test Suite 'DocxWriterTests' started at 2026-11-28 20:05:21.089.
+Test Case '-[JenaNoteKitTests.DocxWriterTests testBlankLineBecomesAnEmptyParagraphAtBodySize]' started.
+Test Case '-[JenaNoteKitTests.DocxWriterTests testBlankLineBecomesAnEmptyParagraphAtBodySize]' passed (0.016 seconds).
+Test Case '-[JenaNoteKitTests.DocxWriterTests testBodySizeReachesEveryRunAndHeadingsStayLarger]' started.
+Test Case '-[JenaNoteKitTests.DocxWriterTests testBodySizeReachesEveryRunAndHeadingsStayLarger]' passed (0.005 seconds).
+Test Case '-[JenaNoteKitTests.DocxWriterTests testComprehensiveDocxParsesWithTextutil]' started.
+Test Case '-[JenaNoteKitTests.DocxWriterTests testComprehensiveDocxParsesWithTextutil]' passed (0.058 seconds).
+Test Case '-[JenaNoteKitTests.DocxWriterTests testDocxIsValidZip]' started.
+Test Case '-[JenaNoteKitTests.DocxWriterTests testDocxIsValidZip]' passed (0.033 seconds).
+Test Case '-[JenaNoteKitTests.DocxWriterTests testHalfPointSizesRoundToTheNearestHalf]' started.
+Test Case '-[JenaNoteKitTests.DocxWriterTests testHalfPointSizesRoundToTheNearestHalf]' passed (0.014 seconds).
+Test Case '-[JenaNoteKitTests.DocxWriterTests testHeadingAndParagraph]' started.
+Test Case '-[JenaNoteKitTests.DocxWriterTests testHeadingAndParagraph]' passed (0.067 seconds).
+Test Case '-[JenaNoteKitTests.DocxWriterTests testImageEmbedAndRelationship]' started.
+Test Case '-[JenaNoteKitTests.DocxWriterTests testImageEmbedAndRelationship]' passed (0.029 seconds).
+Test Case '-[JenaNoteKitTests.DocxWriterTests testInlineColorAndCode]' started.
+Test Case '-[JenaNoteKitTests.DocxWriterTests testInlineColorAndCode]' passed (0.008 seconds).
+Test Case '-[JenaNoteKitTests.DocxWriterTests testLetterSpacingBecomesTwipsPerSizeAndSkipsCode]' started.
+Test Case '-[JenaNoteKitTests.DocxWriterTests testLetterSpacingBecomesTwipsPerSizeAndSkipsCode]' passed (0.012 seconds).
+Test Case '-[JenaNoteKitTests.DocxWriterTests testLinkCreatesRelationship]' started.
+Test Case '-[JenaNoteKitTests.DocxWriterTests testLinkCreatesRelationship]' passed (0.012 seconds).
+Test Case '-[JenaNoteKitTests.DocxWriterTests testNoLetterSpacingWritesNoSpacingElement]' started.
+Test Case '-[JenaNoteKitTests.DocxWriterTests testNoLetterSpacingWritesNoSpacingElement]' passed (0.008 seconds).
+Test Case '-[JenaNoteKitTests.DocxWriterTests testTableCells]' started.
+Test Case '-[JenaNoteKitTests.DocxWriterTests testTableCells]' passed (0.008 seconds).
+Test Suite 'DocxWriterTests' passed at 2026-11-28 20:05:21.362.
+	 Executed 12 tests, with 0 failures (0 unexpected) in 0.272 (0.274) seconds
+Test Suite 'EditablePagedReaderTests' started at 2026-11-28 20:05:21.362.
+Test Case '-[JenaNoteKitTests.EditablePagedReaderTests testBookmarkOffsetsFollowInsertionsAndDeletions]' started.
+Test Case '-[JenaNoteKitTests.EditablePagedReaderTests testBookmarkOffsetsFollowInsertionsAndDeletions]' passed (0.005 seconds).
+Test Case '-[JenaNoteKitTests.EditablePagedReaderTests testDocumentOwnedUndoSurvivesReaderRemovalAndRedo]' started.
+Test Case '-[JenaNoteKitTests.EditablePagedReaderTests testDocumentOwnedUndoSurvivesReaderRemovalAndRedo]' passed (0.072 seconds).
+Test Case '-[JenaNoteKitTests.EditablePagedReaderTests testDocumentReplacementCancelsOldPaginationAndOldText]' started.
+Test Case '-[JenaNoteKitTests.EditablePagedReaderTests testDocumentReplacementCancelsOldPaginationAndOldText]' passed (0.261 seconds).
+Test Case '-[JenaNoteKitTests.EditablePagedReaderTests testEmptyDocumentAndDeleteAllRemainEditable]' started.
+Test Case '-[JenaNoteKitTests.EditablePagedReaderTests testEmptyDocumentAndDeleteAllRemainEditable]' passed (0.106 seconds).
+Test Case '-[JenaNoteKitTests.EditablePagedReaderTests testFontResizeKeepsEditingCaretOnItsNewPage]' started.
+Test Case '-[JenaNoteKitTests.EditablePagedReaderTests testFontResizeKeepsEditingCaretOnItsNewPage]' passed (0.103 seconds).
+Test Case '-[JenaNoteKitTests.EditablePagedReaderTests testLongDocumentDoesNotRepaginateToEndOnTyping]' started.
+Test Case '-[JenaNoteKitTests.EditablePagedReaderTests testLongDocumentDoesNotRepaginateToEndOnTyping]' passed (0.230 seconds).
+Test Case '-[JenaNoteKitTests.EditablePagedReaderTests testMarkedTextSurvivesLayoutAndCommitsWithoutModeSwitch]' started.
+Test Case '-[JenaNoteKitTests.EditablePagedReaderTests testMarkedTextSurvivesLayoutAndCommitsWithoutModeSwitch]' passed (3.768 seconds).
+Test Case '-[JenaNoteKitTests.EditablePagedReaderTests testPasteAcrossPageBoundaryKeepsCaretInVisiblePage]' started.
+Test Case '-[JenaNoteKitTests.EditablePagedReaderTests testPasteAcrossPageBoundaryKeepsCaretInVisiblePage]' passed (0.098 seconds).
+Test Case '-[JenaNoteKitTests.EditablePagedReaderTests testReaderBoldDoesNotTurnNewBodyTextIntoMarkdownBold]' started.
+Test Case '-[JenaNoteKitTests.EditablePagedReaderTests testReaderBoldDoesNotTurnNewBodyTextIntoMarkdownBold]' passed (0.056 seconds).
+Test Case '-[JenaNoteKitTests.EditablePagedReaderTests testRealDocumentWindowSavesAndUndoesAcrossReadingModes]' started.
+Test Case '-[JenaNoteKitTests.EditablePagedReaderTests testRealDocumentWindowSavesAndUndoesAcrossReadingModes]' passed (0.186 seconds).
+Test Case '-[JenaNoteKitTests.EditablePagedReaderTests testRepeatedLocalEditsMatchFreshPagination]' started.
+Test Case '-[JenaNoteKitTests.EditablePagedReaderTests testRepeatedLocalEditsMatchFreshPagination]' passed (0.250 seconds).
+Test Case '-[JenaNoteKitTests.EditablePagedReaderTests testTypingKeepsPageAndTextSystemAndPublishesCleanContent]' started.
+Test Case '-[JenaNoteKitTests.EditablePagedReaderTests testTypingKeepsPageAndTextSystemAndPublishesCleanContent]' passed (0.069 seconds).
+Test Case '-[JenaNoteKitTests.EditablePagedReaderTests testUndoDuringCompositionDoesNotOverwriteFollowingText]' started.
+Test Case '-[JenaNoteKitTests.EditablePagedReaderTests testUndoDuringCompositionDoesNotOverwriteFollowingText]' passed (0.052 seconds).
+Test Suite 'EditablePagedReaderTests' passed at 2026-11-28 20:05:26.620.
+	 Executed 13 tests, with 0 failures (0 unexpected) in 5.256 (5.257) seconds
+Test Suite 'EditorDocumentLoadTests' started at 2026-11-28 20:05:26.620.
+Test Case '-[JenaNoteKitTests.EditorDocumentLoadTests testHangulBoldSurvivesTextStorage]' started.
+Test Case '-[JenaNoteKitTests.EditorDocumentLoadTests testHangulBoldSurvivesTextStorage]' passed (0.002 seconds).
+Test Case '-[JenaNoteKitTests.EditorDocumentLoadTests testKnownIssue_HangulItalicLostThroughTextStorage]' started.
+Test Case '-[JenaNoteKitTests.EditorDocumentLoadTests testKnownIssue_HangulItalicLostThroughTextStorage]' passed (0.001 seconds).
+Test Case '-[JenaNoteKitTests.EditorDocumentLoadTests testLoadContentKeepsReadingLayoutApplied]' started.
+Test Case '-[JenaNoteKitTests.EditorDocumentLoadTests testLoadContentKeepsReadingLayoutApplied]' passed (0.002 seconds).
+Test Case '-[JenaNoteKitTests.EditorDocumentLoadTests testLoadContentReplacesPreviousDocument]' started.
+Test Case '-[JenaNoteKitTests.EditorDocumentLoadTests testLoadContentReplacesPreviousDocument]' passed (0.001 seconds).
+Test Case '-[JenaNoteKitTests.EditorDocumentLoadTests testLoadContentWorksWithoutWindow]' started.
+Test Case '-[JenaNoteKitTests.EditorDocumentLoadTests testLoadContentWorksWithoutWindow]' passed (0.001 seconds).
+Test Case '-[JenaNoteKitTests.EditorDocumentLoadTests testStyledEditorStillYieldsCleanMarkdown]' started.
+Test Case '-[JenaNoteKitTests.EditorDocumentLoadTests testStyledEditorStillYieldsCleanMarkdown]' passed (0.002 seconds).
+Test Suite 'EditorDocumentLoadTests' passed at 2026-11-28 20:05:26.629.
+	 Executed 6 tests, with 0 failures (0 unexpected) in 0.009 (0.010) seconds
+Test Suite 'EditorDocumentSyncTests' started at 2026-11-28 20:05:26.629.
+Test Case '-[JenaNoteKitTests.EditorDocumentSyncTests testChangingDocumentContentThenTypingStaysInSync]' started.
+Test Case '-[JenaNoteKitTests.EditorDocumentSyncTests testChangingDocumentContentThenTypingStaysInSync]' passed (0.123 seconds).
+Test Case '-[JenaNoteKitTests.EditorDocumentSyncTests testCharacterCountFollowsTypingAfterAPause]' started.
+Test Case '-[JenaNoteKitTests.EditorDocumentSyncTests testCharacterCountFollowsTypingAfterAPause]' passed (0.388 seconds).
+Test Case '-[JenaNoteKitTests.EditorDocumentSyncTests testCompositionReachesTheDocumentOnlyWhenCommitted]' started.
+Test Case '-[JenaNoteKitTests.EditorDocumentSyncTests testCompositionReachesTheDocumentOnlyWhenCommitted]' passed (0.138 seconds).
+Test Case '-[JenaNoteKitTests.EditorDocumentSyncTests testFormattingThenTypingStaysInSync]' started.
+Test Case '-[JenaNoteKitTests.EditorDocumentSyncTests testFormattingThenTypingStaysInSync]' passed (0.122 seconds).
+Test Case '-[JenaNoteKitTests.EditorDocumentSyncTests testItalicSurvivesTypingElsewhere]' started.
+Test Case '-[JenaNoteKitTests.EditorDocumentSyncTests testItalicSurvivesTypingElsewhere]' passed (0.126 seconds).
+Test Case '-[JenaNoteKitTests.EditorDocumentSyncTests testManyRandomEditsStayInSync]' started.
+Test Case '-[JenaNoteKitTests.EditorDocumentSyncTests testManyRandomEditsStayInSync]' passed (2.431 seconds).
+Test Case '-[JenaNoteKitTests.EditorDocumentSyncTests testRestyleBetweenEditsDoesNotLoseThem]' started.
+Test Case '-[JenaNoteKitTests.EditorDocumentSyncTests testRestyleBetweenEditsDoesNotLoseThem]' passed (0.128 seconds).
+Test Case '-[JenaNoteKitTests.EditorDocumentSyncTests testTypingAndDeletingStayInSync]' started.
+Test Case '-[JenaNoteKitTests.EditorDocumentSyncTests testTypingAndDeletingStayInSync]' passed (0.121 seconds).
+Test Case '-[JenaNoteKitTests.EditorDocumentSyncTests testUndoAndRedoStayInSync]' started.
+Test Case '-[JenaNoteKitTests.EditorDocumentSyncTests testUndoAndRedoStayInSync]' passed (0.130 seconds).
+Test Suite 'EditorDocumentSyncTests' passed at 2026-11-28 20:05:30.337.
+	 Executed 9 tests, with 0 failures (0 unexpected) in 3.707 (3.708) seconds
+Test Suite 'EditorNewlineReadingLayoutTests' started at 2026-11-28 20:05:30.337.
+Test Case '-[JenaNoteKitTests.EditorNewlineReadingLayoutTests testNewLinesStillSerializeAsPlainMarkdown]' started.
+Test Case '-[JenaNoteKitTests.EditorNewlineReadingLayoutTests testNewLinesStillSerializeAsPlainMarkdown]' passed (0.119 seconds).
+Test Case '-[JenaNoteKitTests.EditorNewlineReadingLayoutTests testNewListItemKeepsReadingFont]' started.
+Test Case '-[JenaNoteKitTests.EditorNewlineReadingLayoutTests testNewListItemKeepsReadingFont]' passed (0.004 seconds).
+Test Case '-[JenaNoteKitTests.EditorNewlineReadingLayoutTests testNewParagraphKeepsReadingFont]' started.
+Test Case '-[JenaNoteKitTests.EditorNewlineReadingLayoutTests testNewParagraphKeepsReadingFont]' passed (0.003 seconds).
+Test Case '-[JenaNoteKitTests.EditorNewlineReadingLayoutTests testNewParagraphWithoutReadingLayoutUsesBodyStyle]' started.
+Test Case '-[JenaNoteKitTests.EditorNewlineReadingLayoutTests testNewParagraphWithoutReadingLayoutUsesBodyStyle]' passed (0.003 seconds).
+Test Suite 'EditorNewlineReadingLayoutTests' passed at 2026-11-28 20:05:30.466.
+	 Executed 4 tests, with 0 failures (0 unexpected) in 0.128 (0.129) seconds
+Test Suite 'ExternalReloadTests' started at 2026-11-28 20:05:30.466.
+Test Case '-[JenaNoteKitTests.ExternalReloadTests testDoesNotClobberUnsavedEdits]' started.
+sandbox_extension_issue_file failed for /var/folders/jy/d4hl_blj2wgf55g7gg6nnz0m0000gn/T/ExternalReloadTests-B4ACA05E-41A4-40AB-9D08-3EEC7A022811/note.md: 2 (No such file or directory)
+Test Case '-[JenaNoteKitTests.ExternalReloadTests testDoesNotClobberUnsavedEdits]' passed (0.002 seconds).
+Test Case '-[JenaNoteKitTests.ExternalReloadTests testReloadsCleanDocumentWhenFileChangesOnDisk]' started.
+Test Case '-[JenaNoteKitTests.ExternalReloadTests testReloadsCleanDocumentWhenFileChangesOnDisk]' passed (0.002 seconds).
+Test Case '-[JenaNoteKitTests.ExternalReloadTests testSkipsReloadWhenFileUnchanged]' started.
+Test Case '-[JenaNoteKitTests.ExternalReloadTests testSkipsReloadWhenFileUnchanged]' passed (0.002 seconds).
+Test Suite 'ExternalReloadTests' passed at 2026-11-28 20:05:30.472.
+	 Executed 3 tests, with 0 failures (0 unexpected) in 0.005 (0.006) seconds
+Test Suite 'FileSearcherTests' started at 2026-11-28 20:05:30.472.
+Test Case '-[JenaNoteKitTests.FileSearcherTests testBasicMatchWithLineNumberAndOrdinal]' started.
+Test Case '-[JenaNoteKitTests.FileSearcherTests testBasicMatchWithLineNumberAndOrdinal]' passed (0.001 seconds).
+Test Case '-[JenaNoteKitTests.FileSearcherTests testCaseInsensitiveMatch]' started.
+Test Case '-[JenaNoteKitTests.FileSearcherTests testCaseInsensitiveMatch]' passed (0.001 seconds).
+Test Case '-[JenaNoteKitTests.FileSearcherTests testEmptyOrWhitespaceQueryReturnsNothing]' started.
+Test Case '-[JenaNoteKitTests.FileSearcherTests testEmptyOrWhitespaceQueryReturnsNothing]' passed (0.001 seconds).
+Test Case '-[JenaNoteKitTests.FileSearcherTests testLargeFileSkipped]' started.
+Test Case '-[JenaNoteKitTests.FileSearcherTests testLargeFileSkipped]' passed (0.024 seconds).
+Test Case '-[JenaNoteKitTests.FileSearcherTests testLocatorCaseInsensitive]' started.
+Test Case '-[JenaNoteKitTests.FileSearcherTests testLocatorCaseInsensitive]' passed (0.000 seconds).
+Test Case '-[JenaNoteKitTests.FileSearcherTests testLocatorFindsNthOccurrence]' started.
+Test Case '-[JenaNoteKitTests.FileSearcherTests testLocatorFindsNthOccurrence]' passed (0.000 seconds).
+Test Case '-[JenaNoteKitTests.FileSearcherTests testLocatorReturnsNilWhenMissing]' started.
+Test Case '-[JenaNoteKitTests.FileSearcherTests testLocatorReturnsNilWhenMissing]' passed (0.000 seconds).
+Test Case '-[JenaNoteKitTests.FileSearcherTests testNonMarkdownFilesIgnored]' started.
+Test Case '-[JenaNoteKitTests.FileSearcherTests testNonMarkdownFilesIgnored]' passed (0.001 seconds).
+Test Case '-[JenaNoteKitTests.FileSearcherTests testOrdinalCountsAcrossLinesAndWithinLine]' started.
+Test Case '-[JenaNoteKitTests.FileSearcherTests testOrdinalCountsAcrossLinesAndWithinLine]' passed (0.001 seconds).
+Test Case '-[JenaNoteKitTests.FileSearcherTests testSnippetShortLinePassthrough]' started.
+Test Case '-[JenaNoteKitTests.FileSearcherTests testSnippetShortLinePassthrough]' passed (0.000 seconds).
+Test Case '-[JenaNoteKitTests.FileSearcherTests testSnippetTrimsLeadingWhitespace]' started.
+Test Case '-[JenaNoteKitTests.FileSearcherTests testSnippetTrimsLeadingWhitespace]' passed (0.000 seconds).
+Test Case '-[JenaNoteKitTests.FileSearcherTests testSnippetWindowsLongLineAroundMatch]' started.
+Test Case '-[JenaNoteKitTests.FileSearcherTests testSnippetWindowsLongLineAroundMatch]' passed (0.000 seconds).
+Test Case '-[JenaNoteKitTests.FileSearcherTests testTruncationAtMaxTotalHits]' started.
+Test Case '-[JenaNoteKitTests.FileSearcherTests testTruncationAtMaxTotalHits]' passed (0.001 seconds).
+Test Suite 'FileSearcherTests' passed at 2026-11-28 20:05:30.505.
+	 Executed 13 tests, with 0 failures (0 unexpected) in 0.032 (0.033) seconds
+Test Suite 'HwpxWriterTests' started at 2026-11-28 20:05:30.505.
+Test Case '-[JenaNoteKitTests.HwpxWriterTests testBlankLineBecomesAParagraphWithAnEmptyRun]' started.
+Test Case '-[JenaNoteKitTests.HwpxWriterTests testBlankLineBecomesAParagraphWithAnEmptyRun]' passed (0.015 seconds).
+Test Case '-[JenaNoteKitTests.HwpxWriterTests testBodySizeReachesCharPrAndHeadingsStayLarger]' started.
+Test Case '-[JenaNoteKitTests.HwpxWriterTests testBodySizeReachesCharPrAndHeadingsStayLarger]' passed (0.013 seconds).
+Test Case '-[JenaNoteKitTests.HwpxWriterTests testGenerateComprehensiveSample]' started.
+Test Case '-[JenaNoteKitTests.HwpxWriterTests testGenerateComprehensiveSample]' passed (0.001 seconds).
+Test Case '-[JenaNoteKitTests.HwpxWriterTests testHeaderContainsCharPrWithBoldAndColor]' started.
+Test Case '-[JenaNoteKitTests.HwpxWriterTests testHeaderContainsCharPrWithBoldAndColor]' passed (0.020 seconds).
+Test Case '-[JenaNoteKitTests.HwpxWriterTests testHwpxIsValidZip]' started.
+Test Case '-[JenaNoteKitTests.HwpxWriterTests testHwpxIsValidZip]' passed (0.008 seconds).
+Test Case '-[JenaNoteKitTests.HwpxWriterTests testLetterSpacingReachesCharPrAndSkipsCode]' started.
+Test Case '-[JenaNoteKitTests.HwpxWriterTests testLetterSpacingReachesCharPrAndSkipsCode]' passed (0.008 seconds).
+Test Case '-[JenaNoteKitTests.HwpxWriterTests testMimetypeIsFirstEntry]' started.
+Test Case '-[JenaNoteKitTests.HwpxWriterTests testMimetypeIsFirstEntry]' passed (0.004 seconds).
+Test Case '-[JenaNoteKitTests.HwpxWriterTests testSectionContainsText]' started.
+Test Case '-[JenaNoteKitTests.HwpxWriterTests testSectionContainsText]' passed (0.013 seconds).
+Test Case '-[JenaNoteKitTests.HwpxWriterTests testTableFlattenedAndImageSkipped]' started.
+Test Case '-[JenaNoteKitTests.HwpxWriterTests testTableFlattenedAndImageSkipped]' passed (0.062 seconds).
+Test Suite 'HwpxWriterTests' passed at 2026-11-28 20:05:30.649.
+	 Executed 9 tests, with 0 failures (0 unexpected) in 0.143 (0.144) seconds
+Test Suite 'ImageAttachmentTests' started at 2026-11-28 20:05:30.649.
+Test Case '-[JenaNoteKitTests.ImageAttachmentTests testLargeImageScaledToContainerWidth]' started.
+Test Case '-[JenaNoteKitTests.ImageAttachmentTests testLargeImageScaledToContainerWidth]' passed (0.000 seconds).
+Test Case '-[JenaNoteKitTests.ImageAttachmentTests testLinkNotConfusedWithImage]' started.
+Test Case '-[JenaNoteKitTests.ImageAttachmentTests testLinkNotConfusedWithImage]' passed (0.000 seconds).
+Test Case '-[JenaNoteKitTests.ImageAttachmentTests testNoWidthFallsBackToMarkdown]' started.
+Test Case '-[JenaNoteKitTests.ImageAttachmentTests testNoWidthFallsBackToMarkdown]' passed (0.000 seconds).
+Test Case '-[JenaNoteKitTests.ImageAttachmentTests testParseImgTagPreservesWidth]' started.
+Test Case '-[JenaNoteKitTests.ImageAttachmentTests testParseImgTagPreservesWidth]' passed (0.000 seconds).
+Test Case '-[JenaNoteKitTests.ImageAttachmentTests testParsePreservesImagePathAndAlt]' started.
+Test Case '-[JenaNoteKitTests.ImageAttachmentTests testParsePreservesImagePathAndAlt]' passed (0.000 seconds).
+Test Case '-[JenaNoteKitTests.ImageAttachmentTests testRoundTripImageMixedWithText]' started.
+Test Case '-[JenaNoteKitTests.ImageAttachmentTests testRoundTripImageMixedWithText]' passed (0.000 seconds).
+Test Case '-[JenaNoteKitTests.ImageAttachmentTests testRoundTripImageOnly]' started.
+Test Case '-[JenaNoteKitTests.ImageAttachmentTests testRoundTripImageOnly]' passed (0.000 seconds).
+Test Case '-[JenaNoteKitTests.ImageAttachmentTests testRoundTripImageWithEmptyAlt]' started.
+Test Case '-[JenaNoteKitTests.ImageAttachmentTests testRoundTripImageWithEmptyAlt]' passed (0.000 seconds).
+Test Case '-[JenaNoteKitTests.ImageAttachmentTests testRoundTripSizedImage]' started.
+Test Case '-[JenaNoteKitTests.ImageAttachmentTests testRoundTripSizedImage]' passed (0.000 seconds).
+Test Case '-[JenaNoteKitTests.ImageAttachmentTests testRoundTripSizedImageNoAlt]' started.
+Test Case '-[JenaNoteKitTests.ImageAttachmentTests testRoundTripSizedImageNoAlt]' passed (0.000 seconds).
+Test Case '-[JenaNoteKitTests.ImageAttachmentTests testSmallImageKeepsOriginalSize]' started.
+Test Case '-[JenaNoteKitTests.ImageAttachmentTests testSmallImageKeepsOriginalSize]' passed (0.000 seconds).
+Test Suite 'ImageAttachmentTests' passed at 2026-11-28 20:05:30.653.
+	 Executed 11 tests, with 0 failures (0 unexpected) in 0.003 (0.004) seconds
+Test Suite 'IncrementalPaginatorTests' started at 2026-11-28 20:05:30.653.
+Test Case '-[JenaNoteKitTests.IncrementalPaginatorTests testCharacterSeekOnlyCalculatesThroughTarget]' started.
+Test Case '-[JenaNoteKitTests.IncrementalPaginatorTests testCharacterSeekOnlyCalculatesThroughTarget]' passed (0.074 seconds).
+Test Case '-[JenaNoteKitTests.IncrementalPaginatorTests testDeletionAcrossPageBoundaryMatchesFreshLayout]' started.
+Test Case '-[JenaNoteKitTests.IncrementalPaginatorTests testDeletionAcrossPageBoundaryMatchesFreshLayout]' passed (0.295 seconds).
+Test Case '-[JenaNoteKitTests.IncrementalPaginatorTests testEmptyDocumentCanGrowAndShrinkWithoutDiscardingContainers]' started.
+Test Case '-[JenaNoteKitTests.IncrementalPaginatorTests testEmptyDocumentCanGrowAndShrinkWithoutDiscardingContainers]' passed (0.028 seconds).
+Test Case '-[JenaNoteKitTests.IncrementalPaginatorTests testInsertionReusesNetworkAndMatchesFreshLayout]' started.
+Test Case '-[JenaNoteKitTests.IncrementalPaginatorTests testInsertionReusesNetworkAndMatchesFreshLayout]' passed (0.317 seconds).
+Test Case '-[JenaNoteKitTests.IncrementalPaginatorTests testInvalidationInsideStorageEditingDoesNotRequestLayout]' started.
+Test Case '-[JenaNoteKitTests.IncrementalPaginatorTests testInvalidationInsideStorageEditingDoesNotRequestLayout]' passed (0.145 seconds).
+Test Case '-[JenaNoteKitTests.IncrementalPaginatorTests testOversizedAttachmentMakesProgress]' started.
+Test Case '-[JenaNoteKitTests.IncrementalPaginatorTests testOversizedAttachmentMakesProgress]' passed (0.000 seconds).
+Test Case '-[JenaNoteKitTests.IncrementalPaginatorTests testOversizedLineMakesProgress]' started.
+Test Case '-[JenaNoteKitTests.IncrementalPaginatorTests testOversizedLineMakesProgress]' passed (0.000 seconds).
+Test Case '-[JenaNoteKitTests.IncrementalPaginatorTests testParagraphStyleEditReflowsFromParagraphStart]' started.
+Test Case '-[JenaNoteKitTests.IncrementalPaginatorTests testParagraphStyleEditReflowsFromParagraphStart]' passed (0.265 seconds).
+Test Case '-[JenaNoteKitTests.IncrementalPaginatorTests testRepeatedEditsBeforeIdlePassUseTheEarliestInvalidatedPage]' started.
+Test Case '-[JenaNoteKitTests.IncrementalPaginatorTests testRepeatedEditsBeforeIdlePassUseTheEarliestInvalidatedPage]' passed (0.332 seconds).
+Test Case '-[JenaNoteKitTests.IncrementalPaginatorTests testTableCellsStayOnTheirPage]' started.
+Test Case '-[JenaNoteKitTests.IncrementalPaginatorTests testTableCellsStayOnTheirPage]' passed (0.052 seconds).
+Test Case '-[JenaNoteKitTests.IncrementalPaginatorTests testTrailingNewlineHasAnInsertionPointContainer]' started.
+Test Case '-[JenaNoteKitTests.IncrementalPaginatorTests testTrailingNewlineHasAnInsertionPointContainer]' passed (0.002 seconds).
+Test Case '-[JenaNoteKitTests.IncrementalPaginatorTests testVisiblePagesDoNotComputeTheEntireDocument]' started.
+Test Case '-[JenaNoteKitTests.IncrementalPaginatorTests testVisiblePagesDoNotComputeTheEntireDocument]' passed (0.010 seconds).
+Test Suite 'IncrementalPaginatorTests' passed at 2026-11-28 20:05:32.173.
+	 Executed 12 tests, with 0 failures (0 unexpected) in 1.519 (1.520) seconds
+Test Suite 'KiwiProofreadingTests' started at 2026-11-28 20:05:32.173.
+Test Case '-[JenaNoteKitTests.KiwiProofreadingTests testAdverbSuffixAndPlainEndingsFollowOrthography]' started.
+Test Case '-[JenaNoteKitTests.KiwiProofreadingTests testAdverbSuffixAndPlainEndingsFollowOrthography]' passed (0.020 seconds).
+Test Case '-[JenaNoteKitTests.KiwiProofreadingTests testAdverbSuffixEditsNeedRuleAndDictionary]' started.
+Test Case '-[JenaNoteKitTests.KiwiProofreadingTests testAdverbSuffixEditsNeedRuleAndDictionary]' passed (0.000 seconds).
+Test Case '-[JenaNoteKitTests.KiwiProofreadingTests testContractedHaAndDoeEndingsFollowOrthography]' started.
+Test Case '-[JenaNoteKitTests.KiwiProofreadingTests testContractedHaAndDoeEndingsFollowOrthography]' passed (0.010 seconds).
+Test Case '-[JenaNoteKitTests.KiwiProofreadingTests testContractedHaEditsUseStemFinal]' started.
+Test Case '-[JenaNoteKitTests.KiwiProofreadingTests testContractedHaEditsUseStemFinal]' passed (0.000 seconds).
+Test Case '-[JenaNoteKitTests.KiwiProofreadingTests testCorrectSentencesKeepParticleAndNumeralSpacing]' started.
+Test Case '-[JenaNoteKitTests.KiwiProofreadingTests testCorrectSentencesKeepParticleAndNumeralSpacing]' passed (0.008 seconds).
+Test Case '-[JenaNoteKitTests.KiwiProofreadingTests testCorrectSentenceWithUnfamiliarNameHasNoTooltipSuggestion]' started.
+Test Case '-[JenaNoteKitTests.KiwiProofreadingTests testCorrectSentenceWithUnfamiliarNameHasNoTooltipSuggestion]' passed (0.002 seconds).
+Test Case '-[JenaNoteKitTests.KiwiProofreadingTests testDefaultProofreadingDoesNotWaitForWorkSummary]' started.
+Test Case '-[JenaNoteKitTests.KiwiProofreadingTests testDefaultProofreadingDoesNotWaitForWorkSummary]' passed (0.001 seconds).
+Test Case '-[JenaNoteKitTests.KiwiProofreadingTests testDictionarySuppressesRuleCorrectionWithoutHidingOtherErrors]' started.
+Test Case '-[JenaNoteKitTests.KiwiProofreadingTests testDictionarySuppressesRuleCorrectionWithoutHidingOtherErrors]' passed (0.002 seconds).
+Test Case '-[JenaNoteKitTests.KiwiProofreadingTests testMissingModelFailsWithoutAnyFallback]' started.
+Test Case '-[JenaNoteKitTests.KiwiProofreadingTests testMissingModelFailsWithoutAnyFallback]' passed (0.000 seconds).
+Test Case '-[JenaNoteKitTests.KiwiProofreadingTests testNameProtectionLeavesFollowingSentenceSpacingEditable]' started.
+Test Case '-[JenaNoteKitTests.KiwiProofreadingTests testNameProtectionLeavesFollowingSentenceSpacingEditable]' passed (0.000 seconds).
+Test Case '-[JenaNoteKitTests.KiwiProofreadingTests testNativeCorrectionsPreserveNamesAndLayout]' started.
+Test Case '-[JenaNoteKitTests.KiwiProofreadingTests testNativeCorrectionsPreserveNamesAndLayout]' passed (0.037 seconds).
+Test Case '-[JenaNoteKitTests.KiwiProofreadingTests testOrthographySpacingFollowsAuxiliaryAndParticleRules]' started.
+Test Case '-[JenaNoteKitTests.KiwiProofreadingTests testOrthographySpacingFollowsAuxiliaryAndParticleRules]' passed (0.000 seconds).
+Test Case '-[JenaNoteKitTests.KiwiProofreadingTests testOrthographySpacingKeepsParticlesAndNumeralsAttached]' started.
+Test Case '-[JenaNoteKitTests.KiwiProofreadingTests testOrthographySpacingKeepsParticlesAndNumeralsAttached]' passed (0.000 seconds).
+Test Case '-[JenaNoteKitTests.KiwiProofreadingTests testPermittedJoinedSpellingIsNotSplit]' started.
+Test Case '-[JenaNoteKitTests.KiwiProofreadingTests testPermittedJoinedSpellingIsNotSplit]' passed (0.017 seconds).
+Test Case '-[JenaNoteKitTests.KiwiProofreadingTests testRepeatedChecksReuseModelAndReportWarmLatency]' started.
+Test Case '-[JenaNoteKitTests.KiwiProofreadingTests testRepeatedChecksReuseModelAndReportWarmLatency]' passed (0.045 seconds).
+Test Case '-[JenaNoteKitTests.KiwiProofreadingTests testRequiredSpacingFollowsOrthographyRules]' started.
+Test Case '-[JenaNoteKitTests.KiwiProofreadingTests testRequiredSpacingFollowsOrthographyRules]' passed (0.010 seconds).
+Test Case '-[JenaNoteKitTests.KiwiProofreadingTests testRulesPreserveValidWordsAndDoNotReplaceNameSubstrings]' started.
+Test Case '-[JenaNoteKitTests.KiwiProofreadingTests testRulesPreserveValidWordsAndDoNotReplaceNameSubstrings]' passed (0.001 seconds).
+Test Case '-[JenaNoteKitTests.KiwiProofreadingTests testSpacingCannotRewriteCharactersOrSplitProtectedWords]' started.
+Test Case '-[JenaNoteKitTests.KiwiProofreadingTests testSpacingCannotRewriteCharactersOrSplitProtectedWords]' passed (0.000 seconds).
+Test Suite 'KiwiProofreadingTests' passed at 2026-11-28 20:05:32.329.
+	 Executed 18 tests, with 0 failures (0 unexpected) in 0.154 (0.156) seconds
+Test Suite 'LiveProofreadingTests' started at 2026-11-28 20:05:32.329.
+Test Case '-[JenaNoteKitTests.LiveProofreadingTests testAIModeFromPagedEditorShowsCorrectionPopover]' started.
+Test Case '-[JenaNoteKitTests.LiveProofreadingTests testAIModeFromPagedEditorShowsCorrectionPopover]' passed (1.975 seconds).
+Test Case '-[JenaNoteKitTests.LiveProofreadingTests testAIModeFromScrollingEditorShowsCorrectionPopover]' started.
+Test Case '-[JenaNoteKitTests.LiveProofreadingTests testAIModeFromScrollingEditorShowsCorrectionPopover]' passed (1.932 seconds).
+Test Case '-[JenaNoteKitTests.LiveProofreadingTests testAnnotationsDoNotChangeStorageOrUndoAndClearAfterCorrection]' started.
+Test Case '-[JenaNoteKitTests.LiveProofreadingTests testAnnotationsDoNotChangeStorageOrUndoAndClearAfterCorrection]' passed (0.047 seconds).
+Test Case '-[JenaNoteKitTests.LiveProofreadingTests testChunksRespectNativeLimitsAndUnicodeBoundaries]' started.
+Test Case '-[JenaNoteKitTests.LiveProofreadingTests testChunksRespectNativeLimitsAndUnicodeBoundaries]' passed (0.009 seconds).
+Test Case '-[JenaNoteKitTests.LiveProofreadingTests testLateResultsCannotAnnotateChangedText]' started.
+Test Case '-[JenaNoteKitTests.LiveProofreadingTests testLateResultsCannotAnnotateChangedText]' passed (0.044 seconds).
+Test Case '-[JenaNoteKitTests.LiveProofreadingTests testMarkedTextDefersCheckingUntilCompositionEnds]' started.
+Test Case '-[JenaNoteKitTests.LiveProofreadingTests testMarkedTextDefersCheckingUntilCompositionEnds]' passed (0.144 seconds).
+Test Case '-[JenaNoteKitTests.LiveProofreadingTests testOnlyChangedSourceCharactersAreMarked]' started.
+Test Case '-[JenaNoteKitTests.LiveProofreadingTests testOnlyChangedSourceCharactersAreMarked]' passed (0.000 seconds).
+Test Case '-[JenaNoteKitTests.LiveProofreadingTests testPagedEditorAutomaticallyChecksWithoutSelection]' started.
+Test Case '-[JenaNoteKitTests.LiveProofreadingTests testPagedEditorAutomaticallyChecksWithoutSelection]' passed (1.179 seconds).
+Test Case '-[JenaNoteKitTests.LiveProofreadingTests testScrollingEditorAutomaticallyChecksWithoutSelection]' started.
+Test Case '-[JenaNoteKitTests.LiveProofreadingTests testScrollingEditorAutomaticallyChecksWithoutSelection]' passed (1.150 seconds).
+Test Suite 'LiveProofreadingTests' passed at 2026-11-28 20:05:38.811.
+	 Executed 9 tests, with 0 failures (0 unexpected) in 6.481 (6.482) seconds
+Test Suite 'MarkdownSourceTests' started at 2026-11-28 20:05:38.811.
+Test Case '-[JenaNoteKitTests.MarkdownSourceTests testCodeFormattingRemainsMonospacedAfterDisplayStylingAndRoundTrip]' started.
+Test Case '-[JenaNoteKitTests.MarkdownSourceTests testCodeFormattingRemainsMonospacedAfterDisplayStylingAndRoundTrip]' passed (0.003 seconds).
+Test Case '-[JenaNoteKitTests.MarkdownSourceTests testSourceFollowsUnifiedEditsUndoAndClosesWithDocumentWindow]' started.
+Test Case '-[JenaNoteKitTests.MarkdownSourceTests testSourceFollowsUnifiedEditsUndoAndClosesWithDocumentWindow]' passed (0.752 seconds).
+Test Case '-[JenaNoteKitTests.MarkdownSourceTests testSourceReplacesTheDocumentPaneAndRestoresBothLayouts]' started.
+Test Case '-[JenaNoteKitTests.MarkdownSourceTests testSourceReplacesTheDocumentPaneAndRestoresBothLayouts]' passed (0.213 seconds).
+Test Case '-[JenaNoteKitTests.MarkdownSourceTests testSourceShowsCurrentSaveRepresentationWithoutEditingDocument]' started.
+Test Case '-[JenaNoteKitTests.MarkdownSourceTests testSourceShowsCurrentSaveRepresentationWithoutEditingDocument]' passed (0.012 seconds).
+Test Case '-[JenaNoteKitTests.MarkdownSourceTests testSourceTracksDocumentSwitchAndAIUsesDocumentCoordinates]' started.
+Test Case '-[JenaNoteKitTests.MarkdownSourceTests testSourceTracksDocumentSwitchAndAIUsesDocumentCoordinates]' passed (0.163 seconds).
+Test Case '-[JenaNoteKitTests.MarkdownSourceTests testToolbarSeparatesSourceAndInlineCodeAndRequiresSelection]' started.
+Test Case '-[JenaNoteKitTests.MarkdownSourceTests testToolbarSeparatesSourceAndInlineCodeAndRequiresSelection]' passed (0.003 seconds).
+Test Suite 'MarkdownSourceTests' passed at 2026-11-28 20:05:39.958.
+	 Executed 6 tests, with 0 failures (0 unexpected) in 1.146 (1.147) seconds
+Test Suite 'OrthographyRegulationTests' started at 2026-11-28 20:05:39.958.
+Test Case '-[JenaNoteKitTests.OrthographyRegulationTests testDictionaryWordsAreRecognizedInConjugatedForms]' started.
+Test Case '-[JenaNoteKitTests.OrthographyRegulationTests testDictionaryWordsAreRecognizedInConjugatedForms]' passed (0.001 seconds).
+Test Case '-[JenaNoteKitTests.OrthographyRegulationTests testEndingAndInitialSoundEdits]' started.
+Test Case '-[JenaNoteKitTests.OrthographyRegulationTests testEndingAndInitialSoundEdits]' passed (0.000 seconds).
+Test Case '-[JenaNoteKitTests.OrthographyRegulationTests testEverydaySentencesAreLeftAlone]' started.
+Test Case '-[JenaNoteKitTests.OrthographyRegulationTests testEverydaySentencesAreLeftAlone]' passed (0.117 seconds).
+Test Case '-[JenaNoteKitTests.OrthographyRegulationTests testHaeseolExamples]' started.
+Test Case '-[JenaNoteKitTests.OrthographyRegulationTests testHaeseolExamples]' passed (1.100 seconds).
+Test Case '-[JenaNoteKitTests.OrthographyRegulationTests testHangeulMatchumbeopExamples]' started.
+Test Case '-[JenaNoteKitTests.OrthographyRegulationTests testHangeulMatchumbeopExamples]' passed (0.833 seconds).
+Test Case '-[JenaNoteKitTests.OrthographyRegulationTests testLoanwordEditsFollowTheTranscriptionPrinciples]' started.
+Test Case '-[JenaNoteKitTests.OrthographyRegulationTests testLoanwordEditsFollowTheTranscriptionPrinciples]' passed (0.000 seconds).
+Test Case '-[JenaNoteKitTests.OrthographyRegulationTests testMunjangBuhoExamples]' started.
+Test Case '-[JenaNoteKitTests.OrthographyRegulationTests testMunjangBuhoExamples]' passed (0.131 seconds).
+Test Case '-[JenaNoteKitTests.OrthographyRegulationTests testOeraeeoPyogibeopExamples]' started.
+Test Case '-[JenaNoteKitTests.OrthographyRegulationTests testOeraeeoPyogibeopExamples]' passed (0.652 seconds).
+Test Case '-[JenaNoteKitTests.OrthographyRegulationTests testParticleFollowsTheCorrectedWord]' started.
+Test Case '-[JenaNoteKitTests.OrthographyRegulationTests testParticleFollowsTheCorrectedWord]' passed (0.010 seconds).
+Test Case '-[JenaNoteKitTests.OrthographyRegulationTests testPunctuationKeepsTheWritersSpacing]' started.
+Test Case '-[JenaNoteKitTests.OrthographyRegulationTests testPunctuationKeepsTheWritersSpacing]' passed (0.000 seconds).
+Test Case '-[JenaNoteKitTests.OrthographyRegulationTests testPyojuneoGyujeongExamples]' started.
+Test Case '-[JenaNoteKitTests.OrthographyRegulationTests testPyojuneoGyujeongExamples]' passed (0.376 seconds).
+Test Case '-[JenaNoteKitTests.OrthographyRegulationTests testRegulationDictionariesLoadAndListCorrections]' started.
+Test Case '-[JenaNoteKitTests.OrthographyRegulationTests testRegulationDictionariesLoadAndListCorrections]' passed (0.006 seconds).
+Test Case '-[JenaNoteKitTests.OrthographyRegulationTests testRomajaPyogibeopExamples]' started.
+Test Case '-[JenaNoteKitTests.OrthographyRegulationTests testRomajaPyogibeopExamples]' passed (0.034 seconds).
+Test Case '-[JenaNoteKitTests.OrthographyRegulationTests testSpacedPiecesJoinOnlyWhenTheSpacedFormCannotStand]' started.
+Test Case '-[JenaNoteKitTests.OrthographyRegulationTests testSpacedPiecesJoinOnlyWhenTheSpacedFormCannotStand]' passed (0.000 seconds).
+Test Case '-[JenaNoteKitTests.OrthographyRegulationTests testSpacingLimitsAcceptOnlyRequiredSpaces]' started.
+Test Case '-[JenaNoteKitTests.OrthographyRegulationTests testSpacingLimitsAcceptOnlyRequiredSpaces]' passed (0.001 seconds).
+Test Case '-[JenaNoteKitTests.OrthographyRegulationTests testStandardDictionaryExamplesAreLeftAlone]' started.
+Test Case '-[JenaNoteKitTests.OrthographyRegulationTests testStandardDictionaryExamplesAreLeftAlone]' passed (7.396 seconds).
+Test Case '-[JenaNoteKitTests.OrthographyRegulationTests testStandardDictionaryFindsSortedLines]' started.
+Test Case '-[JenaNoteKitTests.OrthographyRegulationTests testStandardDictionaryFindsSortedLines]' passed (0.000 seconds).
+Test Case '-[JenaNoteKitTests.OrthographyRegulationTests testStandardDictionaryRedirects]' started.
+Test Case '-[JenaNoteKitTests.OrthographyRegulationTests testStandardDictionaryRedirects]' passed (0.271 seconds).
+Test Case '-[JenaNoteKitTests.OrthographyRegulationTests testWronglySpacedWordsAreJoinedAndRightOnesKept]' started.
+Test Case '-[JenaNoteKitTests.OrthographyRegulationTests testWronglySpacedWordsAreJoinedAndRightOnesKept]' passed (0.101 seconds).
+Test Suite 'OrthographyRegulationTests' passed at 2026-11-28 20:05:50.990.
+	 Executed 19 tests, with 0 failures (0 unexpected) in 11.031 (11.032) seconds
+Test Suite 'PageRulerTests' started at 2026-11-28 20:05:50.990.
+Test Case '-[JenaNoteKitTests.PageRulerTests testClampKeepsMinimumTextWidthAndYieldsRightFirst]' started.
+Test Case '-[JenaNoteKitTests.PageRulerTests testClampKeepsMinimumTextWidthAndYieldsRightFirst]' passed (0.002 seconds).
+Test Case '-[JenaNoteKitTests.PageRulerTests testDraggingOutwardGrowsThePageUpToTheLimit]' started.
+Test Case '-[JenaNoteKitTests.PageRulerTests testDraggingOutwardGrowsThePageUpToTheLimit]' passed (0.002 seconds).
+Test Case '-[JenaNoteKitTests.PageRulerTests testDragSnapsCommitsOnceAndStopsAtOppositeMargin]' started.
+Test Case '-[JenaNoteKitTests.PageRulerTests testDragSnapsCommitsOnceAndStopsAtOppositeMargin]' passed (0.002 seconds).
+Test Case '-[JenaNoteKitTests.PageRulerTests testFixedPaperScrollLayoutKeepsWidthAndAsymmetricMargins]' started.
+Test Case '-[JenaNoteKitTests.PageRulerTests testFixedPaperScrollLayoutKeepsWidthAndAsymmetricMargins]' passed (0.040 seconds).
+Test Case '-[JenaNoteKitTests.PageRulerTests testGrowingPageInReaderRepaginatesWiderAndDoubleClickResets]' started.
+Test Case '-[JenaNoteKitTests.PageRulerTests testGrowingPageInReaderRepaginatesWiderAndDoubleClickResets]' passed (0.221 seconds).
+Test Case '-[JenaNoteKitTests.PageRulerTests testNarrowerPageTrimsStoredMarginsOnTheRuler]' started.
+Test Case '-[JenaNoteKitTests.PageRulerTests testNarrowerPageTrimsStoredMarginsOnTheRuler]' passed (0.002 seconds).
+Test Case '-[JenaNoteKitTests.PageRulerTests testPagedPaperRetainsPhysicalSizeInSmallWindow]' started.
+Test Case '-[JenaNoteKitTests.PageRulerTests testPagedPaperRetainsPhysicalSizeInSmallWindow]' passed (0.061 seconds).
+Test Case '-[JenaNoteKitTests.PageRulerTests testPaperDimensionsAndFixedMarginsDoNotResizePaper]' started.
+Test Case '-[JenaNoteKitTests.PageRulerTests testPaperDimensionsAndFixedMarginsDoNotResizePaper]' passed (0.003 seconds).
+Test Case '-[JenaNoteKitTests.PageRulerTests testPaperSizeSetsTheWidthAndPageHeightFollowsTheWindow]' started.
+Test Case '-[JenaNoteKitTests.PageRulerTests testPaperSizeSetsTheWidthAndPageHeightFollowsTheWindow]' passed (0.216 seconds).
+Test Case '-[JenaNoteKitTests.PageRulerTests testScrollEditorShowsFixedRulerAndMarginsNarrowTheColumn]' started.
+Test Case '-[JenaNoteKitTests.PageRulerTests testScrollEditorShowsFixedRulerAndMarginsNarrowTheColumn]' passed (0.021 seconds).
+Test Case '-[JenaNoteKitTests.PageRulerTests testSinglePageHasOneRulerAndTextSitsInsideMargins]' started.
+Test Case '-[JenaNoteKitTests.PageRulerTests testSinglePageHasOneRulerAndTextSitsInsideMargins]' passed (0.105 seconds).
+Test Case '-[JenaNoteKitTests.PageRulerTests testSnapRoundsToQuarterCentimeterAndNeverNegative]' started.
+Test Case '-[JenaNoteKitTests.PageRulerTests testSnapRoundsToQuarterCentimeterAndNeverNegative]' passed (0.002 seconds).
+Test Case '-[JenaNoteKitTests.PageRulerTests testSpreadHasRulerPerPageAndTheyMoveTogether]' started.
+Test Case '-[JenaNoteKitTests.PageRulerTests testSpreadHasRulerPerPageAndTheyMoveTogether]' passed (0.214 seconds).
+Test Case '-[JenaNoteKitTests.PageRulerTests testStoredMarginsApplyToFreshReaderAndSurviveMobileWidth]' started.
+Test Case '-[JenaNoteKitTests.PageRulerTests testStoredMarginsApplyToFreshReaderAndSurviveMobileWidth]' passed (0.084 seconds).
+Test Suite 'PageRulerTests' passed at 2026-11-28 20:05:51.967.
+	 Executed 14 tests, with 0 failures (0 unexpected) in 0.976 (0.977) seconds
+Test Suite 'PagedFindTests' started at 2026-11-28 20:05:51.968.
+Test Case '-[JenaNoteKitTests.PagedFindTests testAllMatchesStayHighlightedAcrossPagesUntilTheSearchEnds]' started.
+Test Case '-[JenaNoteKitTests.PagedFindTests testAllMatchesStayHighlightedAcrossPagesUntilTheSearchEnds]' passed (0.266 seconds).
+Test Case '-[JenaNoteKitTests.PagedFindTests testCommandFFocusesTheHeaderFieldAndFindingKeepsThatFocus]' started.
+Test Case '-[JenaNoteKitTests.PagedFindTests testCommandFFocusesTheHeaderFieldAndFindingKeepsThatFocus]' passed (0.266 seconds).
+Test Case '-[JenaNoteKitTests.PagedFindTests testEditingRefreshesMatchesWithoutMovingTheView]' started.
+Test Case '-[JenaNoteKitTests.PagedFindTests testEditingRefreshesMatchesWithoutMovingTheView]' passed (0.476 seconds).
+Test Case '-[JenaNoteKitTests.PagedFindTests testFindingIsCaseInsensitiveAndFindsNothingForEmptyQuery]' started.
+Test Case '-[JenaNoteKitTests.PagedFindTests testFindingIsCaseInsensitiveAndFindsNothingForEmptyQuery]' passed (0.001 seconds).
+Test Case '-[JenaNoteKitTests.PagedFindTests testFindingRevealsMatchesOnLaterPagesAndWraps]' started.
+Test Case '-[JenaNoteKitTests.PagedFindTests testFindingRevealsMatchesOnLaterPagesAndWraps]' passed (0.298 seconds).
+Test Case '-[JenaNoteKitTests.PagedFindTests testHeaderStartsWithTheFindFieldAndHasNoFindButton]' started.
+Test Case '-[JenaNoteKitTests.PagedFindTests testHeaderStartsWithTheFindFieldAndHasNoFindButton]' passed (0.275 seconds).
+Test Case '-[JenaNoteKitTests.PagedFindTests testMatchStartingAtTheNextPageBoundaryTurnsThePage]' started.
+Test Case '-[JenaNoteKitTests.PagedFindTests testMatchStartingAtTheNextPageBoundaryTurnsThePage]' passed (0.263 seconds).
+Test Case '-[JenaNoteKitTests.PagedFindTests testReplaceAllIsOneUndoInThePagedLayout]' started.
+Test Case '-[JenaNoteKitTests.PagedFindTests testReplaceAllIsOneUndoInThePagedLayout]' passed (0.969 seconds).
+Test Case '-[JenaNoteKitTests.PagedFindTests testReplaceFieldTakesFocusEnterReplacesAndUndoReachesTheDocument]' started.
+/Volumes/Backup/Project/jena/source/jena-note/Sources/JenaNoteKit/toolbar/ReaderToolbar.swift:178: warning: -[JenaNoteKitTests.PagedFindTests testReplaceFieldTakesFocusEnterReplacesAndUndoReachesTheDocument] : Conflicting constraints detected: <private>.
+
+Will attempt to recover by breaking <private>.
+Test Case '-[JenaNoteKitTests.PagedFindTests testReplaceFieldTakesFocusEnterReplacesAndUndoReachesTheDocument]' passed (5.339 seconds).
+Test Case '-[JenaNoteKitTests.PagedFindTests testReplaceKeepsFormattingInBothLayouts]' started.
+Test Case '-[JenaNoteKitTests.PagedFindTests testReplaceKeepsFormattingInBothLayouts]' passed (0.358 seconds).
+Test Case '-[JenaNoteKitTests.PagedFindTests testReplacePanelOpensBelowTheFieldAndClosesWithFind]' started.
+/Volumes/Backup/Project/jena/source/jena-note/Sources/JenaNoteKit/toolbar/ReaderToolbar.swift:178: warning: -[JenaNoteKitTests.PagedFindTests testReplacePanelOpensBelowTheFieldAndClosesWithFind] : Conflicting constraints detected: <private>.
+
+Will attempt to recover by breaking <private>.
+Test Case '-[JenaNoteKitTests.PagedFindTests testReplacePanelOpensBelowTheFieldAndClosesWithFind]' passed (0.267 seconds).
+Test Case '-[JenaNoteKitTests.PagedFindTests testReplacingAdvancesAndUndoRestoresInThePagedLayout]' started.
+Test Case '-[JenaNoteKitTests.PagedFindTests testReplacingAdvancesAndUndoRestoresInThePagedLayout]' passed (0.288 seconds).
+Test Case '-[JenaNoteKitTests.PagedFindTests testReplacingKeepsThePageOfTheNextMatch]' started.
+Test Case '-[JenaNoteKitTests.PagedFindTests testReplacingKeepsThePageOfTheNextMatch]' passed (0.375 seconds).
+Test Case '-[JenaNoteKitTests.PagedFindTests testScrollLayoutRulerMovesBelowTheReplaceBar]' started.
+Test Case '-[JenaNoteKitTests.PagedFindTests testScrollLayoutRulerMovesBelowTheReplaceBar]' passed (0.632 seconds).
+Test Case '-[JenaNoteKitTests.PagedFindTests testSearchFollowsTheViewAndClearsTheOldHighlights]' started.
+Test Case '-[JenaNoteKitTests.PagedFindTests testSearchFollowsTheViewAndClearsTheOldHighlights]' passed (0.351 seconds).
+Test Case '-[JenaNoteKitTests.PagedFindTests testSourceViewIsNotReplaced]' started.
+Test Case '-[JenaNoteKitTests.PagedFindTests testSourceViewIsNotReplaced]' passed (0.321 seconds).
+Test Suite 'PagedFindTests' passed at 2026-11-28 20:06:02.715.
+	 Executed 16 tests, with 0 failures (0 unexpected) in 10.746 (10.748) seconds
+Test Suite 'PersonalDictionaryTests' started at 2026-11-28 20:06:02.715.
+Test Case '-[JenaNoteKitTests.PersonalDictionaryTests testBulkDeletionPersistsOnceAndPreservesUncheckedWords]' started.
+Test Case '-[JenaNoteKitTests.PersonalDictionaryTests testBulkDeletionPersistsOnceAndPreservesUncheckedWords]' passed (0.004 seconds).
+Test Case '-[JenaNoteKitTests.PersonalDictionaryTests testChangingDocumentWorkRefiltersWithoutNativeRerun]' started.
+Test Case '-[JenaNoteKitTests.PersonalDictionaryTests testChangingDocumentWorkRefiltersWithoutNativeRerun]' passed (0.082 seconds).
+Test Case '-[JenaNoteKitTests.PersonalDictionaryTests testCorruptDictionaryAndWriteFailurePreserveOriginalState]' started.
+Test Case '-[JenaNoteKitTests.PersonalDictionaryTests testCorruptDictionaryAndWriteFailurePreserveOriginalState]' passed (0.001 seconds).
+Test Case '-[JenaNoteKitTests.PersonalDictionaryTests testDeletionFailureKeepsWordsAndFileIntact]' started.
+Test Case '-[JenaNoteKitTests.PersonalDictionaryTests testDeletionFailureKeepsWordsAndFileIntact]' passed (0.001 seconds).
+Test Case '-[JenaNoteKitTests.PersonalDictionaryTests testDictionaryChangeRefiltersCachedKiwiResultImmediately]' started.
+Test Case '-[JenaNoteKitTests.PersonalDictionaryTests testDictionaryChangeRefiltersCachedKiwiResultImmediately]' passed (0.092 seconds).
+Test Case '-[JenaNoteKitTests.PersonalDictionaryTests testDictionaryFormDefaultsToCurrentWorkAndPersistsOnlyAfterSave]' started.
+Test Case '-[JenaNoteKitTests.PersonalDictionaryTests testDictionaryFormDefaultsToCurrentWorkAndPersistsOnlyAfterSave]' passed (0.143 seconds).
+Test Case '-[JenaNoteKitTests.PersonalDictionaryTests testExceptionsOnlySuppressTheirEditsAndRespectWordBoundaries]' started.
+Test Case '-[JenaNoteKitTests.PersonalDictionaryTests testExceptionsOnlySuppressTheirEditsAndRespectWordBoundaries]' passed (0.000 seconds).
+Test Case '-[JenaNoteKitTests.PersonalDictionaryTests testMovingWorkFolderKeepsBookmarkIdentity]' started.
+Test Case '-[JenaNoteKitTests.PersonalDictionaryTests testMovingWorkFolderKeepsBookmarkIdentity]' passed (0.002 seconds).
+Test Case '-[JenaNoteKitTests.PersonalDictionaryTests testPagedPopoverAppliesOnlyItsCandidateWithUndo]' started.
+Test Case '-[JenaNoteKitTests.PersonalDictionaryTests testPagedPopoverAppliesOnlyItsCandidateWithUndo]' passed (0.867 seconds).
+Test Case '-[JenaNoteKitTests.PersonalDictionaryTests testPopoverShowsFromFocusAndAppliesOnlyItsCandidateWithUndo]' started.
+Test Case '-[JenaNoteKitTests.PersonalDictionaryTests testPopoverShowsFromFocusAndAppliesOnlyItsCandidateWithUndo]' passed (0.876 seconds).
+Test Case '-[JenaNoteKitTests.PersonalDictionaryTests testReaddingDisabledGlobalTermDoesNotSilentlyEnableItEverywhere]' started.
+Test Case '-[JenaNoteKitTests.PersonalDictionaryTests testReaddingDisabledGlobalTermDoesNotSilentlyEnableItEverywhere]' passed (0.003 seconds).
+Test Case '-[JenaNoteKitTests.PersonalDictionaryTests testScopesIsolateSameNamedWorksAndSupportExplicitSharingAndPersistence]' started.
+Test Case '-[JenaNoteKitTests.PersonalDictionaryTests testScopesIsolateSameNamedWorksAndSupportExplicitSharingAndPersistence]' passed (0.004 seconds).
+Test Case '-[JenaNoteKitTests.PersonalDictionaryTests testSelectionSheetUsesSameDictionaryAndUpdatesAfterRegistration]' started.
+Test Case '-[JenaNoteKitTests.PersonalDictionaryTests testSelectionSheetUsesSameDictionaryAndUpdatesAfterRegistration]' passed (0.614 seconds).
+Test Case '-[JenaNoteKitTests.PersonalDictionaryTests testSuggestionsApplyOneWordWithoutChangingOtherCorrectionsOrEmoji]' started.
+Test Case '-[JenaNoteKitTests.PersonalDictionaryTests testSuggestionsApplyOneWordWithoutChangingOtherCorrectionsOrEmoji]' passed (0.001 seconds).
+Test Suite 'PersonalDictionaryTests' passed at 2026-11-28 20:06:05.406.
+	 Executed 14 tests, with 0 failures (0 unexpected) in 2.689 (2.691) seconds
+Test Suite 'PunctuationTests' started at 2026-11-28 20:06:05.406.
+Test Case '-[JenaNoteKitTests.PunctuationTests testAllTranslationsExist]' started.
+Test Case '-[JenaNoteKitTests.PunctuationTests testAllTranslationsExist]' passed (0.052 seconds).
+Test Case '-[JenaNoteKitTests.PunctuationTests testChangeIsReported]' started.
+Test Case '-[JenaNoteKitTests.PunctuationTests testChangeIsReported]' passed (0.014 seconds).
+Test Case '-[JenaNoteKitTests.PunctuationTests testCompositionIsCommittedBeforeTheMark]' started.
+Test Case '-[JenaNoteKitTests.PunctuationTests testCompositionIsCommittedBeforeTheMark]' passed (0.012 seconds).
+Test Case '-[JenaNoteKitTests.PunctuationTests testCustomSequence]' started.
+Test Case '-[JenaNoteKitTests.PunctuationTests testCustomSequence]' passed (0.015 seconds).
+Test Case '-[JenaNoteKitTests.PunctuationTests testDefaultsAndPersistence]' started.
+Test Case '-[JenaNoteKitTests.PunctuationTests testDefaultsAndPersistence]' passed (0.010 seconds).
+Test Case '-[JenaNoteKitTests.PunctuationTests testDoubleShiftEventsToggleTheChosenMark]' started.
+Test Case '-[JenaNoteKitTests.PunctuationTests testDoubleShiftEventsToggleTheChosenMark]' passed (0.010 seconds).
+Test Case '-[JenaNoteKitTests.PunctuationTests testDoubleShiftFiresOnSecondPress]' started.
+Test Case '-[JenaNoteKitTests.PunctuationTests testDoubleShiftFiresOnSecondPress]' passed (0.020 seconds).
+Test Case '-[JenaNoteKitTests.PunctuationTests testEmptyClosingMarkJustTurnsOff]' started.
+Test Case '-[JenaNoteKitTests.PunctuationTests testEmptyClosingMarkJustTurnsOff]' passed (0.010 seconds).
+Test Case '-[JenaNoteKitTests.PunctuationTests testIndentedDialogueSurvivesSavingAndOpening]' started.
+Test Case '-[JenaNoteKitTests.PunctuationTests testIndentedDialogueSurvivesSavingAndOpening]' passed (0.013 seconds).
+Test Case '-[JenaNoteKitTests.PunctuationTests testKeyBetweenShiftsCancels]' started.
+Test Case '-[JenaNoteKitTests.PunctuationTests testKeyBetweenShiftsCancels]' passed (0.015 seconds).
+Test Case '-[JenaNoteKitTests.PunctuationTests testLeadingSpacesComeBeforeTheOpeningMarkOnly]' started.
+Test Case '-[JenaNoteKitTests.PunctuationTests testLeadingSpacesComeBeforeTheOpeningMarkOnly]' passed (0.010 seconds).
+Test Case '-[JenaNoteKitTests.PunctuationTests testMarksNestIndependently]' started.
+Test Case '-[JenaNoteKitTests.PunctuationTests testMarksNestIndependently]' passed (0.012 seconds).
+Test Case '-[JenaNoteKitTests.PunctuationTests testOneCharacterSequenceIsIgnored]' started.
+Test Case '-[JenaNoteKitTests.PunctuationTests testOneCharacterSequenceIsIgnored]' passed (0.011 seconds).
+Test Case '-[JenaNoteKitTests.PunctuationTests testPastedTextDoesNotTrigger]' started.
+Test Case '-[JenaNoteKitTests.PunctuationTests testPastedTextDoesNotTrigger]' passed (0.009 seconds).
+Test Case '-[JenaNoteKitTests.PunctuationTests testResetTurnsOffWithoutClosing]' started.
+Test Case '-[JenaNoteKitTests.PunctuationTests testResetTurnsOffWithoutClosing]' passed (0.009 seconds).
+Test Case '-[JenaNoteKitTests.PunctuationTests testReturnClosesInnerMarkFirstWhenEnabled]' started.
+Test Case '-[JenaNoteKitTests.PunctuationTests testReturnClosesInnerMarkFirstWhenEnabled]' passed (0.011 seconds).
+Test Case '-[JenaNoteKitTests.PunctuationTests testReturnKeepsMarkOpenByDefault]' started.
+Test Case '-[JenaNoteKitTests.PunctuationTests testReturnKeepsMarkOpenByDefault]' passed (0.010 seconds).
+Test Case '-[JenaNoteKitTests.PunctuationTests testSelectionIsWrappedWithoutTurningOn]' started.
+Test Case '-[JenaNoteKitTests.PunctuationTests testSelectionIsWrappedWithoutTurningOn]' passed (0.010 seconds).
+Test Case '-[JenaNoteKitTests.PunctuationTests testSequenceDoesNotFireInsideCode]' started.
+Test Case '-[JenaNoteKitTests.PunctuationTests testSequenceDoesNotFireInsideCode]' passed (0.009 seconds).
+Test Case '-[JenaNoteKitTests.PunctuationTests testSequenceIsOffByDefault]' started.
+Test Case '-[JenaNoteKitTests.PunctuationTests testSequenceIsOffByDefault]' passed (0.010 seconds).
+Test Case '-[JenaNoteKitTests.PunctuationTests testSequenceReplacesItselfAndToggles]' started.
+Test Case '-[JenaNoteKitTests.PunctuationTests testSequenceReplacesItselfAndToggles]' passed (0.011 seconds).
+Test Case '-[JenaNoteKitTests.PunctuationTests testSlowOrHeldShiftDoesNotFire]' started.
+Test Case '-[JenaNoteKitTests.PunctuationTests testSlowOrHeldShiftDoesNotFire]' passed (0.009 seconds).
+Test Case '-[JenaNoteKitTests.PunctuationTests testTurningOffClosesAtTheCaret]' started.
+Test Case '-[JenaNoteKitTests.PunctuationTests testTurningOffClosesAtTheCaret]' passed (0.013 seconds).
+Test Case '-[JenaNoteKitTests.PunctuationTests testTurningOnInsertsOnlyTheOpeningMark]' started.
+Test Case '-[JenaNoteKitTests.PunctuationTests testTurningOnInsertsOnlyTheOpeningMark]' passed (0.009 seconds).
+Test Case '-[JenaNoteKitTests.PunctuationTests testUndoRemovesTheMarkSeparatelyFromTyping]' started.
+Test Case '-[JenaNoteKitTests.PunctuationTests testUndoRemovesTheMarkSeparatelyFromTyping]' passed (0.010 seconds).
+Test Suite 'PunctuationTests' passed at 2026-11-28 20:06:05.731.
+	 Executed 25 tests, with 0 failures (0 unexpected) in 0.322 (0.324) seconds
+Test Suite 'PunctuationWindowTests' started at 2026-11-28 20:06:05.731.
+Test Case '-[JenaNoteKitTests.PunctuationWindowTests testCaptureScreens]' started.
+/Volumes/Backup/Project/jena/source/jena-note/Tests/JenaNoteKitTests/PunctuationWindowTests.swift:187: -[JenaNoteKitTests.PunctuationWindowTests testCaptureScreens] : Test skipped - 캡처 시에만
+Test Case '-[JenaNoteKitTests.PunctuationWindowTests testCaptureScreens]' skipped (0.000 seconds).
+Test Case '-[JenaNoteKitTests.PunctuationWindowTests testHeaderClickTogglesWithoutTouchingOtherMarks]' started.
+Test Case '-[JenaNoteKitTests.PunctuationWindowTests testHeaderClickTogglesWithoutTouchingOtherMarks]' passed (0.185 seconds).
+Test Case '-[JenaNoteKitTests.PunctuationWindowTests testMenuHasShortcuts]' started.
+Test Case '-[JenaNoteKitTests.PunctuationWindowTests testMenuHasShortcuts]' passed (0.001 seconds).
+Test Case '-[JenaNoteKitTests.PunctuationWindowTests testMenuReflectsStateAndSourceViewDisablesIt]' started.
+Test Case '-[JenaNoteKitTests.PunctuationWindowTests testMenuReflectsStateAndSourceViewDisablesIt]' passed (0.162 seconds).
+Test Case '-[JenaNoteKitTests.PunctuationWindowTests testPagedModeReachesTheDocumentAndSequenceWorks]' started.
+Test Case '-[JenaNoteKitTests.PunctuationWindowTests testPagedModeReachesTheDocumentAndSequenceWorks]' passed (0.261 seconds).
+Test Case '-[JenaNoteKitTests.PunctuationWindowTests testPagedReturnClosesWhenEnabled]' started.
+Test Case '-[JenaNoteKitTests.PunctuationWindowTests testPagedReturnClosesWhenEnabled]' passed (0.208 seconds).
+Test Case '-[JenaNoteKitTests.PunctuationWindowTests testPagedUndoRemovesTheMark]' started.
+Test Case '-[JenaNoteKitTests.PunctuationWindowTests testPagedUndoRemovesTheMark]' passed (0.202 seconds).
+Test Case '-[JenaNoteKitTests.PunctuationWindowTests testScrollModeReachesTheDocumentAndHeader]' started.
+Test Case '-[JenaNoteKitTests.PunctuationWindowTests testScrollModeReachesTheDocumentAndHeader]' passed (0.146 seconds).
+Test Case '-[JenaNoteKitTests.PunctuationWindowTests testShortcutDoesNotStealInputFromAnotherTextField]' started.
+Test Case '-[JenaNoteKitTests.PunctuationWindowTests testShortcutDoesNotStealInputFromAnotherTextField]' passed (0.149 seconds).
+Test Suite 'PunctuationWindowTests' passed at 2026-11-28 20:06:07.046.
+	 Executed 9 tests, with 1 test skipped and 0 failures (0 unexpected) in 1.314 (1.315) seconds
+Test Suite 'ReaderLayoutRoundTripTests' started at 2026-11-28 20:06:07.046.
+Test Case '-[JenaNoteKitTests.ReaderLayoutRoundTripTests testAvailableFontsAlwaysIncludeAutoAndSans]' started.
+Test Case '-[JenaNoteKitTests.ReaderLayoutRoundTripTests testAvailableFontsAlwaysIncludeAutoAndSans]' passed (0.001 seconds).
+Test Case '-[JenaNoteKitTests.ReaderLayoutRoundTripTests testBoldWeightDoesNotAddMarkupToPlainBody]' started.
+Test Case '-[JenaNoteKitTests.ReaderLayoutRoundTripTests testBoldWeightDoesNotAddMarkupToPlainBody]' passed (0.002 seconds).
+Test Case '-[JenaNoteKitTests.ReaderLayoutRoundTripTests testBoldWeightDoesNotLeakIntoSerializationWhileStyled]' started.
+Test Case '-[JenaNoteKitTests.ReaderLayoutRoundTripTests testBoldWeightDoesNotLeakIntoSerializationWhileStyled]' passed (0.001 seconds).
+Test Case '-[JenaNoteKitTests.ReaderLayoutRoundTripTests testBoldWeightKeepsUserBoldDistinct]' started.
+Test Case '-[JenaNoteKitTests.ReaderLayoutRoundTripTests testBoldWeightKeepsUserBoldDistinct]' passed (0.001 seconds).
+Test Case '-[JenaNoteKitTests.ReaderLayoutRoundTripTests testEveryAvailableFontResolvesToARealFont]' started.
+Test Case '-[JenaNoteKitTests.ReaderLayoutRoundTripTests testEveryAvailableFontResolvesToARealFont]' passed (0.005 seconds).
+Test Case '-[JenaNoteKitTests.ReaderLayoutRoundTripTests testMissingFontFallsBackInsteadOfCrashing]' started.
+Test Case '-[JenaNoteKitTests.ReaderLayoutRoundTripTests testMissingFontFallsBackInsteadOfCrashing]' passed (0.003 seconds).
+Test Case '-[JenaNoteKitTests.ReaderLayoutRoundTripTests testReaderFontKeepsBoldTraitForEveryFamily]' started.
+Test Case '-[JenaNoteKitTests.ReaderLayoutRoundTripTests testReaderFontKeepsBoldTraitForEveryFamily]' passed (0.000 seconds).
+Test Case '-[JenaNoteKitTests.ReaderLayoutRoundTripTests testReaderFontKeepsBothTraits]' started.
+Test Case '-[JenaNoteKitTests.ReaderLayoutRoundTripTests testReaderFontKeepsBothTraits]' passed (0.000 seconds).
+Test Case '-[JenaNoteKitTests.ReaderLayoutRoundTripTests testReaderFontKeepsItalicTraitForEveryFamily]' started.
+Test Case '-[JenaNoteKitTests.ReaderLayoutRoundTripTests testReaderFontKeepsItalicTraitForEveryFamily]' passed (0.000 seconds).
+Test Case '-[JenaNoteKitTests.ReaderLayoutRoundTripTests testReaderFontWithoutTraitsStaysInRequestedFamily]' started.
+Test Case '-[JenaNoteKitTests.ReaderLayoutRoundTripTests testReaderFontWithoutTraitsStaysInRequestedFamily]' passed (0.000 seconds).
+Test Case '-[JenaNoteKitTests.ReaderLayoutRoundTripTests testRestylingUsesOriginalFontNotAccumulated]' started.
+Test Case '-[JenaNoteKitTests.ReaderLayoutRoundTripTests testRestylingUsesOriginalFontNotAccumulated]' passed (0.003 seconds).
+Test Case '-[JenaNoteKitTests.ReaderLayoutRoundTripTests testRoundTripForEveryWeight]' started.
+Test Case '-[JenaNoteKitTests.ReaderLayoutRoundTripTests testRoundTripForEveryWeight]' passed (0.005 seconds).
+Test Case '-[JenaNoteKitTests.ReaderLayoutRoundTripTests testRoundTripPreservesMarkdown]' started.
+Test Case '-[JenaNoteKitTests.ReaderLayoutRoundTripTests testRoundTripPreservesMarkdown]' passed (0.002 seconds).
+Test Case '-[JenaNoteKitTests.ReaderLayoutRoundTripTests testRoundTripPreservesMarkdownForSansFont]' started.
+Test Case '-[JenaNoteKitTests.ReaderLayoutRoundTripTests testRoundTripPreservesMarkdownForSansFont]' passed (0.001 seconds).
+Test Case '-[JenaNoteKitTests.ReaderLayoutRoundTripTests testRoundTripRestoresOriginalFonts]' started.
+Test Case '-[JenaNoteKitTests.ReaderLayoutRoundTripTests testRoundTripRestoresOriginalFonts]' passed (0.002 seconds).
+Test Case '-[JenaNoteKitTests.ReaderLayoutRoundTripTests testStyledTextStillSerializesWithBoldIntact]' started.
+Test Case '-[JenaNoteKitTests.ReaderLayoutRoundTripTests testStyledTextStillSerializesWithBoldIntact]' passed (0.001 seconds).
+Test Case '-[JenaNoteKitTests.ReaderLayoutRoundTripTests testTypedTextUnderBoldWeightDoesNotBecomeMarkup]' started.
+Test Case '-[JenaNoteKitTests.ReaderLayoutRoundTripTests testTypedTextUnderBoldWeightDoesNotBecomeMarkup]' passed (0.000 seconds).
+Test Case '-[JenaNoteKitTests.ReaderLayoutRoundTripTests testUnstyledKeepsUserBoldForTextTypedWhileStyled]' started.
+Test Case '-[JenaNoteKitTests.ReaderLayoutRoundTripTests testUnstyledKeepsUserBoldForTextTypedWhileStyled]' passed (0.000 seconds).
+Test Case '-[JenaNoteKitTests.ReaderLayoutRoundTripTests testUnstyledRebuildsFontForTextTypedWhileStyled]' started.
+Test Case '-[JenaNoteKitTests.ReaderLayoutRoundTripTests testUnstyledRebuildsFontForTextTypedWhileStyled]' passed (0.000 seconds).
+Test Case '-[JenaNoteKitTests.ReaderLayoutRoundTripTests testUnstyledRebuildsHeadingFont]' started.
+Test Case '-[JenaNoteKitTests.ReaderLayoutRoundTripTests testUnstyledRebuildsHeadingFont]' passed (0.000 seconds).
+Test Case '-[JenaNoteKitTests.ReaderLayoutRoundTripTests testUnstyledRemovesBackupAttributes]' started.
+Test Case '-[JenaNoteKitTests.ReaderLayoutRoundTripTests testUnstyledRemovesBackupAttributes]' passed (0.001 seconds).
+Test Case '-[JenaNoteKitTests.ReaderLayoutRoundTripTests testUnstyledRemovesReaderBoldMarker]' started.
+Test Case '-[JenaNoteKitTests.ReaderLayoutRoundTripTests testUnstyledRemovesReaderBoldMarker]' passed (0.001 seconds).
+Test Suite 'ReaderLayoutRoundTripTests' passed at 2026-11-28 20:06:07.080.
+	 Executed 22 tests, with 0 failures (0 unexpected) in 0.032 (0.034) seconds
+Test Suite 'ReaderMetricsChunkingTests' started at 2026-11-28 20:06:07.080.
+Test Case '-[JenaNoteKitTests.ReaderMetricsChunkingTests testChunkedStylingMatchesStylingInOnePass]' started.
+Test Case '-[JenaNoteKitTests.ReaderMetricsChunkingTests testChunkedStylingMatchesStylingInOnePass]' passed (0.226 seconds).
+Test Case '-[JenaNoteKitTests.ReaderMetricsChunkingTests testChunkedUnstylingMatchesAndRestoresTheOriginal]' started.
+Test Case '-[JenaNoteKitTests.ReaderMetricsChunkingTests testChunkedUnstylingMatchesAndRestoresTheOriginal]' passed (0.288 seconds).
+Test Case '-[JenaNoteKitTests.ReaderMetricsChunkingTests testChunkingKeepsEveryCharacterWhenTheDocumentHasNoTrailingNewline]' started.
+Test Case '-[JenaNoteKitTests.ReaderMetricsChunkingTests testChunkingKeepsEveryCharacterWhenTheDocumentHasNoTrailingNewline]' passed (0.001 seconds).
+Test Suite 'ReaderMetricsChunkingTests' passed at 2026-11-28 20:06:07.596.
+	 Executed 3 tests, with 0 failures (0 unexpected) in 0.516 (0.516) seconds
+Test Suite 'ReaderMetricsTests' started at 2026-11-28 20:06:07.596.
+Test Case '-[JenaNoteKitTests.ReaderMetricsTests testColumnWidth]' started.
+Test Case '-[JenaNoteKitTests.ReaderMetricsTests testColumnWidth]' passed (0.000 seconds).
+Test Case '-[JenaNoteKitTests.ReaderMetricsTests testDoesNotEnterSpreadJustBelowThreshold]' started.
+Test Case '-[JenaNoteKitTests.ReaderMetricsTests testDoesNotEnterSpreadJustBelowThreshold]' passed (0.000 seconds).
+Test Case '-[JenaNoteKitTests.ReaderMetricsTests testFitsSpreadAtExactThreshold]' started.
+Test Case '-[JenaNoteKitTests.ReaderMetricsTests testFitsSpreadAtExactThreshold]' passed (0.000 seconds).
+Test Case '-[JenaNoteKitTests.ReaderMetricsTests testFitsSpreadFalseForNonPositiveColumn]' started.
+Test Case '-[JenaNoteKitTests.ReaderMetricsTests testFitsSpreadFalseForNonPositiveColumn]' passed (0.000 seconds).
+Test Case '-[JenaNoteKitTests.ReaderMetricsTests testMobileColumnEntersSpreadEarlierThanBookColumn]' started.
+Test Case '-[JenaNoteKitTests.ReaderMetricsTests testMobileColumnEntersSpreadEarlierThanBookColumn]' passed (0.000 seconds).
+Test Case '-[JenaNoteKitTests.ReaderMetricsTests testMobileColumnWidthIsFixed]' started.
+Test Case '-[JenaNoteKitTests.ReaderMetricsTests testMobileColumnWidthIsFixed]' passed (0.000 seconds).
+Test Case '-[JenaNoteKitTests.ReaderMetricsTests testMobileColumnWidthNarrowerThanDefaultBookColumn]' started.
+Test Case '-[JenaNoteKitTests.ReaderMetricsTests testMobileColumnWidthNarrowerThanDefaultBookColumn]' passed (0.000 seconds).
+Test Case '-[JenaNoteKitTests.ReaderMetricsTests testScaledDoublesFontSize]' started.
+Test Case '-[JenaNoteKitTests.ReaderMetricsTests testScaledDoublesFontSize]' passed (0.000 seconds).
+Test Case '-[JenaNoteKitTests.ReaderMetricsTests testScaledKeepsRelativeRatios]' started.
+Test Case '-[JenaNoteKitTests.ReaderMetricsTests testScaledKeepsRelativeRatios]' passed (0.000 seconds).
+Test Case '-[JenaNoteKitTests.ReaderMetricsTests testScaledLeavesOriginalUnchanged]' started.
+Test Case '-[JenaNoteKitTests.ReaderMetricsTests testScaledLeavesOriginalUnchanged]' passed (0.000 seconds).
+Test Case '-[JenaNoteKitTests.ReaderMetricsTests testSnappedPageHeightAtLeastOneLine]' started.
+Test Case '-[JenaNoteKitTests.ReaderMetricsTests testSnappedPageHeightAtLeastOneLine]' passed (0.000 seconds).
+Test Case '-[JenaNoteKitTests.ReaderMetricsTests testSnappedPageHeightFloorsToLineMultiple]' started.
+Test Case '-[JenaNoteKitTests.ReaderMetricsTests testSnappedPageHeightFloorsToLineMultiple]' passed (0.000 seconds).
+Test Case '-[JenaNoteKitTests.ReaderMetricsTests testSnappedPageHeightZeroLineHeightReturnsZero]' started.
+Test Case '-[JenaNoteKitTests.ReaderMetricsTests testSnappedPageHeightZeroLineHeightReturnsZero]' passed (0.000 seconds).
+Test Case '-[JenaNoteKitTests.ReaderMetricsTests testSpreadDropsBelowHysteresisBand]' started.
+Test Case '-[JenaNoteKitTests.ReaderMetricsTests testSpreadDropsBelowHysteresisBand]' passed (0.000 seconds).
+Test Case '-[JenaNoteKitTests.ReaderMetricsTests testSpreadHoldsWithinHysteresisBand]' started.
+Test Case '-[JenaNoteKitTests.ReaderMetricsTests testSpreadHoldsWithinHysteresisBand]' passed (0.000 seconds).
+Test Case '-[JenaNoteKitTests.ReaderMetricsTests testSpreadMinWidthIsTwoColumnsPlusGutterAndMargins]' started.
+Test Case '-[JenaNoteKitTests.ReaderMetricsTests testSpreadMinWidthIsTwoColumnsPlusGutterAndMargins]' passed (0.000 seconds).
+Test Case '-[JenaNoteKitTests.ReaderMetricsTests testSpreadStartClampsNegative]' started.
+Test Case '-[JenaNoteKitTests.ReaderMetricsTests testSpreadStartClampsNegative]' passed (0.000 seconds).
+Test Case '-[JenaNoteKitTests.ReaderMetricsTests testSpreadStartSnapsToEvenPage]' started.
+Test Case '-[JenaNoteKitTests.ReaderMetricsTests testSpreadStartSnapsToEvenPage]' passed (0.000 seconds).
+Test Suite 'ReaderMetricsTests' passed at 2026-11-28 20:06:07.599.
+	 Executed 18 tests, with 0 failures (0 unexpected) in 0.003 (0.004) seconds
+Test Suite 'ReaderPageViewLifecycleTests' started at 2026-11-28 20:06:07.599.
+Test Case '-[JenaNoteKitTests.ReaderPageViewLifecycleTests testFocusFollowsNewPageAfterRebuild]' started.
+Test Case '-[JenaNoteKitTests.ReaderPageViewLifecycleTests testFocusFollowsNewPageAfterRebuild]' passed (0.047 seconds).
+Test Case '-[JenaNoteKitTests.ReaderPageViewLifecycleTests testLeavingPagedModeThenFocusChangeIsSafe]' started.
+Test Case '-[JenaNoteKitTests.ReaderPageViewLifecycleTests testLeavingPagedModeThenFocusChangeIsSafe]' passed (0.048 seconds).
+Test Case '-[JenaNoteKitTests.ReaderPageViewLifecycleTests testPageTurnThenFocusChangeDoesNotTouchDeadPageView]' started.
+Test Case '-[JenaNoteKitTests.ReaderPageViewLifecycleTests testPageTurnThenFocusChangeDoesNotTouchDeadPageView]' passed (0.051 seconds).
+Test Case '-[JenaNoteKitTests.ReaderPageViewLifecycleTests testRebuildingPagesDoesNotLeaveDeadPageView]' started.
+Test Case '-[JenaNoteKitTests.ReaderPageViewLifecycleTests testRebuildingPagesDoesNotLeaveDeadPageView]' passed (0.051 seconds).
+Test Suite 'ReaderPageViewLifecycleTests' passed at 2026-11-28 20:06:07.797.
+	 Executed 4 tests, with 0 failures (0 unexpected) in 0.198 (0.198) seconds
+Test Suite 'ReadingAnchorTests' started at 2026-11-28 20:06:07.797.
+Test Case '-[JenaNoteKitTests.ReadingAnchorTests testAnchorRoundTripsThroughJSON]' started.
+Test Case '-[JenaNoteKitTests.ReadingAnchorTests testAnchorRoundTripsThroughJSON]' passed (0.000 seconds).
+Test Case '-[JenaNoteKitTests.ReadingAnchorTests testMakeCapturesSnippetAtOffset]' started.
+Test Case '-[JenaNoteKitTests.ReadingAnchorTests testMakeCapturesSnippetAtOffset]' passed (0.000 seconds).
+Test Case '-[JenaNoteKitTests.ReadingAnchorTests testMakeClampsNegativeOffset]' started.
+Test Case '-[JenaNoteKitTests.ReadingAnchorTests testMakeClampsNegativeOffset]' passed (0.000 seconds).
+Test Case '-[JenaNoteKitTests.ReadingAnchorTests testMakeClampsOffsetBeyondEnd]' started.
+Test Case '-[JenaNoteKitTests.ReadingAnchorTests testMakeClampsOffsetBeyondEnd]' passed (0.000 seconds).
+Test Case '-[JenaNoteKitTests.ReadingAnchorTests testMakeTruncatesSnippetNearEnd]' started.
+Test Case '-[JenaNoteKitTests.ReadingAnchorTests testMakeTruncatesSnippetNearEnd]' passed (0.000 seconds).
+Test Case '-[JenaNoteKitTests.ReadingAnchorTests testPreviewClampsOutOfRangeOffset]' started.
+Test Case '-[JenaNoteKitTests.ReadingAnchorTests testPreviewClampsOutOfRangeOffset]' passed (0.000 seconds).
+Test Case '-[JenaNoteKitTests.ReadingAnchorTests testPreviewFlattensNewlinesAndSpaces]' started.
+Test Case '-[JenaNoteKitTests.ReadingAnchorTests testPreviewFlattensNewlinesAndSpaces]' passed (0.000 seconds).
+Test Case '-[JenaNoteKitTests.ReadingAnchorTests testPreviewOfEmptyOrEndPositionIsEmpty]' started.
+Test Case '-[JenaNoteKitTests.ReadingAnchorTests testPreviewOfEmptyOrEndPositionIsEmpty]' passed (0.000 seconds).
+Test Case '-[JenaNoteKitTests.ReadingAnchorTests testPreviewStartsAtGivenOffset]' started.
+Test Case '-[JenaNoteKitTests.ReadingAnchorTests testPreviewStartsAtGivenOffset]' passed (0.000 seconds).
+Test Case '-[JenaNoteKitTests.ReadingAnchorTests testPreviewTruncatesWithEllipsis]' started.
+Test Case '-[JenaNoteKitTests.ReadingAnchorTests testPreviewTruncatesWithEllipsis]' passed (0.000 seconds).
+Test Case '-[JenaNoteKitTests.ReadingAnchorTests testResolveCannotDisambiguatePerfectlyPeriodicText]' started.
+Test Case '-[JenaNoteKitTests.ReadingAnchorTests testResolveCannotDisambiguatePerfectlyPeriodicText]' passed (0.000 seconds).
+Test Case '-[JenaNoteKitTests.ReadingAnchorTests testResolveClampsWhenDocumentShrank]' started.
+Test Case '-[JenaNoteKitTests.ReadingAnchorTests testResolveClampsWhenDocumentShrank]' passed (0.000 seconds).
+Test Case '-[JenaNoteKitTests.ReadingAnchorTests testResolveClampsWhenSnippetGone]' started.
+Test Case '-[JenaNoteKitTests.ReadingAnchorTests testResolveClampsWhenSnippetGone]' passed (0.000 seconds).
+Test Case '-[JenaNoteKitTests.ReadingAnchorTests testResolveFindsSnippetBeyondSearchRadius]' started.
+Test Case '-[JenaNoteKitTests.ReadingAnchorTests testResolveFindsSnippetBeyondSearchRadius]' passed (0.000 seconds).
+Test Case '-[JenaNoteKitTests.ReadingAnchorTests testResolveFollowsDeletionBefore]' started.
+Test Case '-[JenaNoteKitTests.ReadingAnchorTests testResolveFollowsDeletionBefore]' passed (0.000 seconds).
+Test Case '-[JenaNoteKitTests.ReadingAnchorTests testResolveFollowsInsertionBefore]' started.
+Test Case '-[JenaNoteKitTests.ReadingAnchorTests testResolveFollowsInsertionBefore]' passed (0.000 seconds).
+Test Case '-[JenaNoteKitTests.ReadingAnchorTests testResolveHandlesEmptyDocument]' started.
+Test Case '-[JenaNoteKitTests.ReadingAnchorTests testResolveHandlesEmptyDocument]' passed (0.000 seconds).
+Test Case '-[JenaNoteKitTests.ReadingAnchorTests testResolvePicksNearestAmongDuplicates]' started.
+Test Case '-[JenaNoteKitTests.ReadingAnchorTests testResolvePicksNearestAmongDuplicates]' passed (0.000 seconds).
+Test Case '-[JenaNoteKitTests.ReadingAnchorTests testResolveReturnsSameOffsetWhenUnchanged]' started.
+Test Case '-[JenaNoteKitTests.ReadingAnchorTests testResolveReturnsSameOffsetWhenUnchanged]' passed (0.000 seconds).
+Test Case '-[JenaNoteKitTests.ReadingAnchorTests testResolveWithEmptySnippetClampsToLength]' started.
+Test Case '-[JenaNoteKitTests.ReadingAnchorTests testResolveWithEmptySnippetClampsToLength]' passed (0.000 seconds).
+Test Suite 'ReadingAnchorTests' passed at 2026-11-28 20:06:07.802.
+	 Executed 20 tests, with 0 failures (0 unexpected) in 0.003 (0.004) seconds
+Test Suite 'ReadingProgressStoreTests' started at 2026-11-28 20:06:07.802.
+Test Case '-[JenaNoteKitTests.ReadingProgressStoreTests testAnchorsAreKeyedPerDocument]' started.
+Test Case '-[JenaNoteKitTests.ReadingProgressStoreTests testAnchorsAreKeyedPerDocument]' passed (0.002 seconds).
+Test Case '-[JenaNoteKitTests.ReadingProgressStoreTests testAnchorsSurviveNewStoreInstance]' started.
+Test Case '-[JenaNoteKitTests.ReadingProgressStoreTests testAnchorsSurviveNewStoreInstance]' passed (0.001 seconds).
+Test Case '-[JenaNoteKitTests.ReadingProgressStoreTests testClearRemovesAnchor]' started.
+Test Case '-[JenaNoteKitTests.ReadingProgressStoreTests testClearRemovesAnchor]' passed (0.001 seconds).
+Test Case '-[JenaNoteKitTests.ReadingProgressStoreTests testPathIsStandardizedBeforeKeying]' started.
+Test Case '-[JenaNoteKitTests.ReadingProgressStoreTests testPathIsStandardizedBeforeKeying]' passed (0.001 seconds).
+Test Case '-[JenaNoteKitTests.ReadingProgressStoreTests testPrunesOldestBeyondLimit]' started.
+Test Case '-[JenaNoteKitTests.ReadingProgressStoreTests testPrunesOldestBeyondLimit]' passed (0.129 seconds).
+Test Case '-[JenaNoteKitTests.ReadingProgressStoreTests testSetAnchorOrClearDropsTopOfDocument]' started.
+Test Case '-[JenaNoteKitTests.ReadingProgressStoreTests testSetAnchorOrClearDropsTopOfDocument]' passed (0.002 seconds).
+Test Case '-[JenaNoteKitTests.ReadingProgressStoreTests testStoresAndReadsBackAnchor]' started.
+Test Case '-[JenaNoteKitTests.ReadingProgressStoreTests testStoresAndReadsBackAnchor]' passed (0.001 seconds).
+Test Case '-[JenaNoteKitTests.ReadingProgressStoreTests testUnknownDocumentHasNoAnchor]' started.
+Test Case '-[JenaNoteKitTests.ReadingProgressStoreTests testUnknownDocumentHasNoAnchor]' passed (0.000 seconds).
+Test Suite 'ReadingProgressStoreTests' passed at 2026-11-28 20:06:07.940.
+	 Executed 8 tests, with 0 failures (0 unexpected) in 0.138 (0.139) seconds
+Test Suite 'ReadingSettingsTests' started at 2026-11-28 20:06:07.940.
+Test Case '-[JenaNoteKitTests.ReadingSettingsTests testDefaults]' started.
+Test Case '-[JenaNoteKitTests.ReadingSettingsTests testDefaults]' passed (0.001 seconds).
+Test Case '-[JenaNoteKitTests.ReadingSettingsTests testDisplayZoomSnapsToTenPercentSteps]' started.
+Test Case '-[JenaNoteKitTests.ReadingSettingsTests testDisplayZoomSnapsToTenPercentSteps]' passed (0.001 seconds).
+Test Case '-[JenaNoteKitTests.ReadingSettingsTests testDocumentFontSizeIsSeparateFromDisplayZoom]' started.
+Test Case '-[JenaNoteKitTests.ReadingSettingsTests testDocumentFontSizeIsSeparateFromDisplayZoom]' passed (0.002 seconds).
+Test Case '-[JenaNoteKitTests.ReadingSettingsTests testFontScaleClamps]' started.
+Test Case '-[JenaNoteKitTests.ReadingSettingsTests testFontScaleClamps]' passed (0.001 seconds).
+Test Case '-[JenaNoteKitTests.ReadingSettingsTests testFontSizeControlStepsToWholeNumbersAndAcceptsTypedValues]' started.
+Test Case '-[JenaNoteKitTests.ReadingSettingsTests testFontSizeControlStepsToWholeNumbersAndAcceptsTypedValues]' passed (0.002 seconds).
+Test Case '-[JenaNoteKitTests.ReadingSettingsTests testLetterSpacingIsWholePercentWithinRange]' started.
+Test Case '-[JenaNoteKitTests.ReadingSettingsTests testLetterSpacingIsWholePercentWithinRange]' passed (0.001 seconds).
+Test Case '-[JenaNoteKitTests.ReadingSettingsTests testLetterSpacingStylesTextButNotCodeAndLeavesNoTrace]' started.
+Test Case '-[JenaNoteKitTests.ReadingSettingsTests testLetterSpacingStylesTextButNotCodeAndLeavesNoTrace]' passed (0.000 seconds).
+Test Case '-[JenaNoteKitTests.ReadingSettingsTests testPageModePersists]' started.
+Test Case '-[JenaNoteKitTests.ReadingSettingsTests testPageModePersists]' passed (0.000 seconds).
+Test Suite 'ReadingSettingsTests' passed at 2026-11-28 20:06:07.949.
+	 Executed 8 tests, with 0 failures (0 unexpected) in 0.008 (0.009) seconds
+Test Suite 'ScrollReadingPositionTests' started at 2026-11-28 20:06:07.949.
+Test Case '-[JenaNoteKitTests.ScrollReadingPositionTests testScrollClampsOffsetsAndSurrogates]' started.
+Test Case '-[JenaNoteKitTests.ScrollReadingPositionTests testScrollClampsOffsetsAndSurrogates]' passed (0.002 seconds).
+Test Case '-[JenaNoteKitTests.ScrollReadingPositionTests testScrollWaitsWhileStorageIsEditing]' started.
+Test Case '-[JenaNoteKitTests.ScrollReadingPositionTests testScrollWaitsWhileStorageIsEditing]' passed (0.005 seconds).
+Test Suite 'ScrollReadingPositionTests' passed at 2026-11-28 20:06:07.956.
+	 Executed 2 tests, with 0 failures (0 unexpected) in 0.007 (0.007) seconds
+Test Suite 'SidebarItemCreationTests' started at 2026-11-28 20:06:07.956.
+Test Case '-[JenaNoteKitTests.SidebarItemCreationTests testExistingContentIsNeverOverwritten]' started.
+Test Case '-[JenaNoteKitTests.SidebarItemCreationTests testExistingContentIsNeverOverwritten]' passed (0.001 seconds).
+Test Case '-[JenaNoteKitTests.SidebarItemCreationTests testFolderIsCreatedAndDuplicateIsRejected]' started.
+Test Case '-[JenaNoteKitTests.SidebarItemCreationTests testFolderIsCreatedAndDuplicateIsRejected]' passed (0.001 seconds).
+Test Case '-[JenaNoteKitTests.SidebarItemCreationTests testInvalidNamesCannotEscapeOrCreateHiddenItems]' started.
+Test Case '-[JenaNoteKitTests.SidebarItemCreationTests testInvalidNamesCannotEscapeOrCreateHiddenItems]' passed (0.000 seconds).
+Test Case '-[JenaNoteKitTests.SidebarItemCreationTests testMarkdownExtensionIsNotDuplicated]' started.
+Test Case '-[JenaNoteKitTests.SidebarItemCreationTests testMarkdownExtensionIsNotDuplicated]' passed (0.000 seconds).
+Test Case '-[JenaNoteKitTests.SidebarItemCreationTests testMissingParentIsNotSilentlyRecreated]' started.
+Test Case '-[JenaNoteKitTests.SidebarItemCreationTests testMissingParentIsNotSilentlyRecreated]' passed (0.000 seconds).
+Test Case '-[JenaNoteKitTests.SidebarItemCreationTests testNewDocumentIsEmptyMarkdownInSelectedDirectory]' started.
+Test Case '-[JenaNoteKitTests.SidebarItemCreationTests testNewDocumentIsEmptyMarkdownInSelectedDirectory]' passed (0.000 seconds).
+Test Suite 'SidebarItemCreationTests' passed at 2026-11-28 20:06:07.959.
+	 Executed 6 tests, with 0 failures (0 unexpected) in 0.003 (0.003) seconds
+Test Suite 'SidebarItemOperationsTests' started at 2026-11-28 20:06:07.959.
+Test Case '-[JenaNoteKitTests.SidebarItemOperationsTests testDuplicateRenamePreservesBothFiles]' started.
+Test Case '-[JenaNoteKitTests.SidebarItemOperationsTests testDuplicateRenamePreservesBothFiles]' passed (0.001 seconds).
+Test Case '-[JenaNoteKitTests.SidebarItemOperationsTests testFolderRenamePreservesDescendants]' started.
+Test Case '-[JenaNoteKitTests.SidebarItemOperationsTests testFolderRenamePreservesDescendants]' passed (0.001 seconds).
+Test Case '-[JenaNoteKitTests.SidebarItemOperationsTests testInvalidRenameLeavesSourceIntact]' started.
+Test Case '-[JenaNoteKitTests.SidebarItemOperationsTests testInvalidRenameLeavesSourceIntact]' passed (0.000 seconds).
+Test Case '-[JenaNoteKitTests.SidebarItemOperationsTests testRenamePreservesContentAndMarkdownExtension]' started.
+Test Case '-[JenaNoteKitTests.SidebarItemOperationsTests testRenamePreservesContentAndMarkdownExtension]' passed (0.001 seconds).
+Test Suite 'SidebarItemOperationsTests' passed at 2026-11-28 20:06:07.962.
+	 Executed 4 tests, with 0 failures (0 unexpected) in 0.003 (0.003) seconds
+Test Suite 'SmokeTests' started at 2026-11-28 20:06:07.962.
+Test Case '-[JenaNoteKitTests.SmokeTests testKitModuleLinks]' started.
+Test Case '-[JenaNoteKitTests.SmokeTests testKitModuleLinks]' passed (0.000 seconds).
+Test Suite 'SmokeTests' passed at 2026-11-28 20:06:07.963.
+	 Executed 1 test, with 0 failures (0 unexpected) in 0.000 (0.000) seconds
+Test Suite 'TextMetricsTests' started at 2026-11-28 20:06:07.963.
+Test Case '-[JenaNoteKitTests.TextMetricsTests testEmptyString]' started.
+Test Case '-[JenaNoteKitTests.TextMetricsTests testEmptyString]' passed (0.000 seconds).
+Test Case '-[JenaNoteKitTests.TextMetricsTests testGraphemeClusterCountedAsOne]' started.
+Test Case '-[JenaNoteKitTests.TextMetricsTests testGraphemeClusterCountedAsOne]' passed (0.000 seconds).
+Test Case '-[JenaNoteKitTests.TextMetricsTests testImageAttachmentExcludedFromBoth]' started.
+Test Case '-[JenaNoteKitTests.TextMetricsTests testImageAttachmentExcludedFromBoth]' passed (0.000 seconds).
+Test Case '-[JenaNoteKitTests.TextMetricsTests testKoreanWithSpace]' started.
+Test Case '-[JenaNoteKitTests.TextMetricsTests testKoreanWithSpace]' passed (0.000 seconds).
+Test Case '-[JenaNoteKitTests.TextMetricsTests testNewlineExcludedFromBoth]' started.
+Test Case '-[JenaNoteKitTests.TextMetricsTests testNewlineExcludedFromBoth]' passed (0.000 seconds).
+Test Case '-[JenaNoteKitTests.TextMetricsTests testTabsAndRepeatedSpacesOnlyCountInWithSpaces]' started.
+Test Case '-[JenaNoteKitTests.TextMetricsTests testTabsAndRepeatedSpacesOnlyCountInWithSpaces]' passed (0.000 seconds).
+Test Suite 'TextMetricsTests' passed at 2026-11-28 20:06:07.964.
+	 Executed 6 tests, with 0 failures (0 unexpected) in 0.001 (0.001) seconds
+Test Suite 'ToolbarStateMarkedTextTests' started at 2026-11-28 20:06:07.964.
+Test Case '-[JenaNoteKitTests.ToolbarStateMarkedTextTests testMarkedTextPastDocumentEndDoesNotReadOutOfBounds]' started.
+Test Case '-[JenaNoteKitTests.ToolbarStateMarkedTextTests testMarkedTextPastDocumentEndDoesNotReadOutOfBounds]' passed (0.088 seconds).
+Test Suite 'ToolbarStateMarkedTextTests' passed at 2026-11-28 20:06:08.052.
+	 Executed 1 test, with 0 failures (0 unexpected) in 0.088 (0.088) seconds
+Test Suite 'UnifiedEditorTests' started at 2026-11-28 20:06:08.052.
+Test Case '-[JenaNoteKitTests.UnifiedEditorTests testDocumentStartsEditableWithOneToolbarAndNoModeSwitches]' started.
+Test Case '-[JenaNoteKitTests.UnifiedEditorTests testDocumentStartsEditableWithOneToolbarAndNoModeSwitches]' passed (0.091 seconds).
+Test Case '-[JenaNoteKitTests.UnifiedEditorTests testFileSwitchAndSearchUseUnifiedVisibleDocument]' started.
+Test Case '-[JenaNoteKitTests.UnifiedEditorTests testFileSwitchAndSearchUseUnifiedVisibleDocument]' passed (0.150 seconds).
+Test Case '-[JenaNoteKitTests.UnifiedEditorTests testPagedFormattingUsesOriginalTraitsAndSurvivesUndoAndLayoutChanges]' started.
+Test Case '-[JenaNoteKitTests.UnifiedEditorTests testPagedFormattingUsesOriginalTraitsAndSurvivesUndoAndLayoutChanges]' passed (0.110 seconds).
+Test Case '-[JenaNoteKitTests.UnifiedEditorTests testParagraphCommandsAndShortcutReachPagedDocument]' started.
+Test Case '-[JenaNoteKitTests.UnifiedEditorTests testParagraphCommandsAndShortcutReachPagedDocument]' passed (0.117 seconds).
+Test Suite 'UnifiedEditorTests' passed at 2026-11-28 20:06:08.520.
+	 Executed 4 tests, with 0 failures (0 unexpected) in 0.468 (0.468) seconds
+Test Suite 'WriterUtilitiesTests' started at 2026-11-28 20:06:08.520.
+Test Case '-[JenaNoteKitTests.WriterUtilitiesTests testAutosavePreferencesApplyToDocumentControllerAndPreserveIntervalWhenDisabled]' started.
+Test Case '-[JenaNoteKitTests.WriterUtilitiesTests testAutosavePreferencesApplyToDocumentControllerAndPreserveIntervalWhenDisabled]' passed (0.002 seconds).
+Test Case '-[JenaNoteKitTests.WriterUtilitiesTests testBackupDeduplicatesThrottlesAutosavesAndPrunesOnlyOldSnapshots]' started.
+Test Case '-[JenaNoteKitTests.WriterUtilitiesTests testBackupDeduplicatesThrottlesAutosavesAndPrunesOnlyOldSnapshots]' passed (0.013 seconds).
+Test Case '-[JenaNoteKitTests.WriterUtilitiesTests testBackupFailureReportsErrorButStillSavesOriginalDocument]' started.
+Test Case '-[JenaNoteKitTests.WriterUtilitiesTests testBackupFailureReportsErrorButStillSavesOriginalDocument]' passed (0.056 seconds).
+Test Case '-[JenaNoteKitTests.WriterUtilitiesTests testEndnoteIDsAvoidOrphanReferencesAndDeletionHandlesSelfReference]' started.
+Test Case '-[JenaNoteKitTests.WriterUtilitiesTests testEndnoteIDsAvoidOrphanReferencesAndDeletionHandlesSelfReference]' passed (0.001 seconds).
+Test Case '-[JenaNoteKitTests.WriterUtilitiesTests testEndnotesRemainInBothExportFormats]' started.
+Test Case '-[JenaNoteKitTests.WriterUtilitiesTests testEndnotesRemainInBothExportFormats]' passed (0.036 seconds).
+Test Case '-[JenaNoteKitTests.WriterUtilitiesTests testEndnotesRoundTripEditDeleteAndKeepInlineCodeLiteral]' started.
+Test Case '-[JenaNoteKitTests.WriterUtilitiesTests testEndnotesRoundTripEditDeleteAndKeepInlineCodeLiteral]' passed (0.001 seconds).
+Test Case '-[JenaNoteKitTests.WriterUtilitiesTests testInvalidBackupAndFailureToProtectCurrentTextNeverModifyDocument]' started.
+Test Case '-[JenaNoteKitTests.WriterUtilitiesTests testInvalidBackupAndFailureToProtectCurrentTextNeverModifyDocument]' passed (0.001 seconds).
+Test Case '-[JenaNoteKitTests.WriterUtilitiesTests testNativeColorWellAppliesArbitraryColorAndResetRestoresDefault]' started.
+Test Case '-[JenaNoteKitTests.WriterUtilitiesTests testNativeColorWellAppliesArbitraryColorAndResetRestoresDefault]' passed (0.734 seconds).
+Test Case '-[JenaNoteKitTests.WriterUtilitiesTests testPaperPresetsApplyWithoutMutatingMarkdown]' started.
+Test Case '-[JenaNoteKitTests.WriterUtilitiesTests testPaperPresetsApplyWithoutMutatingMarkdown]' passed (0.004 seconds).
+Test Case '-[JenaNoteKitTests.WriterUtilitiesTests testRestorePreservesUnsavedTextAndUndoWithoutOverwritingDisk]' started.
+Test Case '-[JenaNoteKitTests.WriterUtilitiesTests testRestorePreservesUnsavedTextAndUndoWithoutOverwritingDisk]' passed (0.009 seconds).
+Test Case '-[JenaNoteKitTests.WriterUtilitiesTests testSafeSaveBacksUpOriginalAndNewVersionUnderRealPath]' started.
+Test Case '-[JenaNoteKitTests.WriterUtilitiesTests testSafeSaveBacksUpOriginalAndNewVersionUnderRealPath]' passed (0.010 seconds).
+Test Suite 'WriterUtilitiesTests' passed at 2026-11-28 20:06:09.388.
+	 Executed 11 tests, with 0 failures (0 unexpected) in 0.866 (0.868) seconds
+Test Suite 'ZipArchiveTests' started at 2026-11-28 20:06:09.388.
+Test Case '-[JenaNoteKitTests.ZipArchiveTests testCRC32Empty]' started.
+Test Case '-[JenaNoteKitTests.ZipArchiveTests testCRC32Empty]' passed (0.000 seconds).
+Test Case '-[JenaNoteKitTests.ZipArchiveTests testCRC32KnownVector]' started.
+Test Case '-[JenaNoteKitTests.ZipArchiveTests testCRC32KnownVector]' passed (0.000 seconds).
+Test Case '-[JenaNoteKitTests.ZipArchiveTests testEmptyEntryAndBinaryData]' started.
+Test Case '-[JenaNoteKitTests.ZipArchiveTests testEmptyEntryAndBinaryData]' passed (0.041 seconds).
+Test Case '-[JenaNoteKitTests.ZipArchiveTests testProducesValidZipReadableByUnzip]' started.
+Test Case '-[JenaNoteKitTests.ZipArchiveTests testProducesValidZipReadableByUnzip]' passed (0.009 seconds).
+Test Suite 'ZipArchiveTests' passed at 2026-11-28 20:06:09.439.
+	 Executed 4 tests, with 0 failures (0 unexpected) in 0.051 (0.051) seconds
+Test Suite 'JenaNoteKitTests.xctest' passed at 2026-11-28 20:06:09.439.
+	 Executed 656 tests, with 2 tests skipped and 0 failures (0 unexpected) in 74.886 (74.953) seconds
+Test Suite 'All tests' passed at 2026-11-28 20:06:09.439.
+	 Executed 656 tests, with 2 tests skipped and 0 failures (0 unexpected) in 74.886 (74.955) seconds
+Synthetic 4312-passage local search: 0.4834510087966919 seconds
+Paged reader typing: 181890 UTF16, 10.93602180480957 ms synchronous, 34.93702411651611 ms including visible layout and 20ms run loop
+Kiwi sample: "그제야 리에느가 빵을 받았다." → "그제야 리에느가 빵을 받았다.", 1.7800331115722656 ms
+Kiwi sample: "😀 그제야 리에느가 빵을 받았다." → "😀 그제야 리에느가 빵을 받았다.", 1.7219781875610352 ms
+Kiwi sample: "나는 학교 에 갔다." → "나는 학교에 갔다.", 0.6549358367919922 ms
+Kiwi sample: "오랫만에 친구를 만났다." → "오랜만에 친구를 만났다.", 1.2990236282348633 ms
+Kiwi sample: "몇일 동안 기다렸다." → "며칠 동안 기다렸다.", 1.1489391326904297 ms
+Kiwi sample: "몇 일 동안 기다렸다." → "며칠 동안 기다렸다.", 1.0770559310913086 ms
+Kiwi sample: "이건 않되요." → "이건 안 돼요.", 0.6330013275146484 ms
+Kiwi sample: "서준은학교에갔다." → "서준은 학교에 갔다.", 6.5490007400512695 ms
+Kiwi sample: "오늘  학교에갔다." → "오늘 학교에 갔다.", 1.7920732498168945 ms
+Kiwi sample: "오늘학교에갔다." → "오늘 학교에 갔다.", 3.8400888442993164 ms
+Kiwi sample: "회의가 끝낫습니다." → "회의가 끝났습니다.", 1.5020370483398438 ms
+Kiwi sample: "안녕 하세요." → "안녕하세요.", 0.4240274429321289 ms
+Kiwi sample: "오늘학교에갓다." → "오늘 학교에 갔다.", 2.077937126159668 ms
+Kiwi sample: "선섕님" → "선생님", 0.885009765625 ms
+Kiwi sample: "하연은 서준에게 책을 건넸다." → "하연은 서준에게 책을 건넸다.", 2.6259422302246094 ms
+Kiwi sample: "  오늘학교에갔다.\r\n\r\n\t안녕 하세요.  😀" → "  오늘 학교에 갔다.\r\n\r\n\t안녕하세요. 😀", 4.310965538024902 ms
+Kiwi sample: "  오늘학교에갔다.  " → "  오늘 학교에 갔다.  ", 3.853917121887207 ms
+Kiwi sample: "   " → "   ", 0.02002716064453125 ms
+Kiwi sample: "Hello world!" → "Hello world!", 0.15497207641601562 ms
+Kiwi sample: "https://example.com/a?q=1 😀" → "https://example.com/a?q=1 😀", 0.1939535140991211 ms
+Kiwi warm 30 checks: median 1.3570785522460938 ms, p95 1.394033432006836 ms, max 1.466989517211914 ms
+◇ Test run started.
+↳ Testing Library Version: 2403
+↳ Target Platform: arm64e-apple-macos14.0
+✔ Test run with 0 tests in 0 suites passed after 0.001 seconds.

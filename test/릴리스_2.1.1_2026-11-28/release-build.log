@@ -1,0 +1,26 @@
+swift build -c release --product JenaNote
+Building for production...
+[1 / 6] JenaNoteKit
+[2 / 5] JenaNoteKit
+[2 / 6] JenaNoteKit
+[3 / 9]
+[3 / 10] JenaNoteKit
+[3 / 11] JenaNoteKit
+/Volumes/Backup/Project/jena/source/jena-note/Sources/JenaNoteKit/ai/AIChatViewController.swift:704:25: [1;33mwarning: [1;39m'where' only applies to the second pattern match in this 'case'[0;0m
+ [0;36m702 |[0;0m         case 125: skillSuggestions.move(by: 1); return true            // ↓
+ [0;36m703 |[0;0m         case 126: skillSuggestions.move(by: -1); return true           // ↑
+ [0;36m704 |[0;0m         case 36, [4;39m76[0;0m, [4;39m48[0;0m where [4;39mplain[0;0m:                                     // Return, Enter, Tab
+     [0;36m|[0;0m                  |   |  `- [1;33mwarning: [1;39m'where' only applies to the second pattern match in this 'case'[0;0m
+     [0;36m|[0;0m                  |   `- [1;39mnote: [1;39mdisambiguate by adding a line break between them if this is desired[0;0m
+     [0;36m|[0;0m                  `- [1;39mnote: [1;39mduplicate the 'where' on both patterns to check both patterns[0;0m
+ [0;36m705 |[0;0m             if let skill = skillSuggestions.selected { completeSkill(skill) }
+ [0;36m706 |[0;0m             return true
+[5 / 11] JenaNoteKit
+[6 / 10] JenaNoteKit
+[8 / 10]
+[8 / 9] JenaNoteKit
+[9 / 10] JenaNote-product
+[10 / 10] JenaNote-product
+[10 / 12] JenaNote-product
+Build complete! (55.53초)
+✓ 빌드 완료: .build/JenaNote.app

@@ -1,0 +1,41 @@
+== hdiutil verify
+hdiutil: verify: checksum of ".build/JenaNote.dmg" is VALID
+== contents
+Applications
+JenaNote.app
+/Applications
+== version
+2.1.1
+2.1.1
+13.0
+== arch
+arm64
+== codesign
+<dmg>/JenaNote.app: valid on disk
+<dmg>/JenaNote.app: satisfies its Designated Requirement
+== executable sha256 (dmg vs signed local app)
+247788a4d865d8e1228a97daa1c757ac30d47815ecfefcf3566c9420a6aca15e
+247788a4d865d8e1228a97daa1c757ac30d47815ecfefcf3566c9420a6aca15e
+== resources
+0.24.1
+      10
+Kiwi
+Stdict
+haeseol.dict
+hangeul-matchumbeop.dict
+oeraeeo-pyogibeop.dict
+pyojuneo-gyujeong.dict
+stdict-adverbs.txt
+stdict-loanwords.txt
+stdict-phrases.txt
+stdict-redirects.dict
+stdict-words.txt
+== proofreading with the mounted app's model and dictionaries
+  ✎ 로보트가 도망 칠 옷이 아니었다.  →  로봇이 도망칠 옷이 아니었다.
+  = 먹는다더라. 글쎄 한나절은 걸린다.
+  ✎ 내가 할께.  →  내가 할게.
+3줄 43자
+detached
+== dmg
+108463448 bytes
+2500b4ffb4a49291408b6fe4d51fce8c79729ec8d2ade7ff6ab10400e7212cd4  .build/JenaNote.dmg
