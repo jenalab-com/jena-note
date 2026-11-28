@@ -185,7 +185,8 @@ final class AIMemoryStore {
         var result: [(AIMemoryEntry, String, Int)] = []
         for (relative, url) in logFilesSorted() where scope.includes(fileNamed: url.lastPathComponent) {
             guard let data = try? Data(contentsOf: url) else { continue }
-            var offset = cursors[relative] ?? 0
+            // state.json 은 작품 폴더에 있어 손으로 고치거나 깨질 수 있다. 음수 위치로 앱이 죽지 않게 한다.
+            var offset = max(0, cursors[relative] ?? 0)
             guard offset < data.count else { continue }
             while offset < data.count {
                 let end = data[offset...].firstIndex(of: 0x0A) ?? data.count

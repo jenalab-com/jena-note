@@ -62,6 +62,15 @@ final class AIMemoryTests: XCTestCase {
         XCTAssertEqual(store.pending(for: .provider(.claude)).count, 2, "Each scope keeps its own position")
     }
 
+    func testADamagedPositionInTheStateFileDoesNotCrash() throws {
+        let store = AIMemoryStore(directory: root)
+        store.append(entry(.claude, tab: "A", "user", "첫 줄", at: 0))
+        let file = try XCTUnwrap(store.pending(for: .shared).first?.file)
+        let state = ["cursors": ["shared": [file: -5]]]
+        try JSONSerialization.data(withJSONObject: state).write(to: root.appendingPathComponent("state.json"))
+        XCTAssertEqual(store.pending(for: .shared).map(\.entry.text), ["첫 줄"], "A negative position reads from the start")
+    }
+
     func testAHalfWrittenLastLineWaitsForTheNextRead() throws {
         let store = AIMemoryStore(directory: root)
         store.append(entry(.claude, tab: "A", "user", "완성된 줄", at: 0))
