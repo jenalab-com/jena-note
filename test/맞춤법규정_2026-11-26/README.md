@@ -212,4 +212,4 @@ bash "test/맞춤법규정_2026-11-26/run-probe.sh" prose-결과이름 $S/prose.
 
 ## 테스트
 
-`OrthographyRegulationTests`가 열 목록 전체(약 10,700줄: 규정 여섯 문서, 일상 문장, 띄어쓰기, 대사전 짝 1,146줄, 대사전 예문 3,006줄)와 사전·규칙 단위를 검사한다. 기존 `KiwiProofreadingTests` 18개는 기대값을 바꾸지 않고 통과한다.
+`OrthographyRegulationTests`가 열 목록 전체(약 10,700줄: 규정 여섯 문서, 일상 문장, 띄어쓰기, 대사전 짝 1,146줄, 대사전의 출전 없는 예문 3,038줄)와 사전·규칙 단위를 검사한다. 기존 `KiwiProofreadingTests` 18개는 기대값을 바꾸지 않고 통과한다.

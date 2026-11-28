@@ -41,5 +41,6 @@ python3 Vendor/Stdict/scripts/build-redirects.py /tmp/readings.tsv "$PWD"
 ## 시험 자료
 
 - `Tests/JenaNoteKitTests/Orthography/stdict-redirects.tsv` — 고른 짝마다 고치는지(FIX), 바른 표기는 두는지(KEEP).
-- `Tests/JenaNoteKitTests/Orthography/stdict-examples.tsv` — 대사전 예문 3,006개. 드문 낱말이 든 바른 문장을 그대로 두는지 본다.
-  예문도 같은 라이선스의 자료다. 전체 예문 216,836개로 재는 방법은 `test/맞춤법규정_2026-11-26/README.md`에 있다.
+- `Tests/JenaNoteKitTests/Orthography/stdict-examples.tsv` — 대사전 예문 3,038개. 드문 낱말이 든 바른 문장을 그대로 두는지 본다.
+  **출전이 없는 예문만** 넣는다. 국립국어원 저작권 안내에 따르면 출전이 있는 용례(소설 등에서 옮긴 문장)는 원저작자에게
+  저작권이 있어 CC BY-SA 대상이 아니다. 전체 예문으로 재는 방법은 `test/맞춤법규정_2026-11-26/README.md`에 있다(측정은 로컬에서만 한다).
