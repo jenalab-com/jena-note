@@ -77,6 +77,11 @@ final class OrthographyRegulationTests: XCTestCase {
         try await verify("stdict-redirects.tsv", minimum: 1100)
     }
 
+    /// 고친 낱말의 받침이 달라지면 뒤의 조사도 따라 바뀐다(`로보트가` → `로봇이`, `로보트다` → `로봇이다`).
+    func testParticleFollowsTheCorrectedWord() async throws {
+        try await verify("particles.tsv", minimum: 20)
+    }
+
     /// 표준국어대사전의 예문: 드문 낱말이 든 바른 문장을 그대로 두는지 본다.
     func testStandardDictionaryExamplesAreLeftAlone() async throws {
         try await verify("stdict-examples.tsv", minimum: 2900)

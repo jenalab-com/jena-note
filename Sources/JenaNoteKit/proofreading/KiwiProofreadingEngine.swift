@@ -520,7 +520,10 @@ final class KiwiProofreadingEngine: @unchecked Sendable {
                 discarded(first) ?? (vowelEnding && first.tag.hasPrefix("V") ? Self.fullStems[first.form] : nil)
             }
             let endings = parts.contains { Self.attachedEndings["\($0.form)/\($0.tag)"] != nil }
-            let conjugated = endings || (standard != nil && first!.tag.hasPrefix("V"))
+            // Where the standard word ends differently (`로보트` → `로봇`), the particle after it changes with it
+            // (`로보트가` → `로봇이`), so the word is put together again instead of being patched in place.
+            let allomorph = parts.count > 1 && standard.map { Self.hasFinalConsonant($0) != Self.hasFinalConsonant(first!.form) } == true
+            let conjugated = endings || (standard != nil && first!.tag.hasPrefix("V")) || allomorph
             // A typo reading must leave one word: `둥그시다` is not `둥긋이` + a stray `다`.
             let misspelled = !stands && parts.indices.contains { parts[$0].typoCost > 0 } && !parts.indices.dropLast().contains {
                 let next = parts[$0 + 1]
@@ -542,7 +545,13 @@ final class KiwiProofreadingEngine: @unchecked Sendable {
             }
             guard let joiner = kiwi_new_joiner(handle, 0) else { throw AIError(message: L10n.tr("proof.engineFailed")) }
             defer { kiwi_joiner_close(joiner) }
-            for part in parts {
+            // A copula dropped after a vowel has no width (`로보트다` is 로보트 + 이 + 다) and comes back after a
+            // final consonant (`로봇이다`).
+            let pieces = !allomorph ? parts : (stands ? literal : analyzed).filter {
+                NSIntersectionRange($0.range, word.range).length > 0
+                    || ($0.range.length == 0 && $0.range.location > word.range.location && $0.range.location < NSMaxRange(word.range))
+            }
+            for part in pieces {
                 var form = part.tag == "EP" ? ["앗": "았", "엇": "었"][part.form] ?? part.form : part.form
                 if let standard, let first, part.range == first.range, part.form == first.form { form = standard }
                 if let ending = Self.attachedEndings["\(part.form)/\(part.tag)"] { form = ending }
