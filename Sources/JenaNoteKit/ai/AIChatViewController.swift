@@ -81,15 +81,57 @@ final class AIChatViewController: NSViewController {
         let provider: AIProvider
     }
     private(set) var sendButton: NSButton!
-    private var conversation: AIConversation?
+    /// 이 창이 맡은 탭. 탭의 AI 와 대화는 바뀌지 않는다 — 다른 AI 는 다른 탭이다.
+    let tab: AIChatTab
+    var provider: AIProvider { tab.provider }
+    /// 작품의 대화 기억. 없으면(시험 등) 기록하지 않는다.
+    var memory: AIMemoryStore?
+    /// 요약이 실패했을 때처럼 기억 쪽 소식을 알린다.
+    var onMemoryChange: (() -> Void)?
+
+    private func remember(_ role: String, _ text: String) {
+        guard let memory, !text.isEmpty else { return }
+        memory.append(AIMemoryEntry(time: Date(), provider: provider.rawValue, tab: tab.id.uuidString, role: role,
+                                    text: text, document: currentDocument?()?.displayName))
+    }
+
+    private func memoryContext() -> AIMemoryContext? {
+        guard let memory else { return nil }
+        return memory.context(for: memory.scope(for: provider), excludingTab: tab.id.uuidString)
+    }
+
+    /// 응답 뒤 쌓인 대화가 많으면 이 탭의 AI 로 요약한다. 실패해도 대화는 그대로 되고 원본은 남는다.
+    func summarizeMemory(minimum: Int = AIMemorySummarizer.threshold) {
+        guard let memory else { return }
+        let conversation = tab.conversation
+        AIMemorySummarizer.shared.summarize(memory, scope: memory.scope(for: provider), provider: provider,
+                                            model: conversation.model, minimum: minimum) { [weak self] result in
+            if case .failure(let error) = result {
+                conversation.messages.append(AIChatMessage(role: "status",
+                    text: String(format: L10n.tr("ai.memory.failed"), error.localizedDescription)))
+                self?.render()
+            }
+            self?.onMemoryChange?()
+        }
+        onMemoryChange?()
+    }
+    private var conversation: AIConversation? { tab.conversation }
     private var retrieval: AIWorkRetrieval?
     private var preparingIndex = false
     private var request: AIClient?
     private var generation = UUID()
     private var isSuspended = false
 
+    init(tab: AIChatTab) {
+        self.tab = tab
+        super.init(nibName: nil, bundle: nil)
+    }
+
+    required init?(coder: NSCoder) { fatalError("init(coder:) has not been implemented") }
+
     override func loadView() {
         view = AIChatSurface()
+        options.conversation = tab.conversation
         documentLabel.font = .systemFont(ofSize: 13, weight: .medium)
         documentLabel.setContentCompressionResistancePriority(.defaultLow, for: .horizontal)
         let settings = HeaderButton(image: HeaderStyle.symbol("ellipsis", label: L10n.tr("ai.settings")),
@@ -246,29 +288,25 @@ final class AIChatViewController: NSViewController {
         return scroll
     }
 
+    /// 열린 문서가 바뀌었다. 대화는 탭의 것이라 그대로 이어진다 — 같은 작품 안에서 화를 넘나들어도 끊지 않는다.
+    /// 다만 작품 문맥 색인을 준비하던 중이면 그 준비는 옛 문서 기준이라 멈춘다(질문은 입력창으로 돌아온다).
     func switchDocument() {
         isSuspended = false
         _ = view
-        conversation?.draft = input.string
-        cancel()
+        if preparingIndex || summaryRequest != nil { cancel() }
         fileURLObservation?.invalidate()
         fileURLObservation = nil
-        guard let document = currentDocument?() else {
-            conversation = nil
-            documentLabel.stringValue = L10n.tr("ai.noDocument")
-            input.string = ""
-            transcript.setMessages([])
-            sendButton.isEnabled = false
-            refreshWorkContext()
-            return
-        }
-        inputUndoManager.removeAllActions()
-        conversation = AIConversationStore.shared.conversation(for: document)
         input.string = conversation?.draft ?? ""
         input.needsDisplay = true
         modeControl.selectItem(at: conversation?.permission.rawValue ?? 0)
         updatePermissionHint()
-        hideApproval()
+        guard let document = currentDocument?() else {
+            documentLabel.stringValue = L10n.tr("ai.noDocument")
+            sendButton.isEnabled = isAwaitingResponse
+            render()
+            refreshWorkContext()
+            return
+        }
         documentLabel.stringValue = document.displayName
         sendButton.isEnabled = true
         render()
@@ -508,7 +546,7 @@ final class AIChatViewController: NSViewController {
     private func regenerateSummary(_ file: AIWorkFile, isSetting: Bool, in window: AIWorkContextWindowController) {
         guard !window.isProvisional else { return }
         let store = window.store
-        let provider = AISettings.provider
+        let provider = self.provider
         let model = options.selectedModel
         runMaintenance(store: store, window: window, total: 1, name: file.relativePath) { _, completion in
             store.regenerate(file, isSetting: isSetting, provider: provider, model: model, completion: completion)
@@ -526,7 +564,7 @@ final class AIChatViewController: NSViewController {
         let index = store.snapshotIndex()
         let total = store.pending(resolved.previousEpisodes, isSetting: false, index: index).count
             + store.pending(summarized, isSetting: true, index: index).count
-        let provider = AISettings.provider
+        let provider = self.provider
         let model = options.selectedModel
         runMaintenance(store: store, window: window, total: total, name: nil) { progress, completion in
             store.prepare(episodes: resolved.previousEpisodes, settings: summarized, provider: provider, model: model,
@@ -548,7 +586,7 @@ final class AIChatViewController: NSViewController {
                                 start: (_ progress: @escaping (Int, Int) -> Void,
                                         _ completion: @escaping (Result<Int, Error>) -> Void) -> AISummaryRequest) {
         guard maintenanceRequest == nil else { return }
-        let provider = AISettings.provider
+        let provider = self.provider
         let conversation = self.conversation // tokens and messages go to the conversation that started it
         var handle: AISummaryRequest?
         var finished = false
@@ -623,7 +661,7 @@ final class AIChatViewController: NSViewController {
 
     /// 지금 AI 에서 이 권한이 실제로 무엇을 뜻하는지 — Codex·Gemini 는 승인을 못 받아 읽기 전용으로 동작한다.
     private func updatePermissionHint() {
-        let provider = AISettings.provider
+        let provider = self.provider
         for (index, permission) in AIPermission.allCases.enumerated() {
             modeControl.item(at: index)?.toolTip = permission.hint(for: provider)
         }
@@ -634,7 +672,7 @@ final class AIChatViewController: NSViewController {
 
     /// 커서 앞의 `/단어` 로 목록을 띄우거나 거른다. 스킬이 없는 AI·선택 중·조합 중에는 띄우지 않는다.
     func updateSkillSuggestions() {
-        let provider = AISettings.provider
+        let provider = self.provider
         let selection = input.selectedRange()
         guard AISkillCatalog.supportsSkills(provider), selection.length == 0, !input.hasMarkedText(),
               let active = AISlashCommand.activeQuery(in: input.string, cursor: selection.location) else {
@@ -764,21 +802,20 @@ final class AIChatViewController: NSViewController {
         }
         selectionLabel.isHidden = range.length == 0
         updatePermissionHint()
-        if !isSuspended { options.configure(provider: AISettings.provider, tokens: conversation?.tokenUsage[AISettings.provider]) }
-        options.setContext(conversation?.contextUsage[AISettings.provider])
+        if !isSuspended { options.configure(provider: provider, tokens: conversation?.tokenUsage[provider]) }
+        options.setContext(conversation?.contextUsage[provider])
     }
 
     /// Fix the question → fresh source index → snapshot → evidence → send.
     /// Background summaries never gate a chat request.
     @objc func send() {
         guard !preparingIndex, request == nil, summaryRequest == nil, let document = currentDocument?() else { return }
-        let conversation = AIConversationStore.shared.conversation(for: document)
-        self.conversation = conversation
+        guard let conversation else { return }
         documentLabel.stringValue = document.displayName
         let question = input.string.trimmingCharacters(in: .whitespacesAndNewlines)
         guard !question.isEmpty else { return }
         let mode = conversation.mode
-        let provider = AISettings.provider
+        let provider = self.provider
         let history = conversation.messages
         refreshWorkContext()
         if let work = requestWork() {
@@ -838,7 +875,8 @@ final class AIChatViewController: NSViewController {
                               AIWorkContext.locate(from: url) == latest else { throw AIError(message: L10n.tr("ai.index.changed")) }
                         let payload = try result.get()
                         let prompt = try AIPrompt.make(snapshot: snapshot, messages: history, request: question,
-                                                      mode: mode, hasSelection: selection.length > 0, work: payload)
+                                                      mode: mode, hasSelection: selection.length > 0, work: payload,
+                                                      memory: self.memoryContext())
                         self.abortPreparation = nil
                         if !retrieval.consulted.isEmpty {
                             conversation.messages.append(AIChatMessage(role: "status", text: L10n.tr("ai.index.sources") + "\n" + retrieval.consulted.joined(separator: "\n")))
@@ -886,7 +924,7 @@ final class AIChatViewController: NSViewController {
             (payload, skipped) = work.payload(currentFile: url)
         }
         let prompt = try AIPrompt.make(snapshot: snapshot, messages: history, request: question, mode: mode,
-                                       hasSelection: selection.length > 0, work: payload)
+                                       hasSelection: selection.length > 0, work: payload, memory: memoryContext())
         return (prompt, snapshot, skipped)
     }
 
@@ -943,6 +981,8 @@ final class AIChatViewController: NSViewController {
             access.resume = continuation.session
             access.approvedTools = continuation.tools
         } else {
+            // 실제로 보내는 순간에 남긴다 — 준비 중에 취소되면 질문은 입력창으로 돌아가므로.
+            remember("user", question)
             // 질문에 적힌 `/이름` 중 실제로 있는 스킬만 쓰라고 일러둔다. 없는 이름은 그냥 글자로 둔다.
             let available = AISkillCatalog.skills(for: provider).map(\.name)
             let instructions = AISlashCommand.referencedSkills(in: question, available: available)
@@ -967,10 +1007,12 @@ final class AIChatViewController: NSViewController {
             case .success(let answer):
                 if mode == .guide {
                     conversation.messages.append(AIChatMessage(role: "assistant", text: answer))
+                    self.remember("assistant", answer)
                 } else {
                     do {
                         let edit = try AIPrompt.parseEdit(answer)
                         conversation.messages.append(AIChatMessage(role: "assistant", text: edit.explanation))
+                        self.remember("assistant", edit.explanation)
                         if let replacement = edit.replacement {
                             guard let doc = document, self.currentDocument?() === doc, snapshot.canApply(to: doc) else {
                                 throw AIError(message: L10n.tr("ai.editConflict"))
@@ -992,13 +1034,14 @@ final class AIChatViewController: NSViewController {
             }
             self.render()
             self.refreshWorkContext()
+            if case .success = result { self.summarizeMemory() }
         }
     }
 
     @objc func cancel() {
         let wasPreparing = summaryRequest != nil || preparingIndex
         if let retrieval {
-            conversation?.tokenUsage[AISettings.provider, default: 0] += retrieval.tokensUsed
+            conversation?.tokenUsage[provider, default: 0] += retrieval.tokensUsed
             retrieval.cancel()
         }
         retrieval = nil
@@ -1027,8 +1070,12 @@ final class AIChatViewController: NSViewController {
         }
     }
 
+    /// 탭 줄이 뒤쪽 탭의 응답 대기를 보여 줄 수 있게 알린다.
+    var onBusyChange: ((Bool) -> Void)?
+
     private func setBusy(_ busy: Bool) {
         isAwaitingResponse = busy
+        onBusyChange?(busy)
         options.setBusy(busy)
         loadingRow.isHidden = !busy
         if busy { responseProgress.startAnimation(nil) }
@@ -1055,8 +1102,8 @@ final class AIChatViewController: NSViewController {
         if let status = status { messages.append(AIChatMessage(role: "status", text: status)) }
         transcript.setMessages(messages)
         emptyState.isHidden = !messages.isEmpty || isAwaitingResponse
-        if !isSuspended { options.configure(provider: AISettings.provider, tokens: conversation?.tokenUsage[AISettings.provider]) }
-        options.setContext(conversation?.contextUsage[AISettings.provider])
+        if !isSuspended { options.configure(provider: provider, tokens: conversation?.tokenUsage[provider]) }
+        options.setContext(conversation?.contextUsage[provider])
     }
 }
 

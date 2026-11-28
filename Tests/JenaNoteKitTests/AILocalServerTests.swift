@@ -142,16 +142,13 @@ final class AILocalServerTests: XCTestCase {
         }
     }
 
-    func testChoosingLocalShowsRunControlsAndHidesCLIOnes() throws {
-        let previous = AISettings.provider
-        defer { AISettings.provider = previous }
-        AISettings.provider = .local
+    func testLocalRowShowsRunControlsAndHidesCLIOnes() throws {
         let settings = AISettingsViewController()
         settings.loadView()
-        func descendants(_ view: NSView) -> [NSView] { view.subviews.flatMap { [$0] + descendants($0) } }
-        let buttons = descendants(settings.view).compactMap { $0 as? NSButton }
-        XCTAssertFalse(try XCTUnwrap(buttons.first { $0.title == L10n.tr("ai.local.run") }).isHidden)
-        XCTAssertTrue(try XCTUnwrap(buttons.first { $0.title == L10n.tr("ai.install") }).isHidden)
-        XCTAssertTrue(try XCTUnwrap(buttons.first { $0.title == L10n.tr("ai.recheck") }).isHidden)
+        let row = try XCTUnwrap(settings.row(for: .local))
+        XCTAssertFalse(row.runButton.isHidden)
+        XCTAssertTrue(row.installButton.isHidden)
+        XCTAssertTrue(row.loginButton.isHidden)
+        XCTAssertTrue(row.checkButton.isHidden)
     }
 }

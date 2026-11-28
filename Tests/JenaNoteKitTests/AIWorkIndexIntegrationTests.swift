@@ -19,12 +19,10 @@ final class AIWorkIndexIntegrationTests: XCTestCase {
         try FileManager.default.createDirectory(at: root.appendingPathComponent("chapters"), withIntermediateDirectories: true)
         let automatic = AIWorkIndexStore.automaticPreparationEnabled
         AIWorkIndexStore.automaticPreparationEnabled = true
-        let provider = AISettings.provider
         let oldPath = AISettings.customPath(for: .claude)
         defer {
             AIWorkIndexStore.shared(for: root).cancel()
             AIWorkIndexStore.automaticPreparationEnabled = automatic
-            AISettings.provider = provider
             AISettings.setPath(oldPath, for: .claude)
             AIWorkContextWindowController.resetRegistryForTesting()
             try? FileManager.default.removeItem(at: root)
@@ -55,7 +53,6 @@ final class AIWorkIndexIntegrationTests: XCTestCase {
         """
         try script.write(to: executable, atomically: true, encoding: .utf8)
         try FileManager.default.setAttributes([.posixPermissions: 0o700], ofItemAtPath: executable.path)
-        AISettings.provider = .claude
         AISettings.setPath(executable.path, for: .claude)
         let localStore = AIWorkIndexStore.shared(for: root)
         localStore.availability = { .available }
@@ -66,7 +63,7 @@ final class AIWorkIndexIntegrationTests: XCTestCase {
         let document = MarkdownDocument()
         document.fileURL = root.appendingPathComponent("chapters/02.md")
         document.content = NSMutableAttributedString(string: "저장 전 열린 글")
-        let chat = AIChatViewController()
+        let chat = AIChatViewController(tab: AIChatTab(provider: .claude, number: 1))
         chat.currentDocument = { document }
         chat.switchDocument()
         let prepared = expectation(description: "Automatic preparation on document open")
@@ -95,7 +92,7 @@ final class AIWorkIndexIntegrationTests: XCTestCase {
         wait(for: [finished], timeout: 30)
         XCTAssertEqual(chat.sendButton.toolTip, L10n.tr("ai.send"))
         XCTAssertTrue(chat.options.modelPicker.isEnabled)
-        let conversation = AIConversationStore.shared.conversation(for: document)
+        let conversation = chat.tab.conversation
         XCTAssertTrue(conversation.messages.contains { $0.role == "assistant" && $0.text.contains("부활은 불가능해요") })
         XCTAssertEqual(conversation.tokenUsage[.claude], 30, "Small works send original evidence without an extra retrieval call")
         XCTAssertEqual(indexStore.index.passages.count, 4)

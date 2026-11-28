@@ -82,10 +82,6 @@ enum AISettings {
         provider == .local || executable(for: provider) != nil
     }
 
-    static var provider: AIProvider {
-        get { AIProvider(rawValue: UserDefaults.standard.string(forKey: "ai.provider") ?? "") ?? .claude }
-        set { UserDefaults.standard.set(newValue.rawValue, forKey: "ai.provider") }
-    }
     static func customPath(for provider: AIProvider) -> String {
         UserDefaults.standard.string(forKey: "ai.path.\(provider.rawValue)") ?? ""
     }

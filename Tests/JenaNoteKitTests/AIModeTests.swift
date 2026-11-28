@@ -5,17 +5,39 @@ import XCTest
 final class AIModeTests: XCTestCase {
     override func setUp() { super.setUp(); _ = NSApplication.shared }
 
-    func testConversationsFollowFilesAndSeparateUnsavedNotes() {
-        let store = AIConversationStore()
-        let a = MarkdownDocument(), b = MarkdownDocument()
-        let first = store.conversation(for: a)
-        first.messages.append(.init(role: "user", text: "Keep this conversation"))
-        XCTAssertFalse(first === store.conversation(for: b))
-        a.fileURL = URL(fileURLWithPath: "/tmp/\(UUID()).md")
-        XCTAssertTrue(first === store.conversation(for: a), "Save As must preserve an unsaved note's conversation")
-        let reopened = MarkdownDocument()
-        reopened.fileURL = a.fileURL
-        XCTAssertTrue(first === store.conversation(for: reopened), "Sidebar reopen should restore the file's conversation")
+    func testTabsBelongToTheWorkFolderAndSurviveDocumentChanges() {
+        let store = AIChatTabStore()
+        store.registeredFolders = { [URL(fileURLWithPath: "/tmp/works/등대지기"), URL(fileURLWithPath: "/tmp/works"),
+                                     URL(fileURLWithPath: "/tmp/essays")] }
+        let first = store.workspace(forKey: store.workKey(for: URL(fileURLWithPath: "/tmp/works/등대지기/1화.md")))
+        let tab = first.open(.claude)
+        tab.conversation.messages.append(.init(role: "user", text: "Keep this conversation"))
+        let second = store.workspace(forKey: store.workKey(for: URL(fileURLWithPath: "/tmp/works/등대지기/2부/5화.md")))
+        XCTAssertTrue(first === second, "Every episode of a work shares its tabs")
+        XCTAssertEqual(second.selected?.conversation.messages.count, 1)
+        XCTAssertEqual(store.workKey(for: URL(fileURLWithPath: "/tmp/works/마족/1화.md")),
+                       URL(fileURLWithPath: "/tmp/works").standardizedFileURL.resolvingSymlinksInPath().path,
+                       "The innermost registered folder is the work")
+        XCTAssertFalse(store.workspace(forKey: store.workKey(for: URL(fileURLWithPath: "/tmp/essays/a.md"))) === first)
+        XCTAssertEqual(store.workKey(for: nil), AIChatTabStore.outsideKey, "Unsaved notes share the outside group")
+        XCTAssertEqual(store.workKey(for: URL(fileURLWithPath: "/tmp/elsewhere/a.md")), AIChatTabStore.outsideKey)
+        XCTAssertEqual(store.workKey(for: URL(fileURLWithPath: "/tmp/works-old/a.md")), AIChatTabStore.outsideKey,
+                       "A folder name prefix is not containment")
+    }
+
+    func testTabsNumberRepeatsAndKeepTheirOwnModelAndPermission() {
+        let workspace = AIChatWorkspace(key: "w")
+        let a = workspace.open(.claude), b = workspace.open(.claude), c = workspace.open(.codex)
+        XCTAssertEqual([a.title, b.title, c.title], ["Claude Code", "Claude Code 2", "Codex (GPT)"])
+        XCTAssertTrue(workspace.selected === c)
+        a.conversation.model = "opus"
+        b.conversation.permission = .full
+        XCTAssertNotEqual(b.conversation.model, "opus")
+        XCTAssertEqual(a.conversation.permission, .approval)
+        workspace.close(c.id)
+        XCTAssertTrue(workspace.selected === b, "Closing the selected tab selects its neighbour")
+        workspace.close(a.id)
+        XCTAssertEqual(workspace.open(.claude).title, "Claude Code", "A freed number is reused")
     }
 
     func testSnapshotRejectsAnotherDocumentAndTextOrStyleChanges() {
@@ -102,7 +124,7 @@ final class AIModeTests: XCTestCase {
         let original = NSAttributedString(attributedString: document.content)
         controller.toggleAI(nil)
         XCTAssertTrue(controller.isAIActive)
-        XCTAssertNotNil(controller.aiChatVC)
+        XCTAssertNotNil(controller.aiPanel)
         XCTAssertNotNil(controller.editorVC.view.window, "The scroll editor must be attached while chatting")
         XCTAssertEqual(SettingsManager.shared.readingPageMode, .paged, "AI must not erase the user's page preference")
         let control = NSSegmentedControl()
@@ -141,12 +163,10 @@ final class AIModeTests: XCTestCase {
 
     func testChatDirectEditUsesCLIResponseAndDocumentUndo() throws {
         let previousPath = AISettings.customPath(for: .claude)
-        let previousProvider = AISettings.provider
         let directory = FileManager.default.temporaryDirectory.appendingPathComponent(UUID().uuidString)
         try FileManager.default.createDirectory(at: directory, withIntermediateDirectories: true)
         defer {
             AISettings.setPath(previousPath, for: .claude)
-            AISettings.provider = previousProvider
             try? FileManager.default.removeItem(at: directory)
         }
         let fixture = directory.appendingPathComponent("claude")
@@ -155,7 +175,6 @@ final class AIModeTests: XCTestCase {
         let script = "#!/bin/sh\ncat >/dev/null\nsleep 0.2\nprintf '%s' " + AITerminal.quote(response) + "\n"
         try script.write(to: fixture, atomically: true, encoding: .utf8)
         try FileManager.default.setAttributes([.posixPermissions: 0o700], ofItemAtPath: fixture.path)
-        AISettings.provider = .claude
         AISettings.setPath(fixture.path, for: .claude)
         let document = MarkdownDocument()
         document.content = NSMutableAttributedString(attributedString: MarkdownSerializer.parse("앞 원문 뒤"))
@@ -167,9 +186,12 @@ final class AIModeTests: XCTestCase {
         window.setContentSize(NSSize(width: 1100, height: 760))
         controller.editorVC.loadContent(of: document)
         controller.selectDocumentRange(NSRange(location: 2, length: 2))
+        AIChatTabStore.shared.reset()
         controller.toggleAI(nil)
+        XCTAssertNil(controller.aiChatVC, "With no default AI the panel starts by asking which AI to open")
+        controller.aiPanel?.open(.claude)
         let chat = try XCTUnwrap(controller.aiChatVC)
-        AIConversationStore.shared.conversation(for: document).mode = .edit
+        chat.tab.conversation.permission = .edit
         func descendants(_ view: NSView) -> [NSView] { view.subviews.flatMap { [$0] + descendants($0) } }
         let input = try XCTUnwrap(descendants(chat.view).compactMap { $0 as? NSTextView }.first { $0.isEditable })
         input.string = "선택한 부분을 수정해줘"
@@ -199,67 +221,79 @@ final class AIModeTests: XCTestCase {
         }
     }
 
-    func testSettingsRecheckRequiresAnActualSuccessfulResponse() throws {
-        let previousPath = AISettings.customPath(for: .claude)
-        let previousProvider = AISettings.provider
+    private func withFixture(_ provider: AIProvider, script: String, _ body: (URL) throws -> Void) throws {
+        let previousPath = AISettings.customPath(for: provider)
         let directory = FileManager.default.temporaryDirectory.appendingPathComponent(UUID().uuidString)
         try FileManager.default.createDirectory(at: directory, withIntermediateDirectories: true)
         defer {
-            AISettings.setPath(previousPath, for: .claude)
-            AISettings.provider = previousProvider
+            AISettings.setPath(previousPath, for: provider)
             try? FileManager.default.removeItem(at: directory)
         }
-        let fixture = directory.appendingPathComponent("claude")
-        let script = "#!/bin/sh\nif [ \"$1\" = \"--version\" ]; then echo fixture-1; else cat >/dev/null; echo '{\"result\":\"JENANOTE_OK\"}'; fi\n"
+        let fixture = directory.appendingPathComponent(provider.rawValue)
         try script.write(to: fixture, atomically: true, encoding: .utf8)
         try FileManager.default.setAttributes([.posixPermissions: 0o700], ofItemAtPath: fixture.path)
-        AISettings.provider = .claude
-        AISettings.setPath(fixture.path, for: .claude)
-        let settings = AISettingsViewController()
-        let window = NSWindow(contentRect: .init(x: 0, y: 0, width: 620, height: 440),
-                              styleMask: [.titled], backing: .buffered, defer: false)
-        window.isReleasedWhenClosed = false
-        window.contentViewController = settings
-        window.setContentSize(.init(width: 620, height: 440))
-        defer { window.close() }
-        func descendants(_ view: NSView) -> [NSView] { view.subviews.flatMap { [$0] + descendants($0) } }
-        let controls = descendants(settings.view)
-        let recheck = try XCTUnwrap(controls.compactMap { $0 as? NSButton }.first { $0.title == L10n.tr("ai.recheck") })
-        let login = try XCTUnwrap(controls.compactMap { $0 as? NSButton }.first { $0.title == L10n.tr("ai.login") })
-        XCTAssertTrue(login.isEnabled)
-        recheck.performClick(nil)
-        XCTAssertFalse(login.isEnabled, "Do not start a second login while checking the existing session")
-        XCTAssertFalse(recheck.isEnabled, "Checking must not be represented as connected")
+        AISettings.setPath(fixture.path, for: provider)
+        try body(fixture)
+    }
+
+    private func waitUntil(_ condition: () -> Bool) {
         let deadline = Date().addingTimeInterval(4)
-        while !recheck.isEnabled && Date() < deadline { RunLoop.current.run(until: Date().addingTimeInterval(0.02)) }
-        let labels = controls.compactMap { $0 as? NSTextField }.map(\.stringValue)
-        XCTAssertTrue(labels.contains { $0.contains(L10n.tr("ai.connected")) })
-        window.layoutIfNeeded()
-        XCTAssertGreaterThan(recheck.frame.width, 20)
-        XCTAssertFalse(login.isEnabled, "A successful CLI request must disable redundant login")
-        XCTAssertEqual(login.title, L10n.tr("ai.loggedIn"))
+        while !condition() && Date() < deadline { RunLoop.current.run(until: Date().addingTimeInterval(0.02)) }
+    }
 
-        let provider = try XCTUnwrap(controls.compactMap { $0 as? NSPopUpButton }.first)
-        provider.selectItem(at: 1)
-        NSApp.sendAction(try XCTUnwrap(provider.action), to: provider.target, from: provider)
-        provider.selectItem(at: 0)
-        NSApp.sendAction(try XCTUnwrap(provider.action), to: provider.target, from: provider)
-        XCTAssertFalse(login.isEnabled, "Switching providers must preserve the verified provider's state")
+    func testLoginStatusParsing() {
+        XCTAssertEqual(AIProviderStatus.isLoggedIn(provider: .claude, status: 0, stdout: "{\"loggedIn\": true}"), true)
+        XCTAssertEqual(AIProviderStatus.isLoggedIn(provider: .claude, status: 0, stdout: "{\"loggedIn\": false}"), false)
+        XCTAssertEqual(AIProviderStatus.isLoggedIn(provider: .claude, status: 1, stdout: "error"), false)
+        XCTAssertEqual(AIProviderStatus.isLoggedIn(provider: .codex, status: 0, stdout: "Logged in using ChatGPT"), true)
+        XCTAssertEqual(AIProviderStatus.isLoggedIn(provider: .codex, status: 1, stdout: "Not logged in"), false)
+        XCTAssertNil(AIProviderStatus.statusArguments(for: .gemini), "Gemini has no free status command")
+    }
 
-        let path = try XCTUnwrap(controls.compactMap { $0 as? NSTextField }.first { $0.placeholderString == L10n.tr("ai.pathPlaceholder") })
-        path.stringValue = "/bin/sh"
-        NSApp.sendAction(try XCTUnwrap(path.action), to: path.target, from: path)
-        XCTAssertTrue(login.isEnabled, "A different executable must not inherit verified credentials")
-        path.stringValue = fixture.path
-        NSApp.sendAction(try XCTUnwrap(path.action), to: path.target, from: path)
-        XCTAssertFalse(login.isEnabled)
+    /// Claude reports login without spending quota; the row follows it and offers login only when needed.
+    func testSettingsShowClaudeLoginFromItsStatusCommand() throws {
+        let loggedOut = "#!/bin/sh\nif [ \"$1 $2\" = \"auth status\" ]; then echo '{\"loggedIn\": false}'; exit 1; fi\nexit 2\n"
+        try withFixture(.claude, script: loggedOut) { fixture in
+            let settings = AISettingsViewController()
+            settings.loadView()
+            let row = try XCTUnwrap(settings.row(for: .claude))
+            waitUntil { row.state != .checking }
+            XCTAssertEqual(row.state, .loggedOut)
+            XCTAssertFalse(row.loginButton.isHidden)
+            XCTAssertTrue(row.checkButton.isHidden, "Claude needs no paid recheck")
+            XCTAssertTrue(row.detail.stringValue.contains(fixture.path))
+            try "#!/bin/sh\necho '{\"loggedIn\": true}'\n".write(to: fixture, atomically: false, encoding: .utf8)
+            settings.refreshAll()
+            waitUntil { row.state != .checking }
+            XCTAssertEqual(row.state, .loggedIn)
+            XCTAssertTrue(row.loginButton.isHidden)
+        }
+    }
 
-        try "#!/bin/sh\nexit 1\n".write(to: fixture, atomically: false, encoding: .utf8)
-        recheck.performClick(nil)
-        let failureDeadline = Date().addingTimeInterval(4)
-        while !recheck.isEnabled && Date() < failureDeadline { RunLoop.current.run(until: Date().addingTimeInterval(0.02)) }
-        XCTAssertTrue(login.isEnabled, "A failed recheck must allow reauthentication")
-        XCTAssertEqual(login.title, L10n.tr("ai.login"))
+    /// Gemini has no status command: it stays unknown until a recheck gets a real answer.
+    func testSettingsRecheckRequiresAnActualSuccessfulResponse() throws {
+        let ok = "#!/bin/sh\ncat >/dev/null\necho '{\"response\":\"JENANOTE_OK\"}'\n"
+        try withFixture(.gemini, script: ok) { fixture in
+            let settings = AISettingsViewController()
+            settings.loadView()
+            let row = try XCTUnwrap(settings.row(for: .gemini))
+            XCTAssertEqual(row.state, .unknown)
+            XCTAssertFalse(row.checkButton.isHidden)
+            XCTAssertFalse(row.loginButton.isHidden)
+            row.checkButton.performClick(nil)
+            waitUntil { row.state != .checking }
+            XCTAssertEqual(row.state, .loggedIn, row.detail.stringValue)
+            XCTAssertTrue(row.loginButton.isHidden, "A successful request makes login redundant")
+
+            try "#!/bin/sh\nexit 1\n".write(to: fixture, atomically: false, encoding: .utf8)
+            let fresh = AISettingsViewController()
+            fresh.loadView()
+            let failing = try XCTUnwrap(fresh.row(for: .gemini))
+            failing.checkButton.performClick(nil)
+            waitUntil { failing.state != .checking }
+            if case .failed = failing.state {} else { XCTFail("A failed recheck must not look logged in: \(failing.state)") }
+            XCTAssertFalse(failing.loginButton.isHidden, "A failed recheck must allow reauthentication")
+        }
     }
 
     func testLargeRewriteStopsBeforeExpensiveDiff() {

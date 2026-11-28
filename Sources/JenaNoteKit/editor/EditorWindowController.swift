@@ -14,7 +14,9 @@ class EditorWindowController: NSWindowController {
     private var lastNotifiedMissingURL: URL?
     private var readerCountWork: DispatchWorkItem?
     private var charCountGeneration = 0
-    private(set) var aiChatVC: AIChatViewController?
+    private(set) var aiPanel: AIChatPanelController?
+    /// 지금 보이는 AI 탭의 대화창
+    var aiChatVC: AIChatViewController? { aiPanel?.activeChat }
     var proofreadingController: AIProofreadingController?
     var proofreadingService = AISelectionProofreader()
     private(set) var isAIActive = false
@@ -224,9 +226,6 @@ class EditorWindowController: NSWindowController {
                 proofreadingController?.cancel()
                 punctuationController.reset()
             }
-            if let old = super.document as? MarkdownDocument, isAIActive {
-                _ = AIConversationStore.shared.conversation(for: old)
-            }
             if super.document != nil { positionProvider?.flushPositionChange() }
             super.document = newValue
             sourcePreview?.setDocument(newValue as? MarkdownDocument)
@@ -248,7 +247,7 @@ class EditorWindowController: NSWindowController {
                 updateCharCount(for: doc.content.string)
             }
             updateSidebarSelection()
-            aiChatVC?.switchDocument()
+            aiPanel?.switchDocument()
             AIWorkIndexStore.prepareDocument((newValue as? MarkdownDocument)?.fileURL)
             workIndexChanged()
         }
@@ -311,15 +310,15 @@ class EditorWindowController: NSWindowController {
     @objc func toggleAI(_ sender: Any?) {
         if isShowingSource { hideMarkdownSource() }
         if isAIActive {
-            aiChatVC?.suspend()
-            if let chat = aiChatVC {
-                aiPanelWidth = min(max(chat.view.bounds.width, AIChatViewController.minimumPanelWidth),
+            aiPanel?.suspend()
+            if let panel = aiPanel {
+                aiPanelWidth = min(max(panel.view.bounds.width, AIChatViewController.minimumPanelWidth),
                                    AIChatViewController.maximumPanelWidth)
             }
-            if let item = splitVC.splitViewItems.first(where: { $0.viewController === aiChatVC }) {
+            if let item = splitVC.splitViewItems.first(where: { $0.viewController === aiPanel }) {
                 splitVC.removeSplitViewItem(item)
             }
-            aiChatVC = nil
+            aiPanel = nil
             isAIActive = false
             if let size = previousMinimumSize { window?.minSize = size }
             readerToolbar?.setAIActive(false)
@@ -334,7 +333,7 @@ class EditorWindowController: NSWindowController {
             editorVC.textView.setSelectedRange(selection)
         }
         readerToolbar?.setAIActive(true)
-        let chat = AIChatViewController()
+        let chat = AIChatPanelController()
         chat.currentDocument = { [weak self] in self?.document as? MarkdownDocument }
         chat.currentSelection = { [weak self] in
             guard let self = self, !self.isShowingSource else { return NSRange(location: 0, length: 0) }
@@ -355,7 +354,7 @@ class EditorWindowController: NSWindowController {
             self.editorVC.textView.setSelectedRange(NSRange(location: range.location, length: replacement.length))
             self.editorVC.textView.scrollRangeToVisible(NSRange(location: range.location, length: replacement.length))
         }
-        aiChatVC = chat
+        aiPanel = chat
         let item = NSSplitViewItem(viewController: chat)
         item.minimumThickness = AIChatViewController.minimumPanelWidth
         item.maximumThickness = AIChatViewController.maximumPanelWidth
@@ -382,10 +381,7 @@ class EditorWindowController: NSWindowController {
         sourcePreview?.suspend()
         positionProvider?.flushPositionChange()
         bookmarkPopover?.performClose(nil)
-        aiChatVC?.suspend()
-        if let doc = document as? MarkdownDocument, isAIActive {
-            _ = AIConversationStore.shared.conversation(for: doc)
-        }
+        aiPanel?.suspend()
     }
 
     // MARK: - Sidebar Toggle

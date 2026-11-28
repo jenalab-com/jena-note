@@ -53,7 +53,7 @@ final class AIChatLayoutTests: XCTestCase {
         controller.editorVC.loadContent(of: document)
         controller.toggleAI(nil)
         window.layoutIfNeeded()
-        let chat = try XCTUnwrap(controller.aiChatVC)
+        let chat = try XCTUnwrap(controller.aiPanel)
         let split = try XCTUnwrap(chat.parent as? NSSplitViewController)
         let item = try XCTUnwrap(split.splitViewItems.last)
         let initial = chat.view.bounds.width
@@ -70,6 +70,6 @@ final class AIChatLayoutTests: XCTestCase {
         controller.toggleAI(nil)
         controller.toggleAI(nil)
         window.layoutIfNeeded()
-        XCTAssertEqual(controller.aiChatVC!.view.bounds.width, width, accuracy: 2)
+        XCTAssertEqual(controller.aiPanel!.view.bounds.width, width, accuracy: 2)
     }
 }

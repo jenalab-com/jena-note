@@ -45,11 +45,11 @@ final class AIChatComposerTests: XCTestCase {
     func testComposerContainsAllControlsAndFitsNarrowAndWidePanels() throws {
         let doc = MarkdownDocument()
         doc.content = NSMutableAttributedString(string: "본문")
-        AIConversationStore.shared.conversation(for: doc).messages = [
+        let chat = AIChatViewController(tab: AIChatTab(provider: .claude, number: 1))
+        chat.tab.conversation.messages = [
             AIChatMessage(role: "user", text: "이 장면의 대화를 조금 더 자연스럽게 다듬어줘."),
             AIChatMessage(role: "assistant", text: "인물의 말투는 유지하면서, 반복되는 설명을 줄이면 대화가 더 자연스럽게 이어져요.")
         ]
-        let chat = AIChatViewController()
         chat.currentDocument = { doc }
         chat.switchDocument()
         defer { chat.suspend() }

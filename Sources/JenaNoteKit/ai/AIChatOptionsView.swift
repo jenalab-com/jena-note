@@ -125,7 +125,16 @@ final class AIChatOptionsView: NSStackView {
     required init?(coder: NSCoder) { fatalError("init(coder:) has not been implemented") }
     deinit { client?.cancel(); countdownTimer?.invalidate() }
 
-    var selectedModel: String { AISettings.model(for: provider) }
+    /// 모델은 탭의 대화가 갖는다. 대화가 없으면 AI 별 마지막 선택을 쓴다.
+    weak var conversation: AIConversation?
+    var selectedModel: String { conversation?.model ?? AISettings.model(for: provider) }
+
+    private func storeModel(_ model: String, for provider: AIProvider) {
+        let model = model.trimmingCharacters(in: .whitespacesAndNewlines)
+        if let conversation, conversation.provider == provider { conversation.model = model }
+        // 새 탭은 이 AI 에서 마지막으로 고른 모델로 시작한다.
+        AISettings.setModel(model, for: provider)
+    }
 
     func configure(provider: AIProvider, tokens: Int?) {
         if countdownTimer == nil {
@@ -178,7 +187,7 @@ final class AIChatOptionsView: NSStackView {
     func suspend() { countdownTimer?.invalidate(); countdownTimer = nil; usagePopover.close(); generation = UUID(); client?.cancel(); client = nil; identity = "" }
 
     private func updateModels() {
-        let current = AISettings.model(for: provider)
+        let current = selectedModel
         var ids = metadata.models.map(\.id)
         if ids.isEmpty {
             switch provider {
@@ -263,7 +272,7 @@ final class AIChatOptionsView: NSStackView {
 
     @objc private func modelChanged() {
         if let model = modelPicker.selectedItem?.representedObject as? String {
-            AISettings.setModel(model, for: provider)
+            storeModel(model, for: provider)
             updateModels()
             return
         }
@@ -276,12 +285,12 @@ final class AIChatOptionsView: NSStackView {
         alert.addButton(withTitle: L10n.tr("ai.composer.apply"))
         alert.addButton(withTitle: L10n.tr("ai.work.cancel"))
         let field = NSTextField(frame: NSRect(x: 0, y: 0, width: 260, height: 24))
-        field.stringValue = AISettings.model(for: selectedProvider)
+        field.stringValue = selectedModel
         field.setAccessibilityLabel(L10n.tr("ai.model"))
         alert.accessoryView = field
         alert.beginSheetModal(for: window) { [weak self] response in
             guard response == .alertFirstButtonReturn, let self, self.provider == selectedProvider else { return }
-            AISettings.setModel(field.stringValue.trimmingCharacters(in: .whitespacesAndNewlines), for: selectedProvider)
+            self.storeModel(field.stringValue, for: selectedProvider)
             self.updateModels()
         }
         alert.window.makeFirstResponder(field)

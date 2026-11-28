@@ -68,7 +68,7 @@ final class AIWorkContextBarTests: XCTestCase {
     /// A chat panel showing `document`, with presenting intercepted.
     private func makeChat(showing document: MarkdownDocument,
                           presented: @escaping (AIWorkContextWindowController) -> Void) -> AIChatViewController {
-        let chat = AIChatViewController()
+        let chat = AIChatViewController(tab: AIChatTab(provider: .claude, number: 1))
         chat.currentDocument = { document }
         chat.windowPresenter = { presented($0 as! AIWorkContextWindowController) }
         chat.switchDocument()
@@ -121,7 +121,7 @@ final class AIWorkContextBarTests: XCTestCase {
         let backup = jenanote.appendingPathComponent(AIWorkContext.fileName + ".bak")
         XCTAssertEqual(try String(contentsOf: backup, encoding: .utf8), "{ not json")
         // The move is stated in the conversation (minor: corrupt reset status line).
-        XCTAssertTrue(AIConversationStore.shared.conversation(for: brokenDocument).messages.contains {
+        XCTAssertTrue(corrupt.tab.conversation.messages.contains {
             $0.role == "status" && $0.text == L10n.tr("ai.work.corruptMoved")
         })
 
@@ -190,16 +190,13 @@ final class AIWorkContextBarTests: XCTestCase {
 
     /// Points the claude provider at an executable fixture next to `root` (restored on teardown).
     private func useFakeClaude(near root: URL) throws {
-        let previousProvider = AISettings.provider
         let previousPath = AISettings.customPath(for: .claude)
         let fixture = root.deletingLastPathComponent().appendingPathComponent("claude")
         try "#!/bin/sh\nexit 0\n".write(to: fixture, atomically: true, encoding: .utf8)
         try FileManager.default.setAttributes([.posixPermissions: 0o700], ofItemAtPath: fixture.path)
-        AISettings.provider = .claude
         AISettings.setPath(fixture.path, for: .claude)
         addTeardownBlock {
             AISettings.setPath(previousPath, for: .claude)
-            AISettings.provider = previousProvider
         }
     }
 
@@ -215,7 +212,7 @@ final class AIWorkContextBarTests: XCTestCase {
         let b = try makeStoredWork("작품B", generator: ImmediateGenerator())
         var shown = document(at: a.file)
         var presented: AIWorkContextWindowController?
-        let chat = AIChatViewController()
+        let chat = AIChatViewController(tab: AIChatTab(provider: .claude, number: 1))
         chat.currentDocument = { shown }
         chat.windowPresenter = { presented = $0 as? AIWorkContextWindowController }
         chat.switchDocument()
@@ -481,7 +478,7 @@ final class AIWorkContextBarTests: XCTestCase {
     }
 
     func testWorkContextSitsInsideComposerAboveInput() throws {
-        let chat = AIChatViewController()
+        let chat = AIChatViewController(tab: AIChatTab(provider: .claude, number: 1))
         chat.view.frame = NSRect(x: 0, y: 0, width: 300, height: 700)
         let stack = try XCTUnwrap(chat.composer.subviews.compactMap { $0 as? NSStackView }.first)
         XCTAssertTrue(stack.arrangedSubviews.first === chat.workBar)
