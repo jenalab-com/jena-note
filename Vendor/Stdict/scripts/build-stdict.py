@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
-"""표준국어대사전 XML에서 교정에 쓰는 것만 뽑는다. 뜻풀이·예문·발음은 옮기지 않는다.
+"""표준국어대사전 내려받기 자료에서 교정에 쓰는 것만 뽑는다. 뜻풀이·예문·발음은 옮기지 않는다.
 
-사용: build-stdict.py <XML 폴더> [저장소 루트]
+사용: build-stdict.py <내려받은 폴더(JSON 또는 옛 XML)> [저장소 루트]
   Sources/JenaNoteKit/Resources/Orthography/stdict-words.txt    바른 낱말(단위가 「단어」인 표제어), 한 줄에 하나
   Sources/JenaNoteKit/Resources/Orthography/stdict-phrases.txt  띄어 쓰되 붙여 써도 되는 구(표제어의 `^`), 붙인 꼴로
   Sources/JenaNoteKit/Resources/Orthography/stdict-loanwords.txt  그 가운데 어종이 「외래어」인 낱말
@@ -11,6 +11,7 @@
 같은 꼴에 뜻이 있는 표제어가 하나라도 있으면 바른 낱말이고 버릴 표기에는 넣지 않는다(`삼춘`: 삼촌의 잘못 / 봄의 석 달).
 """
 import glob
+import json
 import os
 import re
 import sys
@@ -35,28 +36,48 @@ def target(definition):
     return clean(match.group(1)) if match else None
 
 
+def records(folder):
+    """표제어마다 (표제어, 단위, 어종, 품사들, 뜻풀이들). 국립국어원 「사전 내려받기」의 JSON과 옛 XML을 모두 읽는다."""
+    paths = sorted(glob.glob(os.path.join(folder, "*.json")))
+    if paths:
+        for path in paths:
+            for item in json.load(open(path, encoding="utf-8"))["channel"]["item"]:
+                info = item["word_info"]
+                parts_of_speech, definitions = [], []
+                for part in info.get("pos_info", []):
+                    parts_of_speech.append(part.get("pos", ""))
+                    for pattern in part.get("comm_pattern_info", []):
+                        for sense in pattern.get("sense_info", []):
+                            # `definition`은 가리키는 표제어가 빠진 경우가 있다(`→ .`). 원문에는 남아 있다.
+                            definitions.append(sense.get("definition_original") or sense.get("definition", ""))
+                yield info.get("word", ""), info.get("word_unit", ""), info.get("word_type", ""), parts_of_speech, definitions
+        return
+    for path in sorted(glob.glob(os.path.join(folder, "*.xml"))):
+        for match in ITEM.finditer(open(path, encoding="utf-8").read()):
+            item = re.sub(r"<relation_info>.*?</relation_info>", "", match.group(1), flags=re.S)
+            head = item.split("<pos_info>")[0]
+            yield ((values("word", head) or [""])[0], (values("word_unit", head) or [""])[0], (values("word_type", head) or [""])[0],
+                   values("pos", item), values("definition", item))
+
+
 words, phrases, redirects, parts, loanwords, adverbs = {}, set(), {}, {}, set(), set()
-for path in sorted(glob.glob(os.path.join(source, "*.xml"))):
-    for match in ITEM.finditer(open(path, encoding="utf-8").read()):
-        item = re.sub(r"<relation_info>.*?</relation_info>", "", match.group(1), flags=re.S)
-        head = item.split("<pos_info>")[0]
-        word, unit = (values("word", head) or [""])[0], (values("word_unit", head) or [""])[0]
-        form = clean(word)
-        if unit not in ("단어", "구") or not re.fullmatch("[가-힣]+", form):
-            continue
-        definitions = values("definition", item)
-        targets = [target(d) for d in definitions]
-        if definitions and all(targets):
-            redirects.setdefault(form, set()).add(targets[0])
-            parts.setdefault(form, (values("pos", item) or [""])[0])
-        elif unit == "단어":
-            words[form] = (values("pos", item) or [""])[0]
-            if (values("word_type", head) or [""])[0] == "외래어":
-                loanwords.add(form)
-            if "부사" in values("pos", item):
-                adverbs.add(form)
-        else:
-            phrases.add(form)
+for word, unit, word_type, parts_of_speech, definitions in records(source):
+    form = clean(word)
+    if unit not in ("단어", "구") or not re.fullmatch("[가-힣]+", form):
+        continue
+    targets = [target(d) for d in definitions]
+    first = (parts_of_speech or [""])[0]
+    if definitions and all(targets):
+        redirects.setdefault(form, set()).add(targets[0])
+        parts.setdefault(form, first)
+    elif unit == "단어":
+        words[form] = first
+        if word_type == "외래어":
+            loanwords.add(form)
+        if "부사" in parts_of_speech:
+            adverbs.add(form)
+    else:
+        phrases.add(form)
 
 phrases -= set(words)
 safe = {form: next(iter(found)) for form, found in redirects.items()

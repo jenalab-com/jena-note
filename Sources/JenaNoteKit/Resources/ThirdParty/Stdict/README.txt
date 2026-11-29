@@ -1,10 +1,9 @@
 JenaNote's Korean proofreading uses word lists derived from the Standard Korean
 Language Dictionary (표준국어대사전) of the National Institute of Korean Language
-(국립국어원), https://stdict.korean.go.kr
+(국립국어원), https://kdict.korean.go.kr/standard/main/main.do
 
-Source data: the dictionary's XML export of 2019-06-25, as archived at
-https://github.com/spellcheck-ko/korean-dict-nikl-stdict
-(commit 3bac283568a6a2ef5e2645a752fd011de56893a2)
+Source data: the dictionary's full download (사전 내려받기, JSON) of 2026-11-06,
+436,588 entries.
 
 License: Creative Commons Attribution-ShareAlike 2.0 Korea (CC BY-SA 2.0 KR)
 https://creativecommons.org/licenses/by-sa/2.0/kr/

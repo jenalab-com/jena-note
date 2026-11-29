@@ -1,13 +1,18 @@
 {
   "name": "표준국어대사전 (Standard Korean Language Dictionary)",
   "publisher": "국립국어원 (National Institute of Korean Language)",
-  "homepage": "https://stdict.korean.go.kr",
-  "repository": "https://github.com/spellcheck-ko/korean-dict-nikl-stdict",
-  "commit": "3bac283568a6a2ef5e2645a752fd011de56893a2",
-  "data_date": "2019-06-25",
-  "entries": 434240,
+  "homepage": "https://kdict.korean.go.kr/standard/main/main.do",
+  "source": "사전 내려받기 (full download, JSON)",
+  "data_date": "2026-11-06",
+  "entries": 436588,
   "license": "CC BY-SA 2.0 KR",
   "license_url": "https://creativecommons.org/licenses/by-sa/2.0/kr/",
+  "license_note": "Examples that cite a source belong to their authors and are not covered; none are redistributed here.",
+  "previous": {
+    "data_date": "2019-06-25",
+    "repository": "https://github.com/spellcheck-ko/korean-dict-nikl-stdict",
+    "commit": "3bac283568a6a2ef5e2645a752fd011de56893a2"
+  },
   "derived_files": [
     "Sources/JenaNoteKit/Resources/Orthography/stdict-words.txt",
     "Sources/JenaNoteKit/Resources/Orthography/stdict-phrases.txt",
@@ -16,6 +21,7 @@
     "Sources/JenaNoteKit/Resources/Orthography/stdict-redirects.dict",
     "Vendor/Stdict/redirects.tsv",
     "Tests/JenaNoteKitTests/Orthography/stdict-redirects.tsv",
-    "Tests/JenaNoteKitTests/Orthography/stdict-examples.tsv"
+    "Tests/JenaNoteKitTests/Orthography/stdict-examples.tsv",
+    "Tests/JenaNoteKitTests/Orthography/stdict-additions.tsv"
   ]
 }

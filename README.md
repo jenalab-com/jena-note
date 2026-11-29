@@ -174,7 +174,7 @@ Text checking uses [Kiwi](https://github.com/bab2min/Kiwi) 0.24.1 and its base m
 
 ### Standard Korean Language Dictionary
 
-The word lists used for checking (`Sources/JenaNoteKit/Resources/Orthography/stdict-*`) are derived from the headwords of the [Standard Korean Language Dictionary](https://stdict.korean.go.kr) of the National Institute of Korean Language (2019-06-25 edition) and are distributed under [CC BY-SA 2.0 KR](https://creativecommons.org/licenses/by-sa/2.0/kr/). Definitions are not included. How the lists are made is described in `Vendor/Stdict/`.
+The word lists used for checking (`Sources/JenaNoteKit/Resources/Orthography/stdict-*`) are derived from the headwords of the [Standard Korean Language Dictionary](https://stdict.korean.go.kr) of the National Institute of Korean Language (2026-11-06 edition) and are distributed under [CC BY-SA 2.0 KR](https://creativecommons.org/licenses/by-sa/2.0/kr/). Definitions are not included. How the lists are made is described in `Vendor/Stdict/`.
 
 ### Bundled font
 

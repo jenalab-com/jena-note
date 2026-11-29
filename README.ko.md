@@ -170,7 +170,7 @@ assets/             README 스크린샷·데모 GIF
 
 ### 표준국어대사전
 
-검사에 쓰는 낱말 목록(`Sources/JenaNoteKit/Resources/Orthography/stdict-*`)은 국립국어원 [표준국어대사전](https://stdict.korean.go.kr)(2019-06-25 판)의 표제어에서 뽑았으며 [CC BY-SA 2.0 KR](https://creativecommons.org/licenses/by-sa/2.0/kr/) 조건으로 배포합니다. 뜻풀이는 포함하지 않습니다. 만드는 방법은 `Vendor/Stdict/`에 있습니다.
+검사에 쓰는 낱말 목록(`Sources/JenaNoteKit/Resources/Orthography/stdict-*`)은 국립국어원 [표준국어대사전](https://stdict.korean.go.kr)(2026-11-06 판)의 표제어에서 뽑았으며 [CC BY-SA 2.0 KR](https://creativecommons.org/licenses/by-sa/2.0/kr/) 조건으로 배포합니다. 뜻풀이는 포함하지 않습니다. 만드는 방법은 `Vendor/Stdict/`에 있습니다.
 
 ### Kiwi 한국어 형태소 분석기
 

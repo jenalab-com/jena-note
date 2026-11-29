@@ -82,6 +82,11 @@ final class OrthographyRegulationTests: XCTestCase {
         try await verify("particles.tsv", minimum: 20)
     }
 
+    /// 2019년 판 뒤에 사전에 오른 낱말(`안개등`, `사제간`, `가다오다`): 옛 목록으로는 쪼개자고 하던 것들이다.
+    func testWordsAddedToTheDictionaryAreKept() async throws {
+        try await verify("stdict-additions.tsv", minimum: 40)
+    }
+
     /// 표준국어대사전의 예문: 드문 낱말이 든 바른 문장을 그대로 두는지 본다.
     func testStandardDictionaryExamplesAreLeftAlone() async throws {
         try await verify("stdict-examples.tsv", minimum: 2900)

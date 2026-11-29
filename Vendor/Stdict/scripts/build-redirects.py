@@ -11,6 +11,8 @@
   1. 명사·부사, 세 음절 이상. 용언은 활용형까지 맞춰야 해서 넣지 않는다. 두 음절은 다른 말과 겹치기 쉽다.
   2. 바른 표기와 자모가 둘 이하로 다르다(으례→으레, 미류나무→미루나무). 더 멀면 다른 낱말이다(묏밭→화전).
   3. Kiwi가 그 꼴을 이름으로 알거나(대부동, 돈부리), 아는 말들의 구로 읽으면(쓸물 = 쓰- + -ㄹ + 물) 넣지 않는다.
+     아는 명사에 새말을 잘 만드는 접미사가 붙은 꼴도 넣지 않는다. 사전의 그 표제어와 다른 말일 수 있다
+     (수립자: 사전은 「수입자(水粒子)」의 비표준어로 싣지만 「수립(樹立) + -자」로도 읽힌다. 호남성: 후난성 / 호남 + -성).
   4. 규정 사전(*.dict)이 이미 다루는 표기, 규정이 바른 표기로 든 꼴은 넣지 않는다.
   5. 바른 표기는 Kiwi가 아는 낱말이어야 한다. 모르는 말을 새로 등록하면 통계가 없어 오타 교정이 그리로 쏠린다.
 """
@@ -23,6 +25,9 @@ output = os.path.join(root, "Sources/JenaNoteKit/Resources/Orthography")
 INITIALS, VOWELS = "ㄱㄲㄴㄷㄸㄹㅁㅂㅃㅅㅆㅇㅈㅉㅊㅋㅌㅍㅎ", "ㅏㅐㅑㅒㅓㅔㅕㅖㅗㅘㅙㅚㅛㅜㅝㅞㅟㅠㅡㅢㅣ"
 FINALS = [""] + list("ㄱㄲㄳㄴㄵㄶㄷㄹㄺㄻㄼㄽㄾㄿㅀㅁㅂㅄㅅㅆㅇㅈㅊㅋㅌㅍㅎ")
 TAGS = {"명사": "NNG", "부사": "MAG"}
+PRODUCTIVE = set("자 성 적 화 가 인 권 계 론 학 식 형 용 급 별 상 들 님".split())
+# 다른 뜻으로도 쓰는 표기.
+EXCLUDED = {"카추샤": "사전은 「카투사」의 비표준어로 싣지만 러시아 노래·로켓 이름(카튜샤)으로도 쓴다"}
 
 
 def letters(word):
@@ -67,7 +72,8 @@ for line in open(sys.argv[1], encoding="utf-8"):
     name = len(tokens) == 1 and tokens[0][1] == "NNP" and tokens[0][2] == "1"
     phrase = all(token[2] == "1" for token in tokens) and any(
         not (token[1].startswith("N") or token[1] in ("XSN", "XPN", "MAG", "MM", "XR")) for token in tokens)
-    if name or phrase:
+    coined = all(token[2] == "1" for token in tokens) and len(tokens) > 1 and tokens[-1][1] == "XSN" and tokens[-1][0] in PRODUCTIVE
+    if name or phrase or coined or form in EXCLUDED:
         dropped["이름·구로 읽힘"] += 1
         continue
     if form in taken or target in taken:
@@ -81,7 +87,7 @@ for line in open(sys.argv[1], encoding="utf-8"):
     kept.append((form, target, words[0][1] if words[0][1] != "NNP" else TAGS[part]))
 
 with open(os.path.join(output, "stdict-redirects.dict"), "w", encoding="utf-8") as file:
-    file.write("# 표준국어대사전(2019-06-25)이 비표준어로 안내하는 표기 가운데 바른 표기와 자모 둘 이하로 다른 명사·부사.\n")
+    file.write("# 표준국어대사전이 비표준어로 안내하는 표기 가운데 바른 표기와 자모 둘 이하로 다른 명사·부사.\n")
     file.write("# 손으로 고치지 않는다: Vendor/Stdict/scripts/build-redirects.py 가 만든다.\n")
     for form, target, tag in sorted(kept):
         file.write(f"{form}\t{target}/{tag}\t0\n")
