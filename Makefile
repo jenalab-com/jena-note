@@ -1,5 +1,5 @@
 APP_NAME    = JenaNote
-VERSION     = 2.1.1
+VERSION     = 2.1.2
 BUILD_DIR   = .build
 BUNDLE      = $(BUILD_DIR)/$(APP_NAME).app
 BINARY      = $(BUNDLE)/Contents/MacOS/$(APP_NAME)
