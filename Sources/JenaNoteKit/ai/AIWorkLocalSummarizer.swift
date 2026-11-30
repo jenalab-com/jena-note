@@ -108,7 +108,8 @@ final class AIWorkLocalSummarizer {
             let session = LanguageModelSession(instructions: instruction)
             try Task.checkCancellation()
             let response = try await session.respond(to: "SOURCE:\n" + passage.text,
-                options: GenerationOptions(samplingMode: .greedy, maximumResponseTokens: 512))
+                // `sampling:` is the label both the macOS 26 and 27 SDKs accept; `samplingMode:` exists only from 27.
+                options: GenerationOptions(sampling: .greedy, maximumResponseTokens: 512))
             try Task.checkCancellation()
             return response.content
         }

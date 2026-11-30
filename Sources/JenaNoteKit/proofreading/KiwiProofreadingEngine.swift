@@ -454,7 +454,7 @@ final class KiwiProofreadingEngine: @unchecked Sendable {
             if parts.contains(where: { part in
                 guard part.typoCost > 0, part.tag.hasPrefix("N") || part.tag == "MAG", part.range.length >= 2 else { return false }
                 let written = source.substring(with: part.range)
-                return standard?.isListed(written) == true && !corrections.keys.contains { $0.hasPrefix(written + "/") }
+                return self.standard?.isListed(written) == true && !corrections.keys.contains { $0.hasPrefix(written + "/") }
             }) { continue }
             // Whether the dictionary accounts for the word as written: a headword, or a conjugated one, with
             // nothing after it but a particle or two (`숫지고`, `삿된`, `빠각댄다`, `두억시니가`).
